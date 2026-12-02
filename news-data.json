@@ -1,42 +1,7 @@
 {
-  "updated_at": "2026-12-01T05:23:11Z",
+  "updated_at": "2026-12-02T00:56:13Z",
   "categories": {
     "Microsoft": [
-      {
-        "title": "Amazon lanza sus propias aplicaciones de productividad con IA nativa para competir con Microsoft y Google",
-        "description": "Amazon lanza sus propias aplicaciones de productividad con IA nativa para competir con Microsoft y Google Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObm1BR0ZHTHhPWnlCMXRGZjJ4elpNaE9kVS1aMnl3a195ZGQtN1M3eTY0TVQyb3pxNEdZUXZvNDliNE1YdWkwcW1WVm90N0dweWVxNG5HTGRyeGl6MDU4OFZnSVRqRWtmUkNyNFZKcVRQWVAzcmJVNGh5SmVNRnlTRGxrcFdSakpGVkg1UExuVXVVWmV3d2RRMzNtYjlBV2xmSWoxR1RsazUxbUMzWXUwYTQ4MGdBdzdybXpqMGh5MHkyX1I2SEY1UHVNV2h5ZE1FODItOVdWMGQ3ZHVleHZtcmtVZ0dLUWdjQWMxV3BSa9IBigJBVV95cUxQbjhxTHV4UDZvODgyRjVubW9Yc3I1Yy1taUVsbWsxWHJFSV94aHBmQlVXQmhVUGpaRzhHTklfQ3dIa1BtY0JBWkJvRElmSWVxYjFEeGFzaTZONmxDVnpuNVc4N09COHBidjBrSHhQU1F5RTduNnhYSWlnR2FlSVhlZUtKYUZPYnBtX09zV3hhUkJpaDRPRmJWVWthOTVGR3k0UFZhbUFCc2pVY2pqT2RNeVZiR001eEV6Nm5tN3M5TGdhN3JHcmxpa1pFb01ISDg1X2hVWDAxdVJVRXFqZDhZT3JvYy1Pa2xNeXNBQldvR3plVXVFX1ExdmxtOWwwREhxWHp1OGdDdENtQQ?oc=5",
-        "date": "2026-11-30T17:03:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "Microsoft activó un código rojo tras la caída de Outlook y Teams",
-        "description": "Microsoft activó un código rojo tras la caída de Outlook y Teams MDZ Online",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUR0VGtpQ0JONmhJXzhzelU5cS1VNmJyYy1DOXV5NVlHYmdseElxVEYyTnVlT2RpcXQ4VS0tdmlQVzRudnRXbm8teldvS0xpWEZveTBEQkIwb2hDWDR6VFphWUhmYVIwdjFrb0Z6aW9jVi1wT082N2N0VVdwNDA5S3UtNEN4bzc1Y3lUTFZyc05DMjF3SDdRSmdUSEQ0bF9Cb21pR2xNNk92S2FyOHBpY2ZaOGJfQ01UcFozRVpn?oc=5",
-        "date": "2026-11-30T18:00:00+00:00",
-        "source": "MDZ Online"
-      },
-      {
-        "title": "Microsoft, Netflix, Uber, McDonald’s...: los favoritos de Héctor Chamizo para 2027",
-        "description": "Microsoft, Netflix, Uber, McDonald’s...: los favoritos de Héctor Chamizo para 2027 Investing.com España",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnViY0NRaWFncVZuS2ZHbG1NQ1BHNlFYWUV3Q04zREpMb1RXakROZXRNLXU1VUlmWnhXdk85MjBCZVdIb3FmQkFZb0lhMHowazdDX3ZTVzRtQkN5WXlGTU9TSk5ZeTdoUllxWTJzTzVzR0JVVGl2b256ZFZxZXkzMDFuNC1haWpnMDg4aTlpRC1ic1JSbXFDTVRSY1Joc3FtSl9rU2ZIZFVWdGY0cHJzWjUtRTJqSHAwXzR5eFFYUmFIX0g3bmdURnV3?oc=5",
-        "date": "2026-11-30T07:49:00+00:00",
-        "source": "Investing.com España"
-      },
-      {
-        "title": "Amazon amplía AWS Quick con herramientas de productividad impulsadas por IA para competir con Microsoft y Google",
-        "description": "Amazon amplía AWS Quick con herramientas de productividad impulsadas por IA para competir con Microsoft y Google Yahoo Finanzas",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHVveVBna2x4VzE2SC04N3JoS21UQTNDRFJndUQtdDhWZFRMa3lZbGFxSjAteGJGOU42ZW5GTnZfT2gzdUc1TDlvVkx0bEVjTGcxenduVDdGeGNLRzd4clIxMzU0R0lKbWRHaFlWaWgtV0lZc01ORTNXRVZpTXlDZHRtdDRUTWJwSXAzOFZqdWRXWTQ2XzhxUFI3dUNGM2c?oc=5",
-        "date": "2026-11-30T11:17:49+00:00",
-        "source": "Yahoo Finanzas"
-      },
-      {
-        "title": "Confirmado por Microsoft: Windows 11 27H2 llegará en otoño de 2027 como la mayor actualización desde 24H2",
-        "description": "Confirmado por Microsoft: Windows 11 27H2 llegará en otoño de 2027 como la mayor actualización desde 24H2 SoftZone",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HMVRrQXY5R2YtdG9hTTdodkg4VlRvMzF1WHA3X21laVE0cFNRelp1b0phRG0taTFzVnVqc1JFUkp0bWhmRlVKVDZFc1BCQXdvRWs4V2EzZFVwMG5LMXppYUZCcnl2RmRacGxTU3R3X0tsVTNjMC1z?oc=5",
-        "date": "2026-11-30T14:12:53+00:00",
-        "source": "SoftZone"
-      },
       {
         "title": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
         "description": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA Xataka",
@@ -45,11 +10,46 @@
         "source": "Xataka"
       },
       {
-        "title": "Microsoft confirma Windows 11 27H2 para otoño de 2027: será la mayor actualización desde la 24H2",
-        "description": "Microsoft confirma Windows 11 27H2 para otoño de 2027: será la mayor actualización desde la 24H2 Profesional Review",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX3pGQnN3eUg2SnBSVWJWTVNVWjlRZUlXNF9iT0htdXYwMWZVS0Vvc09yM3hzbWdEWENSemVVaTZxMy1hbGlIS05WaUdZanRJOHp4ckRydUJhOFUzbVBEc0FrOWl5VjdLNDRMaDZxajBuS0pHVng0UndqMlp2QUVsZDJ4QjFIUdIBiwFBVV95cUxNZ0s3V3dzaXhpc0JIN0ZBZjdPYlRvUTNDWU14MG5meEtrZUhkZHdJYWZQQW5SUVBxeGtGbV9yMEtiMVZWS0FUdkZROXpBZE5fQmZuNEZjV1BDaDRabTV2UFFVZEpqUm1oOGtHX0J6TXdvNW9HMkZNY0owSldJeU5fbkV3dnRtcTh2MHRj?oc=5",
-        "date": "2026-11-30T08:23:04+00:00",
-        "source": "Profesional Review"
+        "title": "Karina Milei visitó las oficinas de Microsoft Argentina y se reunió con autoridades de la empresa",
+        "description": "Karina Milei visitó las oficinas de Microsoft Argentina y se reunió con autoridades de la empresa Radionacional.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeXlrYnhTUEFWUl85aU9lcnR5UXFRdTU0RnpCcXh2VFM3Tlo0ZUlJcDhZbXNoNlgwekNFREZtSWNmVzRodFB1ZGVBQ2VOUTBqdWtiQTREVllOSlVlTks1Z1ZDZGFjajRtMl9GekNiYl9KVzlBNGxrQUE4cDdNQldwRnhsS2tpMVF0clVmLS1mb0RYS3RUdTR0eS1OSEZDYUVXOUh2YjBRem82T3NaZXlQM0RMRW1FNUY4RnRwM0VkWUp1TXNHSXVEVF9pQQ?oc=5",
+        "date": "2026-12-01T19:58:59+00:00",
+        "source": "Radionacional.com.ar"
+      },
+      {
+        "title": "Microsoft negocia la venta de Arkane Lyon para salvar Marvel’s Blade y mantenerlo en Xbox Game Pass",
+        "description": "Microsoft negocia la venta de Arkane Lyon para salvar Marvel’s Blade y mantenerlo en Xbox Game Pass Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlNpSGVUNHdCWktXQWtEMEY2Zlh1dzQ1bW94blc4UGdfMkREX0ZBTllaV19DNWNWbkpFMjlsZmE1c096VFZ6ME0tZzhOUU0zSGdmeGd5N0RVUUtRWkFFS1pqYlF3UTNuX212eWVQYUk4a1RIMnZ2UTFmUlpIalpzREtTc01UWTJGRTl5em5YRzdYQVRPb3NhOHlsbXhkMnVhcXF1RW5GU3QwbjVNQlhhMXdNNjBibm51bDlZYXVSUDVaZnQwSEFya1h4NUdka2k5UkRNNDk1NNIB8gFBVV95cUxQUUZNUUtyOUM5R2Y1OU01cktHc2FJS1ZHajN6VDlTbFdvcHYyckV1UzZvZlFfWUhWbzEyeGF3bjdNcW5SalJieFpkMFNfelpCTDVRd21yZXNhbDZWdkh6dmEtdmw5MTFlbmxWT05aYllqeks0RHFTYzBSS0lTRThneEtuWFAzdWZOWjlNaEhnSlRQWW41YmlTZXgtZFFrMVZuek1pWHJGQ1QxZG9yM0pDbk5UeFRoTHNXMllNbndZT3RLMDFuZURwTGlBRGp6amlvOUpYdWlzZFd6WnAtRWlOeWVOY1RiVDB1a3k5M080cUtpQQ?oc=5",
+        "date": "2026-12-01T23:08:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "El Office de Microsoft, el de Google, y ahora... el de Amazon, cargado de IA",
+        "description": "El Office de Microsoft, el de Google, y ahora... el de Amazon, cargado de IA La Nación",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkdSV3J3QlE5WHZpbl9hcmhuZ1JjZzFiT2cweXJaWlI1MWdQUWNEaXg5MUI2NUJzNGJack1VTkpzc0I0UURRM3ljdmlRSWk1VzA3eGg3bWQ2cW9LU1Zxb0FaaS1ienMzc1QtTEh1cl9Xdmk0WF9OVmZoU0dEOFNJbVBRYzJ6M0JvNjlSMUs0NFhzNnNxZnVaQ3BOWTZPU0JDZWJFaE9HY3dkUmc2TUlla0dsMHdDUG8yUW9ZNXoyUQ?oc=5",
+        "date": "2026-12-01T21:01:00+00:00",
+        "source": "La Nación"
+      },
+      {
+        "title": "Microsoft admite que el Explorador de Windows 11 iba lento y asegura que ya está solucionado",
+        "description": "Microsoft admite que el Explorador de Windows 11 iba lento y asegura que ya está solucionado MuyComputer",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUU4MlVJUUFiVlZsaDRBZGE4VEx5NGtycl9DY0hiT0pvUzN4V1NtMk9NQ3V5N001SjBheVlHM0JFLTRuQmowQzVSeWRwM05jXzd3UVZFM2lKdjRtWl9ZYWdaOWVHczRVSjJDM0pMVzJKRlNwU1V3c180VmRES1lDWWFrUWE4NXZkTXczajN2R2VnVG1MRWViSWx1Wm10b0sxZDhDcUd4U2c0V0FZVlFtM0Nudl9pQlNRbTVuLWpsWkhNSDhWQm5Oeg?oc=5",
+        "date": "2026-12-01T19:30:02+00:00",
+        "source": "MuyComputer"
+      },
+      {
+        "title": "Ya era hora: Microsoft ha corregido el 80 % de las causas de la lentitud del Explorador de archivos en Windows 11",
+        "description": "Ya era hora: Microsoft ha corregido el 80 % de las causas de la lentitud del Explorador de archivos en Windows 11 SoftZone",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWtQeHowTkZsZXVtN3QwNEVHZEZWZ1diZzJrVzVPVVVBbzU4UFNCNElqaFVTc1BZaDdhODNVckQwR3RIUU9SMmlLX0ZaR1lFbEI2N05jZHhfV0FDODFfUnI3NjNiTFNZYmNJWDEtaDhtRXhVZzVsdUVOSEhVU1V0NXNmbDFGSU9wR0hLd19wNHdFYzFPOUE?oc=5",
+        "date": "2026-12-01T17:55:21+00:00",
+        "source": "SoftZone"
+      },
+      {
+        "title": "Amazon planta cara a Microsoft 365 y Google Workspace con las nuevas apps de AWS Quick",
+        "description": "Amazon planta cara a Microsoft 365 y Google Workspace con las nuevas apps de AWS Quick Blog de Lenovo",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUk4bEZNYlZJRWJLVkdKOUF6VTRMWWpjRU1wd1ZlajhMZS1Sa3ExNElnUk13bUNTT0d3a3Y2aUNrTmw3QXU0VTAwWVNHeEdMZl9yd2ROVnZvdm1TeF9mbl84Um90ZG5XT0VsYjNaRUsxaUFmTHlQN2lfN1NLY0J2U3R6UnNWSTdIWnc2cWZGMjhQcHFYaFY4QkIycE80MU5DcEVaeXFVc1lWX1JlZ1VIcGZNUGY5VFVxUTFqcHk4OE9xUQ?oc=5",
+        "date": "2026-12-01T16:08:30+00:00",
+        "source": "Blog de Lenovo"
       }
     ],
     "Marketing": [
@@ -61,32 +61,18 @@
         "source": "patagonianexo"
       },
       {
-        "title": "Repasamos la última edición de Conocernos: innovación tecnológica, experiencias de estudiantes y formación en marketing digital",
-        "description": "Repasamos la última edición de Conocernos: innovación tecnológica, experiencias de estudiantes y formación en marketing digital MisionesOnline",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjRJYkhPX200dVBDMmM0cF93bjhvMVFSYkFzT0haNWVRSDMzVk1ablBKbDFnUGk4b3R6LTFSX25IOWtleTA3UDVqajJKWDJobjI4ektWRThlOFdWNS1XWG9NbWlUbmZrb3NnNmFUNXQ2UVl1SVJOc1JVOG9hQmJCZHBGcTZiM1lzMFV5N2prTkg1Wkt4VjQwM25fU1huSTFrUU94OXlQMHNyUWxMakMxSHU2QW4zSURhVXpLWUEzdUhrV3JTS2Q3QnRGMWVnTFI3NjRaTU0tNlk0WmFhVnpHUTRKNnlVNHd5dEZyNE15UXhDMEVNR1hz?oc=5",
-        "date": "2026-11-30T13:31:22+00:00",
-        "source": "MisionesOnline"
+        "title": "Solo el 14% de las empresas de América Latina personaliza la experiencia del cliente en tiempo real",
+        "description": "Solo el 14% de las empresas de América Latina personaliza la experiencia del cliente en tiempo real Adlatina",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcGMtTThlTjJRRlp2aVNtRXI2YVREeXVJdE0yRW45dEFIa1doc0s1NHJPUWxLTTYtY1VEZG5kb1ZDX0ZuSVJiTXp0cVJVSVZIVXBwQUxqaHlTb1F5V2k3MDZ4N1d2NzdkNFAxb0xwN05mYVVzdWJ5TTlqMk1VTEFBeEV2ZjRxQ1lHRzJKNWRQNXhZM1BTRkNfa1k3OG14a1NWRVZmRWt1S016RE5LaEZocnZ2aFNxQVo5ZkFxUXZETGFNY09vOV9uS28wcjFzQQ?oc=5",
+        "date": "2026-12-01T04:28:58+00:00",
+        "source": "Adlatina"
       },
       {
-        "title": "Abrieron la inscripción a más 30 cursos de formación laboral en Luis Guillón",
-        "description": "Abrieron la inscripción a más 30 cursos de formación laboral en Luis Guillón El Diario Sur",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUpNNTNxLUF1RmR5U21INE1EYXlLUnpiSDM5cUQtYThacGV6WURmZENfRGZDZlQteXF2SkxVMl9VVEpzZWgwdVlLVUw3RVozd2NBOFBJU01sVEVBXzctMGEtY0FkNjVJeVZZVHVjM09CZ01RamtVVnI5MVVENHpmT3F3RHdDZlZhTHRJMm9zdGNta1BFNUJJS1NOUzdQcTF5YUNHS245ZHpwZWgtTXRrQ3FyNnA?oc=5",
-        "date": "2026-11-30T16:02:20+00:00",
-        "source": "El Diario Sur"
-      },
-      {
-        "title": "Tendencias de marketing y redes sociales que marcarán 2027",
-        "description": "Tendencias de marketing y redes sociales que marcarán 2027 Empresa Actual",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YcXFHT092Ql9iQzJsLTJhVC1kaXlZN2k1MldHSUpDT3Ntd3N5ZUhUd01ic1ROZE5BY0kxdEkwMWYybEpSMHhNT2x3Y1RHWXljZzBJQk5aclV4U3BYM3hXOXM3Y25abWc?oc=5",
-        "date": "2026-12-01T05:05:19+00:00",
-        "source": "Empresa Actual"
-      },
-      {
-        "title": "Rollins mantiene calificación neutral en UBS por cambios en marketing digital",
-        "description": "Rollins mantiene calificación neutral en UBS por cambios en marketing digital Investing.com España",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbXgtZVlOMnhPODFlMmU4M0VBZUNTYnA1UjVzS0hMMVVWVElKSFdrY04zWC0tYVFmS2swOG1fdmdCbHFBSXlCMFR2MGoyVmRMNktkc0I3MEZNZkZERHJlNnE1aXhTVDNERXVYWEt2OUZzV2oyX3BJYXBDLWxleVVNSVozUmFIWGV1Z3lrdGxfWk9jQU90RXlQa2xnaEswV0NTbW5zbGFHNUdmS3RVVURocURPWHBxeXRfNlJSc2RKY1RYQWQtNG1RYWdxNHhhYXhZbGc?oc=5",
-        "date": "2026-11-30T11:19:00+00:00",
-        "source": "Investing.com España"
+        "title": "IA en marketing: 10 tesis hacia 2030 y la brecha LATAM",
+        "description": "IA en marketing: 10 tesis hacia 2030 y la brecha LATAM El Ecosistema Startup",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVFZTUR4ajI4QUVmUXpZZmI4TFlHUWVxNy1nOGJwM2FVSTVpVVFTMDBoSXRiSE5DaDZYdzZaVkQyblBic0MtbFBFb0dOYTlwR2p0OC1yMllSbVNFR0NZT0hmakxXSVB1cmN0S3htYlBTUk1ndXh3SnppbGV6SEdydWVOcXVjblRYMHNqdw?oc=5",
+        "date": "2026-12-01T23:36:48+00:00",
+        "source": "El Ecosistema Startup"
       },
       {
         "title": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores",
@@ -96,113 +82,127 @@
         "source": "gualeguaychu.gov.ar"
       },
       {
-        "title": "Apolo Social Pro: marketing digital con IA desde Murcia",
-        "description": "Apolo Social Pro: marketing digital con IA desde Murcia El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXNtWWNtcTdHUVloNXg5TXZMTHFPQVZkalp5TVJhNHAwTl96cHI5ZWd1RGVTbVNpVTg3V0xudFVfMHBiTGh3YTFSUkJZd3ZQMHlSSFhLZ2gzN0d5Q0dmQjMtWDVCTlo4bzVFWUpaRWQ5b1VaNHVOX2Q4X3lKSTllUTBCcWxJNVN1enk3OVFR?oc=5",
-        "date": "2026-11-30T15:27:33+00:00",
-        "source": "El Ecosistema Startup"
+        "title": "Repasamos la última edición de Conocernos: innovación tecnológica, experiencias de estudiantes y formación en marketing digital",
+        "description": "Repasamos la última edición de Conocernos: innovación tecnológica, experiencias de estudiantes y formación en marketing digital MisionesOnline",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjRJYkhPX200dVBDMmM0cF93bjhvMVFSYkFzT0haNWVRSDMzVk1ablBKbDFnUGk4b3R6LTFSX25IOWtleTA3UDVqajJKWDJobjI4ektWRThlOFdWNS1XWG9NbWlUbmZrb3NnNmFUNXQ2UVl1SVJOc1JVOG9hQmJCZHBGcTZiM1lzMFV5N2prTkg1Wkt4VjQwM25fU1huSTFrUU94OXlQMHNyUWxMakMxSHU2QW4zSURhVXpLWUEzdUhrV3JTS2Q3QnRGMWVnTFI3NjRaTU0tNlk0WmFhVnpHUTRKNnlVNHd5dEZyNE15UXhDMEVNR1hz?oc=5",
+        "date": "2026-11-30T13:31:22+00:00",
+        "source": "MisionesOnline"
+      },
+      {
+        "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
+        "description": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB) Municipalidad de Chacabuco",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXhFUUZzS1FCQnpaQXpXZGZHUmNTQ2NPdC1OZmI4Mzc1ZzE1N1RjMzFxbjFpTmVKQlN0aGJWdDJkdXVNVFJKVVFoMXAxOWdtS3ZUbHBsbC1sSVhRU0d1ZkRTN05WMmUzOWQ0T3BmRWdIRlBmTGlfU3F1eFVhdEZLZTVPZ3BSamxBZ3RneEh4cWZETlZMenZibGVkeWJzWEowS1JkMWFPaEdjLTBOMGVXRg?oc=5",
+        "date": "2026-09-01T07:00:00+00:00",
+        "source": "Municipalidad de Chacabuco"
+      },
+      {
+        "title": "Rollins mantiene calificación neutral en UBS por cambios en marketing digital",
+        "description": "Rollins mantiene calificación neutral en UBS por cambios en marketing digital Investing.com España",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbXgtZVlOMnhPODFlMmU4M0VBZUNTYnA1UjVzS0hMMVVWVElKSFdrY04zWC0tYVFmS2swOG1fdmdCbHFBSXlCMFR2MGoyVmRMNktkc0I3MEZNZkZERHJlNnE1aXhTVDNERXVYWEt2OUZzV2oyX3BJYXBDLWxleVVNSVozUmFIWGV1Z3lrdGxfWk9jQU90RXlQa2xnaEswV0NTbW5zbGFHNUdmS3RVVURocURPWHBxeXRfNlJSc2RKY1RYQWQtNG1RYWdxNHhhYXhZbGc?oc=5",
+        "date": "2026-11-30T11:19:00+00:00",
+        "source": "Investing.com España"
       }
     ],
     "IA": [
       {
-        "title": "La ULP lanzó dos nuevas carreras orientadas a la Ciberseguridad y la Ciencia de Datos e IA",
-        "description": "La ULP lanzó dos nuevas carreras orientadas a la Ciberseguridad y la Ciencia de Datos e IA Agencia de Noticias San Luis",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU1dvTzR2cnRuVU5GS3lNNlRXWlpqbWh6bnJKdGxHRXhvMFdzTWlDQkU0b29uWnc4NC0xWnVCR3QtOVUwdzltWVBNT0t4Zy1QTzB4bE1HUF83OUZ0cktrdVVQeVFGWE5EclEzaHRRUnNLa2h6dVU5NmZUQU5VOXppbmdkM0I4bGl0cUtpLUV0ODhRU2FLR2Z1dXhZZExaSlJXcGFDWGRNOXZFMjJQajc3c0JlbkgzSnNMR3E2YTNma2RsUTNNUTZfQWJReV9sMm55amY4?oc=5",
-        "date": "2026-11-30T20:45:00+00:00",
-        "source": "Agencia de Noticias San Luis"
-      },
-      {
-        "title": "Es argentino, guardó una fórmula durante 15 años y hoy quiere revolucionar la inteligencia artificial",
-        "description": "Es argentino, guardó una fórmula durante 15 años y hoy quiere revolucionar la inteligencia artificial La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV3piTGFpeXBPcEdDdWFVekxDMnBXX2ZmYnVCcUJjYzNWM21henJCc0syZHMxU21fYlJOS2hRWHNoS0NveklpLURZVFB4YXVSelV2UFN3WXhwaG5CWkdNTHBNV2pFcTNaT2JoT1ZCNXdzVEVabzNQOVk1VWpYVjBPMjF3QVJ1RFhsbFN2QWtzRDRJbU9zY0VKQzlNUU90a2R3NDRqN1pUeUpGVW51RjdPRUtkNUtQaXJOQlhOWlZDbXJvZngyNkI0eHhnLVhxWE45SWdBbzEyNXdZNmM?oc=5",
-        "date": "2026-11-30T20:13:00+00:00",
-        "source": "La Nación"
-      },
-      {
-        "title": "Anthropic frenó el entrenamiento de su próximo modelo de IA \"para reforzar la seguridad\" y pide más controles en medio de un posible anuncio bomba",
-        "description": "Anthropic frenó el entrenamiento de su próximo modelo de IA \"para reforzar la seguridad\" y pide más controles en medio de un posible anuncio bomba Clarín",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQamVaYlFISFlqY3BDVGdSaHE3bnRtclBwNzU2REp3TUtRd3lWemZCNWhzS1BXaEM3YUx2OWllZTJvUXVCZTFpd1Z3eS0xTVFBT1c0MHotRl8zcF9SYW9raTBQNlBmbElxamZqVnZ0WXFwcm1yc3JGaWVTWEZ3WXozenJ4ZmYzdjhYWGQyVXJGN0JkbnVpTGJ0bHh3S3p3ZWpXOFk3Y0Uwcmd1aTR5Tzc2V1NXZF9mMWYwczdQcjFBZEUwYzlSdFd1aUhxZWZsZjE5OTBB0gHYAUFVX3lxTE82T2lfTmRUMGRPUHhwWkhWT1pMU3JIWmhQZHlKZ28xVFpiTDJfVXRMQkdxYm1SMXdfMVJpR3FvUmNiNzd1YUVGM1dhT2QyQVA0UFM5MFdUNVVUVVRmU0ppX0RZTFdQZzROR2JFOWp6WDNJUFM5a3laSjdFUjN5UUxTMUNoMUtodUpyZDQxY0s1Q0JYMDBKU0RDS3g5dmZWYnZLU3VXT280Ni1ZSTRkWTJybG5OMUpXOEJKX2w3TGFFTlpvNDl0N1MtOHFiWFVBVFpQQmNwcFd1Mg?oc=5",
-        "date": "2026-11-30T20:40:05+00:00",
-        "source": "Clarín"
+        "title": "Qué encontró la IA de Anthropic en el cifrado del futuro, explicado fácil",
+        "description": "Qué encontró la IA de Anthropic en el cifrado del futuro, explicado fácil Infobae",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOTAtbmRKTVJscDhZNGwzTkVrQk9ONlFIdWNXWFN3YzRSM21lNGZhWDFwbFdUZ0p3QS1CaDd1dG9hNDJTaVA2Z3JzR1I2aERBYUdjS1lqZTZSTUp0YUh5RVFCVGhDVzFscmV3SWZqWC1wQ0N3WDU5NXJzSVJEQklXT3Y1UG9KWEkzR3dRMGt0UnRaX245NWw0VnpITjhua01HZlpmQVN1YUJIMTlGWVNhc3hTa1NwRk5LWm9uT2dtRVTSAdsBQVVfeXFMUG9sTU9VcEUzdm9PWHpTMmVPNHhCWlV4SGZHeTJzY0N6Vi1xbXFpNWtBMjVTNkF5T3kyRWp4aG9fc2FfRmh1ZTdDVE9UNzB2NEpRZERYaUE3a19XVmlzYl9xaG1SMnpOaUFQZHo3Q2ZYajlxWjRweFJabHRSdlRPbWRKT0hCVEFDRkNoQjM5eGtOVjcyQmJyWEdFX0V1c255WTA1RU12V2xWbDdWajFEMDJLTmM5elBpbFkxU2wwYWZHMGRfWXpZb2hqTWFOSG14ZVNWYWtBdVRXbHZ3?oc=5",
+        "date": "2026-12-01T11:43:00+00:00",
+        "source": "Infobae"
       },
       {
         "title": "Más de 40 abogados de Río Negro se capacitaron en inteligencia artificial aplicada al derecho",
         "description": "Más de 40 abogados de Río Negro se capacitaron en inteligencia artificial aplicada al derecho Gobierno de Río Negro",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnlJcEk1eFNHd0JUWU5Fd3JiY1JFYzZoZnNXa0lwS0NtLXpFamxDVjFtelhiOGpsWGZ0aEhGWm5BSG1aSEhqYmRjNVNNNFdOemE3NXBBSFAwU1VVaVhDQ1RIdjh6cmVxdFUxTlhNUGllYXFDd1JESGNQNkRENUpBRnVSV01KbDR0R2thT0tKX0J2NFVLZVRsSkhNTWtJbS1ReWI3QWZYSW9PNGcyUlRzYTd5a3VZN3EtR1VrRVk0dWx1UWtZZm9WbE5xbW0yVHVhb3ZMSHFB?oc=5",
-        "date": "2026-11-30T16:41:15+00:00",
+        "date": "2026-11-30T16:49:58+00:00",
         "source": "Gobierno de Río Negro"
       },
       {
-        "title": "El poder de las tecnológicas: dominan el ranking de las 25 empresas más valiosas del mundo y concentran más de USD 28 billones",
-        "description": "El poder de las tecnológicas: dominan el ranking de las 25 empresas más valiosas del mundo y concentran más de USD 28 billones Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRmhSdk1IdUFlZ1drV3ozLWZ6NzVvM25hVFI0azR2WmZGc1MxcGMtNldOUEo5OHo0bGotZjhFMUp1SE41b1NQRncwb2gtakJIOE1YVTdGSkMwbF9FWTc3MWZzeXRHSTlXc2FReHNQVHYxam90VktVandXVHBnN0xTbVQ1amNRTjdvTXNZVkpZbHV4THdteU1xZHFHSWpiOFVFUU9qZUtGYXVCSTdURlRmYzJ0RUFzLV9Od01KcFBkZURUSDNjODM1enB4UHNEb1ZodG9Xem11bzVMcUdMR0NUOHJMaV82d0lHemNpUVoyLWUyY2thQnJqUU1fLUh2WUnSAZoCQVVfeXFMT3ZCVXMxOFRmMWRrWTAtcHFEeDBqelJUR3l5XzZsSFJIU2QtY0tzX19YRzJmMndheWptS2toN21wNzdWVDlkQmtXUDhETmRkNnJ3bFdMaGhRNk1LX3FSSHpHamV4QWNZd3k5RlJ5eDFsbk4zN3N0QkFPMFpnd1RoTjQ2eFJoTnVLYnl5c1B1NWIxX3hUVUJpNEVIX1JCaW9IM2Eyc1ZKeFNWbVZSNjJzUjFNQjdrZXNIYndfYWxoMER6S3VybVFvU0NnQmNudk1NX1ljN2FRdW1CUVB0SE9GR3Q0aXdzb0FxZFBsUkdNYTNnRXVXR3VVRTBYeGduZHlhMzFNUV9IaEZtb1Bkb0pMVkQ2QkJIczE3U3RR?oc=5",
-        "date": "2026-11-30T19:17:00+00:00",
-        "source": "Infobae"
+        "title": "El sincericidio de David Fincher: admitió que usó inteligencia artificial en Las nuevas desventuras de Cliff Booth, la última película de Brad Pitt",
+        "description": "El sincericidio de David Fincher: admitió que usó inteligencia artificial en Las nuevas desventuras de Cliff Booth, la última película de Brad Pitt La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRUp4V1JnOS1nNFlTNXdEQ1BfWHVUYW1kUGRXZmF0eklyZTZ3QU9DLS1CMWljMmFNX1EwRnZ5M2NTX2U4djAxMmxiMHRXQTJHd1lDWjhQZ2QzWExqaTNqb3oxdV9LeDZFZ0g3ZXNHSWV4Mk5ZQzJMM2hyXzlSbjhfY3UzanZ4TWNoVFh5N0h5ZU5uMDNuc29ZX0VDTGJMeElsTU01aU5jQmc0NERGVnp5blZNQzJ0SnRZaVFmWEQzUmNWVWVaNXZTMnVESUhoOVBWTzZpa3lsQWhVS2JuZ0tzZkpiNlp3R3c?oc=5",
+        "date": "2026-12-01T21:47:00+00:00",
+        "source": "La Nación"
       },
       {
-        "title": "Bettercom: tecnología e inteligencia artificial para la gestión empresarial",
-        "description": "Bettercom: tecnología e inteligencia artificial para la gestión empresarial Revista Noticias",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlU1RVMtTm1oMzhoNWZxZWpMZDl6WGM3QzRsMWFIQkdNN2xqU0RTc2NBa3BWTFR2OW00RzFMTjZsaklrTnJEUEhDSVptWmhpT05GbklPNnkzVC1reGJKQ2MzVndYd1BhTjBQUkRVd1F2UFZKV1drRGt4REZLcEhITUE2UWdINkkya0lvamxIcXFnVmdxUzAzZ0FrenpxNk5ra1ZfSFc4aVppLVVHN3dPbko2NFlHRU5OeDFxd2g1N1NtT1dRcV9JVkpzVm10dlI3b214RtIB2gFBVV95cUxQcWw5aDNzcUJkdkVKRkJZTDVsMF9uMXRTQV9ScVVmSEdCajluQlJaR0xzWmJWRXI1dzNpQVRXWk9xZFdaOHRzeHk4dG5tLXRpY2cyNHdNQzdwWEp2RE9QVUltRkF1MGgwSU5Gd0xFT3pGUzF3OFFJQkl0ZTg3SHFzSkhnOHNmT2ZwR2FlQlN6ZllrZ0xicWN1S2dNQzJUZk0yZGU1cGFFNGF4bXIydEJnU3NLdjNqaWdHMjNCeFRnTWRtcTRRM2JHYjlaS3ZRSlRETkRqaFdVMzlGUQ?oc=5",
-        "date": "2026-11-30T19:14:56+00:00",
-        "source": "Revista Noticias"
+        "title": "De Perón a Milei: el avance de la inteligencia artificial en la política argentina y los desafíos de cara a 2027",
+        "description": "De Perón a Milei: el avance de la inteligencia artificial en la política argentina y los desafíos de cara a 2027 Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHc5a1BpTFhTWnpYNmpzQ3VtNExnR015TXJfRDhIbDU5UWowYWF3UWxEZXNrckdhUndZUnhWRFVtcGhCbWV3M0FRbFQ3WEN4LVJBdUxOSHN2SzY4Wml3OHEyd2JqMDE0MmpRel9kS1d5UUdPVnB4QWVtMDJXTTdWMkpXTlR2aExKTi1nbzRpUm05Umo3cUFOcTJKZ0ZKcVV1ZTRBdUZQaHhhekZ0SFN2Z2p6Tk9uUU5SaFZreDVjZWliSVRTQ0dSSU9B?oc=5",
+        "date": "2026-11-30T13:56:04+00:00",
+        "source": "Clarin.com"
       },
       {
-        "title": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
-        "description": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas EL PAÍS",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSkVjalJKYlVoMEVGN2M3QWstVFExMnNmME1XV3FJMmNhRkoxZkNqV1RLMTNvRHFRbHdMcXlYNXZkMnlUNG80SXlmM2ltSzNpQTYzNEw4TzNnSXJHRkZLWUdIMF9LSWVEazFEa3FmS25OSHNpdXFtbUc5MXBzTDZkTTVIY0tGdXM4bXRyZThsb2FOMXdoamZZYUluS0NmNmlnYzFXa2E4dzlYd1lZR3ZacDNIdENJNDVBTVJfUGxobm5BV2hEWEN6WkNYaVRlbDN3T3g5SWU4Z3RpemvSAe8BQVVfeXFMTzBNVlJ5Mk16TVh5S1MxMHdQdEFYdUFIakpUYmVGLUktLXVDa2xlS0ZJWFNBRTJQWU13NUo1TmUyd0VRYlpRQm1PUzVCaDNvNHFRZ1U5YURNZGx1cDNwUGtXZ1NoRUg2OWxpWWYtYzBMdW1adnE3c3JEUlJRc1lDRXRVS196dk4tMU16QnFFSWI0QjR4ZE1taDQyb19yUHpUZXFDcENIWUdZQmFYaU0tV1MwN1BtM1Y2Vy0teXlJQnNSRURFQ0VlM1d6NE5hM0M3aEVBai1CZ05hcGlmc3gzbnFPSG5tUnpGQ29hSmVjeGM?oc=5",
-        "date": "2026-11-30T04:30:01+00:00",
-        "source": "EL PAÍS"
+        "title": "Publicidad “basura” hecha con IA: por qué Oxford eligió “slopaganda” como palabra del año",
+        "description": "Publicidad “basura” hecha con IA: por qué Oxford eligió “slopaganda” como palabra del año El Litoral",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTkhpeWV0XzhOR1lQTHZ4Q3NfakJLUEVpN0pUVUk1OExzamR2VF9fdW9uc2ZXdGNiNENkWWQ5SkxMMm05SWRZNkt0a0VOaFlNcmx6am1IMm9hbnRfa2tQbms4UnRkb3ZPZk5mcmU5NzlfZUFrN3RzcXYyR0V6Q2dFQVhtR0JDRl91TVd6UWh2YWtsQ1hNQjVDVnJDcHRDVmNVMWs4Z2FDSklFSVJRZDdyMDQta2FnYjVlMDRTZG9aUHZLenpFbW4teFl0cHdzX2hjakduTFE3b2FyaHM?oc=5",
+        "date": "2026-12-01T20:29:35+00:00",
+        "source": "El Litoral"
+      },
+      {
+        "title": "Una IA china rompió en segundos una serie de algoritmos criptográficos que parecían invulnerables - TN",
+        "description": "Una IA china rompió en segundos una serie de algoritmos criptográficos que parecían invulnerables TN",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNem9uRGhRSm1udldHSE1RU3ZCRHd5VXJGZC1kZl9pSXgyQlR2S2tLM0w3MDJHeFNaTEFrMzdySGEzSTVvS1NFc0cwcWNTYTVQa1RTRkJlWTlJQ201bGNBYXFaLU9YRjliYXdRZ2FCaVpVM1RUVGlpbERYdnRlXzBjUDhXZWVEdWtPYzczaDFiMDg3aFJKcGhNT3l2TmNzNWxSeUtVYUNaNVlqM25weXV3bExPVExTVmU1LUlsb3BUQUtBSUFlR1V3UUZBQ0hPb3RGaEcwSERvb3pnX3hpc2NfNnJzUjFvOEtkTlZiN0s2MHRaS294LVhNWNIBjAJBVV95cUxOWnQydWw3UUpSejlUbEVLNnV5VWd6ZTVyVU5ETEw5U0k4ZkZKaXJhUVo3SnpqYlNzWnlqQzFtOTBhb3NGOUEwOE5rejVlYlg5T3RxZHN5eUFna1JTNkdfQ1p3ZDA5SWY0eXpJMUhUbFNPenViX25jZV9MXzN3bkJValZwcFNFdTVQQU9kMm1NTWpvc19LR3ByZDV3aE1KeE5KZUxfTDZpNFVUd1dGU2o0V0JlMS1JbEtqM1czbDJyeDBucEF1b0d5VjlmbXJWTklTXzh0cGFfUE1aLVdtYWZ0ZGlPazFEMk9XVHlkZGRqVEdRME9zNXdkV3ZPcy1PTmZvTGk0UWtkTl91enA3?oc=5",
+        "date": "2026-12-01T21:00:35+00:00",
+        "source": "TN"
+      },
+      {
+        "title": "“La inteligencia artificial debe ayudar, no resolver”: una mirada sobre la enseñanza",
+        "description": "“La inteligencia artificial debe ayudar, no resolver”: una mirada sobre la enseñanza Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa19lRGFWVS12dDVqZjdCMTRjSkpsemVLRmZQSmJTWG1KczRxM2g2MjFvXzhOTzNEamhpckRjRHBxdE5qeEJNQWpSZjRXM2F3Y3Z4Nk9FX3JaMDg1QXR5TGZmOGZFSkVZdWxVWHhXM1REVHZrNmVvSHFJT3BMUEdXSWdtZl9EZkZCMlAwbmZKNUQzOVhtbHRIVmw5dWxFUVU2VlpoMjFFWHBWUnNkNUZCcGhQY2hkMk9QZ1HSAcIBQVVfeXFMTkctczJHVkZBaWVZVm9tdzhfNkVERUNMRTN1VlhidlhtRGFHRGRWLXFmeG93OU5xVlVGT0pQS0pJdTVHX2hvdWpsaUVoTXUwY3cyem10T0lYVzMxVE9iSkJONl9FSmxMMlBUbTZvXy0yMVd3NVNRV0RWWTd5M1FEeC1EaUZLakJWcV9nZVpRSTFtZmg3b0NCLThVY1NHd05reGxja3UwZXNjcHZRMV9wWThRbUFONjd1TFdkSjNQQmlSa2c?oc=5",
+        "date": "2026-12-01T22:00:00+00:00",
+        "source": "Diario Río Negro"
       }
     ],
     "Vaca Muerta": [
       {
-        "title": "Argentina LNG: cómo es el proyecto para exportar el gas licuado de Vaca Muerta",
-        "description": "Argentina LNG: cómo es el proyecto para exportar el gas licuado de Vaca Muerta Página|12 Los detalles del proyecto de YPF para exportar gas de Vaca Muerta a siete países desde 2031 TN 20 fotos de la firma del proyecto que potenciará la exportación de gas de Vaca Muerta Infobae…",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjZSaWNSQy1rb0hlYXR5T3NTZ2dEZjlwZzFncS1YeHZOemI4RFBEVnF3N3RubkxqSUxlSmFJeHhhZG9hSVFOMGtqQkZYNWhkU2hWN3V2Y1JINmxXdUM4cllDb0g2WEtxU1NnczBiT1EwVkN4a2hCOXpJRDlSaDI3VUtnakM5MHRxS0ZoNlE5eUtUN3JJcHptbldNWXdBWGJtRGtORDFJUTlDYTEtTXRmVV9KZmpDVFh1?oc=5",
-        "date": "2026-11-30T15:47:50+00:00",
-        "source": "Página|12"
+        "title": "Vaca Muerta: Neuquén oficializó la nueva licitación de áreas y recibirá ofertas hasta abril",
+        "description": "Vaca Muerta: Neuquén oficializó la nueva licitación de áreas y recibirá ofertas hasta abril econojournal.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONzdkTVpaSFNTSlo2Y1U4dV83aVgyYW5UNTc4MDFZaXgtVGN2UjFNZjhTRVpVOFpEQ3JNbE9XY0FXenFpRDZIaTk1N2Q1dFlZblh1YkkwSUJqaFlFZXJKZGxHSzdEUWlCOXFZQ0EzS1llYmRKZ1QtNFJOQmRERmg5cA?oc=5",
+        "date": "2026-12-01T23:38:09+00:00",
+        "source": "econojournal.com.ar"
       },
       {
-        "title": "Vaca Muerta: el saqueo rinde ganancias extraordinarias en dólares",
-        "description": "Vaca Muerta: el saqueo rinde ganancias extraordinarias en dólares Prensa Obrera",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVUhYM0Mwem5pcTFyVTNPXzRXRkw2ckpLX2xzYTRLY0JOVXFkSG1OcnhETXdaQ1lWUG1KNUlHRmNXcnY2WkM5a0YzUFkxajU3NS12Y3dDWXdmVGhkYmxtVUpwTWlFZVJyRTlGdW53Qk9mdVJXaEhpRlJFaXRkLS0wN2tFMjVwd2FFN2cweHQyOG00UzA4Um9vLWtHM09hSHdS?oc=5",
-        "date": "2026-11-30T20:07:40+00:00",
-        "source": "Prensa Obrera"
+        "title": "Aprobaron el RIGI para el desarrollo de dos áreas de Geopark en Vaca Muerta",
+        "description": "Aprobaron el RIGI para el desarrollo de dos áreas de Geopark en Vaca Muerta Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0lLYTdlejhXQ2FUNlJjMDkxdXVPOENjZS05bFZ0Y3gxa0N0MFZLa2w4V2tkaThmdmF2M2ZuLVhqQVMzWmw0M0VyMHZINnlfZkd1M0FxaGdydld5YTFHTmhUWWlaaGRRNHFpckEzaGctZ242OC0zZFJfd1J2cVJWT0w0blVINzVPTERKZ0dEYWwwTVNDMS1TalRVWlJFWE44Y1ZPajk2UEdFUdIBrwFBVV95cUxPLVRRamxMRkJrdWNyN0tKMGdaT05Db01ZTHVaZFpvcmZCc0JzWUc4ejZKYTU1YVR3YldaZHd1OENYSkp3QmpvY3Yxc21JejNXNlRpNUdva2tfcS0xd1p6WWlNR0NzTG9xcVFqLXg3TmMzV0k5MjBxVkJyVW9LZmVRQzNURlI4cjJBdXc4eXc0UmVBLWl0S2M3NmJYMUo5QVFVMGtwVWQxSWxLNEdLNFhZ?oc=5",
+        "date": "2026-12-01T14:51:00+00:00",
+        "source": "Lmneuquen.com"
       },
       {
-        "title": "La tormenta de dólares que prevé Vaca Muerta tras histórico anuncio de YPF",
-        "description": "La tormenta de dólares que prevé Vaca Muerta tras histórico anuncio de YPF iProfesional",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQU15MnFoLUhUZHNRQnEtRTJ0Zml6amNpSE9VTHBacE8yc19ZaGhmQlR3YkdSeWRtNGJzQjNGLWlZSHpIbl8tNEYwNXJUWkVSeDJUVkdJYURkOGcyUkZJM3E3Q0tRSWpMbWJERHV2aHVkdHZwYzR6OVl0Ty1aR013R2drSU9ENmNKdm45WlFWTTZtcGRzM01aQWM2eDFpTnc0UThHOXZXTllyWlpfS29yS1pkVlAwVm9RZWfSAb8BQVVfeXFMUGpsRkVrdE9sUFdjd2RmdzNsRWctYThpVnQxRVloVDVRQUpJd3g2UTRJMF9xV0gyV0l4bkJZZkJzOUhkUmZTaC1MWnlxRW1waUIwc29ibk83QmtzbkFLQWVHaHNsMHYxd1I3cXA4b0ZaM19lSkNsY1VBTEtrX0NfWURWcjlBVUhOeEpJR2hKUTJYaDVEcldUZjFhLVdnOXRSZ0htX0RZR1JKR0VyNi1tQUpScEF6Q01EWlVrTXhxZjQ?oc=5",
-        "date": "2026-11-30T20:36:00+00:00",
-        "source": "iProfesional"
+        "title": "Vaca Muerta suma otro RIGI: el Gobierno aprobó una inversión de US$1068 millones de un nuevo jugador junto al estado neuquino",
+        "description": "Vaca Muerta suma otro RIGI: el Gobierno aprobó una inversión de US$1068 millones de un nuevo jugador junto al estado neuquino La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaGZ0eDdhVC1sZUlkdGRBTDFZcF85UWJRRDdlVmVfV2xFZDA2YmVQdVFYdU1TZGRxOThIdzJ5cC1XMFRERXhyZ2hKNW9ZSXhkeTg4b2dWWFZNWmtzMkNyQi1sa1JJQUJ3UlJHOU5FaGloWk1SckhodVFKT251bFlwdFk4M0FMWW9ueEJMblkwYUNhVjdfMXgyVkY4MHhsQ2gxd2ZSYm84b0tDLUhyRTJPbTdKS0JiMWk2aDBEN0VlWDVGSFdwSnYteUU1Z0llUkxhVC1BV2IydzhweEs2cWRwbjhn?oc=5",
+        "date": "2026-12-01T15:49:00+00:00",
+        "source": "La Nación"
       },
       {
-        "title": "El capital internacional apuesta por Vaca Muerta: ahora el desafío es ejecutar y multiplicar el negocio - El Economista",
-        "description": "El capital internacional apuesta por Vaca Muerta: ahora el desafío es ejecutar y multiplicar el negocio El Economista - Últimas noticias económicas y financieras",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFJmYXpUcTA0cDI5VUlPNzZuRm9qWmFRN01keTFzblZWT2NQOXFoLUdVTml5UWp4VHU3VlpMNnRKcHdKWTRPMHpHd2VNVEk1ZjlSdEJ6NmF1ZkRfcEtiRUIwNE5IYjB1MENwa0t0LW9mT2xHN0hib1ZacTBSSWViUk1TUm4tREpUTkc3cTkyYUY5UXl1VWQ4dFg0bHBHLVczdHh5SW9vTHNDSXJnd0UydzM4aVNsMVNMcW1Nazl3eVU3WjhqeF95SXMxUdIB0AFBVV95cUxOamF1WlF4WDl2ZWVFUjdaU1BNWHRlMzBGcXNYRzltQ3RmMER0Z01neWhpR2RvQ0dBZ0FZaWNpX1Bsd2RhOENsUTJlbm1yTUdjY0hGcWdHanZBbUxnSTQ2VjZnN0FVVFVkRHMtOWZRUnpLN0ZOX09mRHZmeDFLa1Z2U3djRGY4ZnNZdUZ3OTdxMFlTNE9pRHNCWXF1Sm5Ob05jMGhVYmFFRUJCSGZCZDFwUzhEclBGcjVWelQwYjkwTXF6ckpaSnhyTm9pWV9YeFI3?oc=5",
-        "date": "2026-11-30T16:47:00+00:00",
-        "source": "El Economista - Últimas noticias económicas y financieras"
+        "title": "El Gobierno aprobó el RIGI para una petrolera latinoamericana que invertirá USD 1.068 millones en Vaca Muerta",
+        "description": "El Gobierno aprobó el RIGI para una petrolera latinoamericana que invertirá USD 1.068 millones en Vaca Muerta Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSnRJZDZkMVl4RU43RjZkazVvdmlPUWlfTy0zc09CZ0Y1djk4SU5ncm13QmVNVXNuQzNKWnctWkttbEk4T1pndGxXWmRwdDNob21TZ0ZacXdWbnB5Nk55Z1FuZ1djQy1YX1R0b2tTcnZydnUxT25hWXIxSUQ0MWFNYktJN1dxRGVqX1pjck5TbmFWUmdkcmlvX2l1MWNQRXdDd2tMeVdIMFRSc1lvak9YWEw2N1ZkVEJaWGFsbzR2TjlNUWlMN0ZBNGN5bENaR20zTm81MmR4S1gxd0dicFBhZDlCOWd2c2ND0gGDAkFVX3lxTE5ZdHNpbDJwVVoxNnZNTEhtTl9OaTVfOGJXenRSa1QwQk5KRUlnMVhWSFJMNmZqSzBVUXhTdldjb184YXY2SF9tT1JtSXJkQW16dmlyeGpvcW0wN2VDRk01b085Zy1xVTVvdkJhTVh4UWFHX0t2M1laYWNCRHdQb2wxRXo3ZlZubzNsSnhYcGppX0J0Q2xzU2VaYldndDM2eHVnSlVFbXJIQ2R5N1RIa3dZYWJzT0RZelFPMm15RUI1Rkc3TnVfWmJ6aTJnT29XeWVjcms1Tm43NFJ6Zzctc3FzaEFxc0lFZmE5cHp2NmdqenE4T2FocWtNdkUtYUxtM3h3S1E?oc=5",
+        "date": "2026-12-01T15:44:00+00:00",
+        "source": "Infobae"
       },
       {
-        "title": "Argentina LNG: cómo funcionará el proyecto para exportar gas de Vaca Muerta desde 2031",
-        "description": "Argentina LNG: cómo funcionará el proyecto para exportar gas de Vaca Muerta desde 2031 https://www.noticiero9.com.ar/",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkd1Y1paMWlRZE1ESlJpRmw3WVNKTmJNb1BZZXVaaXFRQW9TUW1EVVJpUVRJTkhtQkNBY0c5eUNOVDBHMFJZSnBuLTFmUkF5VlFZbnhkZ3VqZGV0eFk5VHA2X0xoUGt0V3cyQzZzRm4yUG9wSXp0ek5WRHEwX1ZHcndxTWtPTm9RR21hVkcxT1B6bGdjeEpoc204TXRKUGZpbEpBeWJ1R1BEc1BMa1R0QmxSS2FpYzJzWW4zbmhn?oc=5",
-        "date": "2026-11-30T21:31:26+00:00",
-        "source": "https://www.noticiero9.com.ar/"
+        "title": "Los detalles del proyecto de YPF para exportar gas de Vaca Muerta a siete países desde 2031 - TN",
+        "description": "Los detalles del proyecto de YPF para exportar gas de Vaca Muerta a siete países desde 2031 TN Argentina LNG: cómo es el proyecto para exportar el gas licuado de Vaca Muerta Página|12 Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta El…",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUxzN2tzWnNfU3pSWGJ2clUyMGZtclVGX01LWVZXNGcxNW8zYXpTcm90UjM5anNBSzVQdExuaF9pamctcFM5d0xlRUt2VnU3aFRKdW00WlVtemNUVl8tREdTN1c3bFd1c3lyekN4dDZhU2ZnMFVkZDJnWFR4QmY3Z2FCNXZiZm1rV1lYcFBNRVlwbnRvVGlUN0lOQ2QxZlRFcVFQWTJIQ3BnblNLa1ZKYzlCd2EzOHlhYUlnUUZKT3lsQk1UcHRoLUNn0gHeAUFVX3lxTE9NOGF4VGFaRVRjLVJ3ZDY2ekRzVVhHTWZkRXE3YXJNbWJGcVBaS2xkRTN2UzFMeGVNdE1tRGw3ZjVnbEs1SlJPWnEzMzRyTHZuUzB3YXlyWGJCTk1IMzlxV3VabDdEb1BrajRTYjFqampPTUY0N2stQ1NreUxhTWFTeGpwdl9mOXlJN3llc1g3VDZ4VGppaFlYY3lWTTBjY1BNNFhQZmVQRjZYeEduUlFYMWtsZkMxUndiZnhCVDY0dl8ydzlMaHowMm1xVy03ajN3Q2ZvdFg0aE52ZjVZdw?oc=5",
+        "date": "2026-11-30T17:37:46+00:00",
+        "source": "TN"
       },
       {
-        "title": "Las cifras de Argentina LNG, el multimillonario proyecto para exportar gas de Vaca Muerta",
-        "description": "Las cifras de Argentina LNG, el multimillonario proyecto para exportar gas de Vaca Muerta El Periódico de la Energía",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGtmNFVncVdQd25KMDYwMV9DMF9oek9FQm8wLWx5TkItaERiZUZHT1JzaldscEdtSjlodWF1X05uQnlXTFZpOGJhRE5xWWg3c1c3SHI0T0Y4VjZlSXJCbmswQ2FjRVA1YWNSRFgtdWp0UHRlU0lHUHpoYmFoNlBhdE5UenRfTVpzLVJEZW1VYV9LRzY5TFA1QlNjMVAtY2x3R3VuT0RlaUtrM2QzbDJhZVM3LTJSOHlBSGQ3LWRVZ1Q1Zw?oc=5",
-        "date": "2026-11-30T20:48:40+00:00",
-        "source": "El Periódico de la Energía"
+        "title": "Fundación YPF llevará el Instituto Vaca Muerta a la Comarca Petrolera",
+        "description": "Fundación YPF llevará el Instituto Vaca Muerta a la Comarca Petrolera Neuquen Informa",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFBmaUJQWmlIRV9sb0R2dEF0M2U1eXhFNms4LTFDRjB6RGdxbENYclo1ZWQwbWwwNHBFQ2lqMy1LdklyNEFPVlhCZGdPTUVmQ2FVaUNaLVNWSkxwTGpmV2txbHpDbTVZNFhJTnRCR0RBZklzMG51cDYwZEowb2tBQ0ZwenJyYmNqWHR6RjJNYWVta0g0a3JZVVFLSmUtcGNnN1B5a0ZrbWVvQno0VDN5TlB4WDRDN08xVVRhN0xqR2Y1NFpWM2NteGRR0gHPAUFVX3lxTFBtUTBWeE9RemswT0NCcmtQM3BZdUZ4YWcyQmMzTnJNbHpFejZ5WDRkMF92OXZ6eE81QU1aTTJCUVlPWHo3N2JKb2N3ajJEdWU2MnJjM3Y2QlF0MzdiblpqcXFoWFlzVExuZHNNbWlxM3dybi0zVGg0dzZseW9jendjcVlHaF9NZTNKMU1ydjAtNndfLTBnY2dhUTd3eEFmcHpYdVhockFrcTlRRXBHMTZXaWhRNFdiQ2N1MzFpTTIxb1FaVTFmMjJuSGx2VS1VYw?oc=5",
+        "date": "2026-12-01T14:30:32+00:00",
+        "source": "Neuquen Informa"
       },
       {
-        "title": "Vaca Muerta: Esteves anticipó mayores exigencias ambientales para las petroleras ante el crecimiento de las exportaciones de GNL",
-        "description": "Vaca Muerta: Esteves anticipó mayores exigencias ambientales para las petroleras ante el crecimiento de las exportaciones de GNL Diario Neuquino",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORVdkWWtETHVmX2pHdXN4eFBKdWtrWEFmeXFuTHRWVnVpNmdTeUdKZVhMbVd4bGM4RTNlSDNjbk03NTVwR2djUXFtTC1ETEQ5emNVX1JBQzNrOVFfS05CamZMM2VhMTJobzVzRkU4dTk2MGprTlZYUWFiTXphVEYzYUxWNGRaZ2VXc2VjUGhxd19jYk13M2k2Y3ltX3h3NzZKUkh2VlBiUi1zaDE0NVIyYnZnYTM1c1NQUHAtR0NmNk4xNTlRMG81ODRiT2lFcVJPa2I2N0g0aFlmVDZjTFV6dktWZTA0cGpVQ29OMnVKRQ?oc=5",
-        "date": "2026-11-30T21:57:51+00:00",
-        "source": "Diario Neuquino"
+        "title": "Plaza Huincul y Cutral Co tendrán una sede del Instituto Vaca Muerta",
+        "description": "Plaza Huincul y Cutral Co tendrán una sede del Instituto Vaca Muerta Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUh5SW42WjlVOWhsRF9tUVdpa0RuYVcyVEF5ZVU2TVlkTlpCS0llUTBtd01VaTd5amdJYUZEek9KRDB3SThTdERucXhUWFV1bW9QSWhYS0ZIY2ViNVdpc3BGelNnNUJkVlZFYXAxc2lkZmpRNzA0MngxNkIzWUxBbHQwcVF2Y0JmdTZXdEttTXVWM29ta0dZQzhlUnlrVGttTnNjRHhsOFdMbVB3NlZlODJpc9IBuwFBVV95cUxPczduTmk0SXhoTVp5cFgySjlFU0lfMm1lOGNxYXF1RllxSXg1QVg4a0ZGUkpVUFJYcHpWZEZ1dHlxdXBSX0dabXUwR3pHS1Ffamtjbm1QR25XOVoyVUJWdTVXLUxHay1kMXdDWHVhbGxMdXctUlRFbUpVZ3JKZWVNck1MSi05bVc1b0ZJVTRsNTdScTlGQUZQMDRSbDVwaDQ4RTU1YnBIVWVLVnY3aUlxZ0tUUEtiVVIydDd3?oc=5",
+        "date": "2026-11-30T18:25:49+00:00",
+        "source": "Diario Río Negro"
       }
     ]
   }
