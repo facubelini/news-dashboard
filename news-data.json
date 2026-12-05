@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-05T02:11:35Z",
+  "updated_at": "2026-12-05T11:25:33Z",
   "categories": {
     "Microsoft": [
-      {
-        "title": "Microsoft quiere acabar con uno de los grandes problemas de jugar en PC",
-        "description": "Microsoft quiere acabar con uno de los grandes problemas de jugar en PC 3DJuegos",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ044SkVkajRpZzhWVGd0bXRZdk03c1RYcXRwOEV0dE9ub3BhdW9NNzk1QmRUQVV6Nmc2dkZOUnV4eUFGVmUxNHJQdVZaMnlwR3R1LW16MXRjeFFnamlqVnBiSjc3NVZsS1NldGxUUk9hd21TaHEwUkEzXzhPWFNCaGFFeUROeWU0WnpBdFl3NExlSXEtMkHSAZsBQVVfeXFMTU0yUG5tQVVxcUNiSkx4c3JGSFpXMm03bFNIWVkxQk9Ya3lBbHRsVThLelZFckVRSTladlFENGx6Tl84Vi1GVzZfYVBERUNUQ0hQb3J0SFJhNFBjN183Y21kcFh5cG9GMDhiYTZXTHV0NEl2b2RMQUhiMUxiZ2NIU2liNGVzb3VkbDR3YU5YWkhLUF92d0tYNTBacTA?oc=5",
-        "date": "2026-12-04T07:16:20+00:00",
-        "source": "3DJuegos"
-      },
       {
         "title": "OpenAI, Anthropic y Microsoft alertan por los riesgos de la IA y piden acelerar un nuevo sistema de cifrado",
         "description": "OpenAI, Anthropic y Microsoft alertan por los riesgos de la IA y piden acelerar un nuevo sistema de cifrado La Nación",
@@ -31,6 +24,13 @@
         "source": "A24.com"
       },
       {
+        "title": "Microsoft quiere acabar con uno de los grandes problemas de jugar en PC",
+        "description": "Microsoft quiere acabar con uno de los grandes problemas de jugar en PC 3DJuegos",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ044SkVkajRpZzhWVGd0bXRZdk03c1RYcXRwOEV0dE9ub3BhdW9NNzk1QmRUQVV6Nmc2dkZOUnV4eUFGVmUxNHJQdVZaMnlwR3R1LW16MXRjeFFnamlqVnBiSjc3NVZsS1NldGxUUk9hd21TaHEwUkEzXzhPWFNCaGFFeUROeWU0WnpBdFl3NExlSXEtMkHSAZsBQVVfeXFMTU0yUG5tQVVxcUNiSkx4c3JGSFpXMm03bFNIWVkxQk9Ya3lBbHRsVThLelZFckVRSTladlFENGx6Tl84Vi1GVzZfYVBERUNUQ0hQb3J0SFJhNFBjN183Y21kcFh5cG9GMDhiYTZXTHV0NEl2b2RMQUhiMUxiZ2NIU2liNGVzb3VkbDR3YU5YWkhLUF92d0tYNTBacTA?oc=5",
+        "date": "2026-12-04T07:23:25+00:00",
+        "source": "3DJuegos"
+      },
+      {
         "title": "Microsoft en la mira por el ruido de un centro de datos que funciona día y noche",
         "description": "Microsoft en la mira por el ruido de un centro de datos que funciona día y noche Infobae",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmVZUTNaeGRDaHdmTUpyS2ZKN3F4UDBvMXg4V1FVUjJjNUFWeEdvbzNuN0RlczZSN2c0MzQzR0I0NmRIZTBZNXJTNDZnOUF0cVdiaEUtbjVkakdZcVc1eFAzU25FRWtQTndzei1VSnEtcHVxLUJNb3F0Rk4tcHFJek90ZzYyU21VeG9CdUUtQU5leTFNMUJ1OHJaRzJuMGZaLXh0RU44azFueVZ4TmRKN21ualJoZzEybHNmZ2FwTdIB2gFBVV95cUxOQVRHSmt1b2xfQWhNbE53aHRSdGhrcUdQRWg1UUZ4UzZ0N3ZiY19aaFRibC03NFVBUmJ2N25mZkYxbXpMVTd1MWtoU2tESkxYSkk2VzZ0ME82WW9IYXhobUFMY1FlSE41VVo3dm1uSzNKT0lvMWc2M2dOQUNVRHQ3N2tiLURFZUpkWmxzc2d1bmhUa01EbFViQzllelUxME45YjFDYk9oR2t1MnV6VVlYSjRQMzhsZHE1NkhYdHVkOUNYUnlPcDE4UThjellNcVpzcC03SUFPQmE4QQ?oc=5",
@@ -38,18 +38,18 @@
         "source": "Infobae"
       },
       {
-        "title": "Resumen de la caída global de Microsoft, Outlook, Teams, 13 de noviembre",
-        "description": "Resumen de la caída global de Microsoft, Outlook, Teams, 13 de noviembre CNN en Español",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDJJb1BsZFZTakhUVzlrYTFVZ05PZGhzOTZSTHBPMjFGc0FwZ1ozV0hIdjk3b0U1ZzJtVUFuWDFHYlNvTnVVd1UzWVdsakFWR09DTDhjZC1tT0xtZkxHMzJ6QTd1MlV1QVJJMFoweGltT293SWdnREV0SXE2OFNab19aZEVmbTFIM0NKSjVjUUhxdXlQSUpETnl3T2Nwa1paYTFSdmR6N1o?oc=5",
-        "date": "2026-11-13T08:00:00+00:00",
-        "source": "CNN en Español"
-      },
-      {
         "title": "Las 7 reglas de Bill Gates para proteger a los humanos de la inteligencia artificial - TN",
         "description": "Las 7 reglas de Bill Gates para proteger a los humanos de la inteligencia artificial TN",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ01hUmdSVE9fQ2l5ZFBEWmNSVnZ3NEVqMktfSkhqLTZPU29EQmhydC1wLVNRUks1LV9lSW1fcTg5eS1tLUctUi11NUFNMEhWQ1A2RllHb09JdXpacDhmZHhzUDI5cDNGV281MTZLTnFiV010a2VpUm0yLVFDVWtpeERMczNYNW9fQUlxUmlnQnJGbzhkZjlWWHhucUJ1WjUwX1FQMEdSTElxZEVzdUhrd1ZUUkNwM3VmaEVTMmdxQm1FU040VXlmTW5B0gHeAUFVX3lxTE9adWNUcW50MzhDOGQ3TTJUOWdEN3c4bXNKSGNCMXVpZHZUVnp6NzdlSGxyUUlTRXU2Y1Z6Vk9kNFlKWmt1OEJwMTBzNUVBRjlmOHdvSXFEQ3puOGcyWGlGMk5NT0ZLTnlvNERUYkZJSUQ4SWFwb21mYTZFcnVCZ1lNejY1MGQtZ19UMVQzMngyVXc0YlRXaDNQeHVfQXJabVpsRkZxTlNMZDlVZjdNX01pMVBCTFhxNlJtTXBwbEo0UkVfUnJQNUQ0VzBqSWgtXzhVbTBlZjJsR0lhcHRkZw?oc=5",
         "date": "2026-12-04T21:37:50+00:00",
         "source": "TN"
+      },
+      {
+        "title": "Bill Gates, fundador de Microsoft, advirtió que habrá ciberataques masivos: “Me sorprendería que no fuera así”",
+        "description": "Bill Gates, fundador de Microsoft, advirtió que habrá ciberataques masivos: “Me sorprendería que no fuera así” Radio Mitre",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNVJGMVNvUTY1ZFpUUzRxMmlnRHFDMF9kZ1E2TjByMFBiMlZtdnE3c2t5c05GWnMwRWJTTFQta0ZQWVl0c3FUQ3lEZ0VVOW9MOW9pTS16amZDOE1hOE9RZi02SnRwdFpzSFlrMl9VcnFoNmo2dldFTnNfaTY1a0ZVNHh5YmlXVktZSXp3TjdpWWRLT2V5ZEpxTjZjd2FMODBJblpOWHdYVl9WQXpYRkxSN1d4TTZ1cE9RZFRqaXlKSGpzQWIzVnMwcWlQUkFGbVdoRHpoX1RZSnBhZw?oc=5",
+        "date": "2026-12-04T19:56:50+00:00",
+        "source": "Radio Mitre"
       }
     ],
     "Marketing": [
@@ -61,32 +61,11 @@
         "source": "Provincia de Buenos Aires |"
       },
       {
-        "title": "Casi 7 de cada 10 comercios del microcentro de Santa Fe vendió menos que hace un año",
-        "description": "Casi 7 de cada 10 comercios del microcentro de Santa Fe vendió menos que hace un año El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOSmZNZVREU2J5MDZvdlFlV1hkTGxZZUxRS0d6TG1US2h1YzBGeHdXcVFKSl9TSmpSMjJPcVdVX1BpNHNjaFJFZloxblpJX2hKMHhzYzFjUVhIU05lZW5CcWtvREMzRktkSTlqODlyRkxXWERXVmlvYWYtZzVDdVM2SFppa0l1VThaVkxHcmQ5Szl3bmRhcjRSR29FV1JpX2VHbTdjb3c5cG1KNjBRNjBlUlg0Qk1CbW9YaFlCT25wU3NabnNnNXpueGRFN3ROa0JJS0JCdThLNVE3MmJzNUM0NG1MdEZhRkVYd1NtTnE2UjFBenNmeVNTWVVST1VlYUd5RC1KelItNlZNVVMwZzFXS05BOXBWMnVHVmNjU0s3ejRMLXJ6eGVKRlBWRjdRSzE0TS1iT2RR?oc=5",
-        "date": "2026-12-04T09:01:50+00:00",
-        "source": "El Litoral"
-      },
-      {
         "title": "Realizaron una capacitación sobre marketing digital en la UART-UNPA para emprendedores de la Cuenca Carbonífera",
         "description": "Realizaron una capacitación sobre marketing digital en la UART-UNPA para emprendedores de la Cuenca Carbonífera patagonianexo",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTVF0cFRYT3JNYndPTFc2VGZScGUtaURmWFB2MlIzRmNYNmpYMm5JMTlmcUh1NjBoZEJwOVVyaDNXaTl2S3d2Z1BIZVpTWjQ0MDdNdDV3TW5LNWlzTzU3OUJqSzQydk9ORkFwRW82R1BCdjAzZFJRU0xhZ3NZSkh0V0dMV3JqZUNIT2JEWmN6Wi1MbU03Yk4za2pfSkRTSmxmQzZQTGFnU2Y1OTllekkxcEMyRXctZDJwbmtMWG1aY0ticG8?oc=5",
         "date": "2026-12-01T01:41:00+00:00",
         "source": "patagonianexo"
-      },
-      {
-        "title": "La red social tomó varias medidas para limitar y señalar el uso de la IA, ante los riesgos de desinformación, infracción de derechos de autor y pérdida de calidad estética, entre otras. A principios de septiembre, Instagram impuso el uso de una etiqueta a los p",
-        "description": "La red social tomó varias medidas para limitar y señalar el uso de la IA, ante los riesgos de desinformación, infracción de derechos de autor y pérdida de calidad estética, entre otras. A principios de septiembre, Instagram impuso el uso de una etiqueta a los p Instagram",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vX2VVX0tPV2F6aVZSeGlPbXdSS2ZFb1ZKLTRnajRweC0tNDRtZHZIOHB6RnViX1ZPaFAyejhWalFaVVotTm5nOG9TZF9aa2pnYXc?oc=5",
-        "date": "2026-12-03T21:56:24+00:00",
-        "source": "Instagram"
-      },
-      {
-        "title": "IA en publicidad LATAM: 8 de cada 10 ya la usan",
-        "description": "IA en publicidad LATAM: 8 de cada 10 ya la usan El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0Vhb0RsOS1YdW96RTVwZGpwNHlpbUNwVVgxaGdZRFU1OGNkVzU1M0VwYURDX2hpMFF6clhTVVYtMGxVNkVvYzFYZEV3bGhYR19rZUUydlhRUjFGM3A4RXVnV2F0WXVvSEU5SXNKRkNSdEdfcUdmYUZGakMxRVJ2a0pWTQ?oc=5",
-        "date": "2026-12-04T20:39:36+00:00",
-        "source": "El Ecosistema Startup"
       },
       {
         "title": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores",
@@ -96,20 +75,55 @@
         "source": "gualeguaychu.gov.ar"
       },
       {
+        "title": "Casi 7 de cada 10 comercios del microcentro de Santa Fe vendió menos que hace un año",
+        "description": "Casi 7 de cada 10 comercios del microcentro de Santa Fe vendió menos que hace un año El Litoral",
+        "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOSmZNZVREU2J5MDZvdlFlV1hkTGxZZUxRS0d6TG1US2h1YzBGeHdXcVFKSl9TSmpSMjJPcVdVX1BpNHNjaFJFZloxblpJX2hKMHhzYzFjUVhIU05lZW5CcWtvREMzRktkSTlqODlyRkxXWERXVmlvYWYtZzVDdVM2SFppa0l1VThaVkxHcmQ5Szl3bmRhcjRSR29FV1JpX2VHbTdjb3c5cG1KNjBRNjBlUlg0Qk1CbW9YaFlCT25wU3NabnNnNXpueGRFN3ROa0JJS0JCdThLNVE3MmJzNUM0NG1MdEZhRkVYd1NtTnE2UjFBenNmeVNTWVVST1VlYUd5RC1KelItNlZNVVMwZzFXS05BOXBWMnVHVmNjU0s3ejRMLXJ6eGVKRlBWRjdRSzE0TS1iT2RR?oc=5",
+        "date": "2026-12-04T09:01:50+00:00",
+        "source": "El Litoral"
+      },
+      {
         "title": "Emprende Joven llegó a Avellaneda con cursos de inteligencia artificial y marketing digital",
         "description": "Emprende Joven llegó a Avellaneda con cursos de inteligencia artificial y marketing digital Noticias \"d\"",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOTQ4N09xRXpCczM4QlpmQ2lLWjZrdDJKVTR6X2tZMUVtYk9iaVJ2VXZQc2sxc1lrSnZoemFtX2ZVUnhmX0ZMSlJBNWpwVDg1SzZLbXkwczJpQU1XWnRxRmFwS3doRGw2Y0d5VmprOUJiSkZBdXplLUpuU0dMN0ZGWExZM0tSNngyNEJTallrZFB6MmN0aFl6YnQ2NXV0ZDBjbjBqTDQ2a2Mxal9yTXBWc2Y1OTJFTWtVeWNQUndoV1FBdDNleXJpSjlwOW1GdnhTaWpVd254YXlvaE1BVFo0?oc=5",
         "date": "2026-12-02T21:24:04+00:00",
         "source": "Noticias \"d\""
+      },
+      {
+        "title": "IA en publicidad LATAM: 8 de cada 10 ya la usan",
+        "description": "IA en publicidad LATAM: 8 de cada 10 ya la usan El Ecosistema Startup",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0Vhb0RsOS1YdW96RTVwZGpwNHlpbUNwVVgxaGdZRFU1OGNkVzU1M0VwYURDX2hpMFF6clhTVVYtMGxVNkVvYzFYZEV3bGhYR19rZUUydlhRUjFGM3A4RXVnV2F0WXVvSEU5SXNKRkNSdEdfcUdmYUZGakMxRVJ2a0pWTQ?oc=5",
+        "date": "2026-12-04T20:39:36+00:00",
+        "source": "El Ecosistema Startup"
+      },
+      {
+        "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
+        "description": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB) Municipalidad de Chacabuco",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXhFUUZzS1FCQnpaQXpXZGZHUmNTQ2NPdC1OZmI4Mzc1ZzE1N1RjMzFxbjFpTmVKQlN0aGJWdDJkdXVNVFJKVVFoMXAxOWdtS3ZUbHBsbC1sSVhRU0d1ZkRTN05WMmUzOWQ0T3BmRWdIRlBmTGlfU3F1eFVhdEZLZTVPZ3BSamxBZ3RneEh4cWZETlZMenZibGVkeWJzWEowS1JkMWFPaEdjLTBOMGVXRg?oc=5",
+        "date": "2026-09-01T07:00:00+00:00",
+        "source": "Municipalidad de Chacabuco"
       }
     ],
     "IA": [
       {
-        "title": "Con la ayuda de la inteligencia artificial, China habría hackeado varias agencias estadounidenses",
-        "description": "Con la ayuda de la inteligencia artificial, China habría hackeado varias agencias estadounidenses Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPejFpRm9pVnZ2SGtVTkRvVWtCYkpTVFV3Ykp6emRUVm5FNDJGaXRTZnE2RG5qeW00dGxjM1l5S3ZxNnNLNU1qODhMa095eDVDX29mMkZGQ2FjX0xJTXFoT2dsNVJfVUZrSVdOTXVMbC1HcTJnS3JreEMyNThLMExlWGQtOGpqdHlyYWFQcW1kOEIyTTM5MlpMZGU1TDRBM040cHE0SllNeTVEUWNIWWJuUTUyTnd2LTRXLTBocnZhOGtQTURIQ3NkeDNmSlpLQUY2YTV4OHg0ZDA1VGVwZXZYTE1SSEVRUmFtX1BPdzhGd2HSAYsCQVVfeXFMTTZwNE5LclhiQTJYc0o0X3RrVG9TVVUwNVgtVUN0a3BkcTZ3UVlNbzVteDhZMGdOSjJ0ZDd2ckJ6bWF0NnRUVkFLVzRQQ3VVY19NR1AwWktlMERhMy15SGxQYUp4VTNYbFhSRzQ1RnBPUTg3RTItOFlPSWtMdUZvckFTMC1FMldDejNjNTZ2SFNNNy11dVBiNFNkUUJKMVA2eVBrT1RtOWI4RGg1VmdwVVhjaFlES0JOR0hweVZ6VFdVWi1fSno0a1MtOHljcS1YMHhjbzQ4YjhWY25YRW1IMU1HREtHUThhWUJxSmthNzhlVVFhcS1feUl1QWc3ODRTVnVNYWFkV2pCdHZJ?oc=5",
-        "date": "2026-12-05T00:02:00+00:00",
-        "source": "Infobae"
+        "title": "El arte generado por IA busca legitimarse en Art Basel entre recelos éticos y comerciales",
+        "description": "El arte generado por IA busca legitimarse en Art Basel entre recelos éticos y comerciales EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTERBamhYS2hIMG10cFI1MGhzQ2N6U3hUcF8tVEhpZ3ZMdHZ5SXMxMm1ZMDlsX05pZVJrdDMteVVha3EzQjdpMEgxQ2h5cmtINWQzSkdQWjhHNWFTX2dFdFBqSjd5ZDJsY2c1UEtiUE9tbERnNnNHbTB0QXRpTUlqVlVCcDUxQlZsVWtwMDFCZFZCZGtwa1hJSEJoWkF4R2xJaG1neTA3a2RtWF9XNG1iQTU1VlRkS29pRlZmZmpoS3RQb3hDYnfSAdoBQVVfeXFMUGpqRDRPTWplYXdibkdKYUphRjk2NC1IcmtSZ3RTN1JrWnBOZ09ZQjhXZ04tZUdoUWYtSGtCZmgydnI2MEN6XzlTSGNjeFNCV0pOVHNNaDVhckJ2aDBaTkFWX2htTFZ6Z01QaEdUWDFzc3lIdTN4OTFXX0JyWU53SmVSWmI3RXk4QmJ2cjBWaW5pdUktbGVZdlJvcmN2cVliUjI2ZHViUXRWeXZ4NmJjNWdNU3lDZ3ZlT3plZnhjc0FlQk0wb21ZWlBFWmhNQ3FBX1VCZnVHSDRnMmc?oc=5",
+        "date": "2026-12-05T09:30:00+00:00",
+        "source": "EL PAÍS"
+      },
+      {
+        "title": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+        "description": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\" Xataka",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGoxbWJfUTFkVFZocTEwQmtQQUZVN3JORkp0V0xsMWY5VjlFYmhMSWwxSXpCeGpmNldfOGpLY2pEOTh6UnFKWndXR0VHNUpTalR2Vkt6M0pPT2JUUTlhZUJTVFBfc2NTUmJySm9laFJNTXJydVNmYVNqRWMxRkRXVUVQMDZkTE4yVEloZUNnMzBVWGFZaXV4Z2RNcVlNLWRoZzBzZ0RlWk1BcEl6U1daVzZVSWs1S1oxMGVyaGIwVi1YdWloQlc4R0Rla19ELXVYdFQ2WTJuQ21oWkVyNVHSAeMBQVVfeXFMT2g1SV9VSnRFbFg4VWZjSWV6dDc1RkpGOHNSbHJrUnRYMUJLeTVRSXg3UkdORzY2QmhrbXRtUWdlVGVsWUR6TGdCU2VQUHFpenhLTkZLYUR4RW5neXVpWG1ibHdsSkcySjhyQjBOR0hZYnZwb0FJek9qamU2d2Z1dUVwS25FdVVpQkxYSVNUeEx6Ul9GdUtMVFFLanRHbFRqRW1BSGdNVEUwNDlzZ1NwSWUxNGhidzlhZldzajQ0MmMwZmxSc2c1MXRNUFgtYWEtQXlCSGhQS3N6ajQ5RGhpTmM1QnM?oc=5",
+        "date": "2026-12-05T11:00:26+00:00",
+        "source": "Xataka"
+      },
+      {
+        "title": "La IA inquieta más a las chilenas, al mundo rural y a quienes no terminaron el colegio",
+        "description": "La IA inquieta más a las chilenas, al mundo rural y a quienes no terminaron el colegio EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHU5QjlaSGhncUd1U3hvVGJxSWVIS1Y4eVZaSEpnVngzYVdrSVc2TnZkMGtMdDNhMDJvaEFjaHdyR2FOUUxRckNrWHNKTy15WmRGa3lQUVFCVkFkYlM0d0dWM25Ea3dLSjhjT0hZSmNNeFBpaEZuc0swdlFBWV9QaVhsVWF2Vm5SVUZmR1BKcmlBU2otcHk2X21pRldPbUgzaDlnRHpmT1pNMGhQUF93cll2WGduMFNRZWtSUXdYdGtURXFN0gHYAUFVX3lxTE9vUFVzczJRV2NLQUVzakhnbFdkY0QzdDdkTTVVRjIwNndwUXQzaEZmWWJHbnk4bWF4d3ZSOHFKRDh1dEZKRGlYVkptSHdMQUlyMEotMTRMVDlPMzdHVUpWdTFPYnRQUFJNT1hPbnpjaFh1ODNoV3hhTFEtbEZMd2tXXzNmQnltaW1kMF9GVEg3bDh2eUZFOS1GdHZlZ2o1bEl3OWRnSVhhS25zbVpWSjg5SXB4ZWxuZDAyUlg5TTcyTnVvMkc4WDdPcmo2c0lNSnFMQTdiRGs1OA?oc=5",
+        "date": "2026-12-05T09:30:00+00:00",
+        "source": "EL PAÍS"
       },
       {
         "title": "Bill Gates publicó una carta con siete medidas para usar la inteligencia artificial de manera beneficiosa para la humanidad",
@@ -117,6 +131,13 @@
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNXBpNURpZUlMdllPMld3akh1enh4cEQxMGI2TnJhdFNZSEZmR1RzQ0NnbzMweENKeUFIYVIxQUpialFKQ1h2cmhtMmo2TkpXdmgwcnowQ214eEhUMnNCOUNGN01jMFVQN1h1OHJFRWJUNDhycUU0bVlPaUNta3B6Wlo1Sy13WjhfaDQxZE8zNlVUQlMwazJzMjF0WGhyRG1FYmpvVGVleGVqajRCbldVTXFZajh0Nm15RzBkVjNLb29LSDVtM19ZSlYxQTVNYU9YbEdGM29kNGs3MWc?oc=5",
         "date": "2026-12-05T01:39:00+00:00",
         "source": "La Nación"
+      },
+      {
+        "title": "La inteligencia artificial y el nuevo valor del conocimiento: una revolución que transforma la economía",
+        "description": "La inteligencia artificial y el nuevo valor del conocimiento: una revolución que transforma la economía Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNekJVRGtSNGZ2N0djQk5EM3VqTWY1YnMyTG1ZZWpMcklUUW9Vbk95cENrQXl4SnNydjRJYnVDcjZ6VHVhRkNyMnlFX2gzMDdBbU9BbkdGb1pHX3lHa09Qam1jWWZDTlQ4TFZkWHJpTWNSTlFzVkZXU1d6aFZURXNVMUxFRnpfWGxPR0VJN2FSRmx4bVp5Ync1eGd5SjVfaldWekFGMFg0ck4xTTBucWQ2ejAtUWR0dURuTmpzODNKMlhRa2N1SkNTSUhnVlM4aWtWaXJkVzBmYnVocE5Kdmhj0gH6AUFVX3lxTFB4YWVPTjk5TlRNQ3BCaXp2TUpYbm9Vc0xTNERCTGwtOHJTSks3NUtKTmtfQXp5V3poM25OU3ZKeHhBcEpYcGFhaDdyelFLdERiTkRwYU9qNG44dEVSTU9XTGhTMHBEdGtWZjFWRHhNaU1oMlR5dE1mN1dxRmp6YzdSYlhhU09oZ1lmdUZhSlQ1b1c4amtZVkJlUDV1c2VVNWNMb2c3c1cxM19MWEtnSnhIYlJhdXRWSkYwU0NOT2N4ajhQQnJyVy1MUlV1RDVkN29kSGxpNmF0dlF2enh3MjBBT0JaWmJ4TUpuRXZqMFBPNTdvQ0VGcE5yRHc?oc=5",
+        "date": "2026-12-05T03:30:00+00:00",
+        "source": "Infobae"
       },
       {
         "title": "Jueces y especialistas ponen la lupa en la inteligencia artificial y su impacto en la sustentabilidad de los medios",
@@ -131,27 +152,6 @@
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbS0xWTJEVnpCWl84ZnBhaTF2Q0tsaXRCenM3WVh3c01rbHRSdWpqdWlXU1FaZTQwTE5TN2RjekxRc3BPUGFnYmRtbHYtOEdOQm1ZUl84Slo3M3lUYUJycnRha3RBMEY5S3lVeF9NQ255S1FmZzdzWFAzeUt5UzZ3SnBTY2J3UEZmZjNMZmN5SDRPZ2pBb2xjMmJyUkxrOFVQM2taTDMwVmRLSXZzTE5PSmY0aVJGVHRZQloxamVKdWRTdkRoakdqSlg4Ym9uSHltTFVXcEFteHhnUHBNbzN4Tm5R?oc=5",
         "date": "2026-12-04T18:20:10+00:00",
         "source": "unsam"
-      },
-      {
-        "title": "Inteligencia Artificial. Desafíos para el 2027",
-        "description": "Inteligencia Artificial. Desafíos para el 2027 rosario.gob.ar",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGtoOTRJOU1JOERLS2lHUzN0OUZlY1RfanpMZ3o5SXZGSXZRM3NWeVZ3OEZla3YtbEJDeVN0ek5KWW81ekFlTTZqRlozbkJYM1pnVXZqeFM0SEZhRkVUV21jZDVoc2w1TVhTZ3Y4dVdPWHFmZkotMXMzTUp1blpsWmtDcXR6RmM?oc=5",
-        "date": "2026-12-03T18:09:47+00:00",
-        "source": "rosario.gob.ar"
-      },
-      {
-        "title": "El intendente de Córdoba busca reducir los plazos de convocatoria electoral y regular la inteligencia artificial en campañas",
-        "description": "El intendente de Córdoba busca reducir los plazos de convocatoria electoral y regular la inteligencia artificial en campañas Página|12",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc1l2c3lvRXg0enB6ZnBvQ1ZNZDFnQU15aVNOWHJ5bWQ5cFpSdHJUMEJZVUpKdl9UN0d6aV9lNEVqNVdnRHAtd0lwZXZXb2NNdDJzVExkcm5yLXhYVlNYWEZGVTJDaE9ITDF0c0hhemE2OWFCbVBwV3pWdEJLOUZXMWVTZk1kSG5GVlJxbTJfTzg3MVNvbXNjejZDVHNRSVRjb20xYjhfMUExclRoV1RSTHlSbUltTk5PN3ZuQ2EzeWdUY3M1TTFzdkJ1RDRSMHBkVE1PWHlTakNpT1dQY3ltRjJZVm9qQjVLUGJTeTNJTmtQcVJyNkdN?oc=5",
-        "date": "2026-12-04T15:13:45+00:00",
-        "source": "Página|12"
-      },
-      {
-        "title": "Compras con inteligencia artificial: cómo funciona el sistema de agentes que ya prueba Walmart en EE.UU.",
-        "description": "Compras con inteligencia artificial: cómo funciona el sistema de agentes que ya prueba Walmart en EE.UU. La Voz del Interior",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmFjdmRnNDlZVnpTcmZDX0tJakg3M3hWNWMxMFpfa3BYVUJnNFZ6VENIaWpMaDE2c3hsVG9ZNDVLZVI4ZS1oSEtWb1k0MDd0VVNaM2dkbWZESWp4aXhON013Tld4Y1pFbG04Ul9nREFlcTk3YlNIWHVWT0MzUUpYZU16cmhJSDhxc1FYMmc2SHlkaXFJZUtzQzhRZnMzUXI5M29iNzZCZHJ4YV9hY2pCYjJRVHUxcm1pM2N2UG9VWnc3OUdtN3ZxWFpVR2dFZlF5WHdKNUw4SXc4Z3c?oc=5",
-        "date": "2026-12-04T16:34:52+00:00",
-        "source": "La Voz del Interior"
       }
     ],
     "Vaca Muerta": [
@@ -163,18 +163,11 @@
         "source": "El Economista - Últimas noticias económicas y financieras"
       },
       {
-        "title": "San Juan mira el modelo de Vaca Muerta para impulsar su desarrollo minero",
-        "description": "San Juan mira el modelo de Vaca Muerta para impulsar su desarrollo minero Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0ZtTXRQcWd4Vm9xNGcwQ2V2SmdXRHNrazVoUTM5SEswZ1F4bW1CZUNGUkJWY0ZaQk5RcUE0OTJWZFdZNm9OOWQxam1SNUFXaGRfbXFUbE1VMF9vLUFFUTlZUWpCc2ZUcWdkcko2SnJ3bUJmVWc4Y3dOSUNYaFRSTmdydGk1VUZycDhHcUFjTllnMGozN2VsR2ZVeHZjcHhHMmRvTVFFcFJtNkxZTWpr0gG3AUFVX3lxTFB1Z1BPRXRQWWVaY1c3anJReEJrQW5TMnl1c0xqYnJsVklDWVY3Y2xtTFVBbE92REx2YmpvS0wyTnk5U0NPV0hLM3NEYVd5NjR3aHpJbHRTaUVPal8tLTA3UVJEWE05djVSWkxMRFJvMXlHWDJxODE1MjZMWkVyT19zQlQyM0E4OVA3Q3lnQUNwZU5JTnZtT3VSVlgyMXN1QldCSzlscF84RVlvMWFZMmJtaTlEU1Ywbw?oc=5",
-        "date": "2026-12-03T19:30:00+00:00",
-        "source": "Diario Río Negro"
-      },
-      {
-        "title": "Milei dijo que Argentina tiene “un Vaca Muerta en la cordillera” en un encuentro de industria minera",
-        "description": "Milei dijo que Argentina tiene “un Vaca Muerta en la cordillera” en un encuentro de industria minera Perfil",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT1pXNEdDTHlEcGRjTmpkUlpaM01nRE04aG44Smk5dGZYZVRJWnE1cDVDYWVGT0VsbVpRTDl5VW9TUFgydG9DYVdZMU4waFNncVZIT0lTTXl2eEZETGd1Ri1oZ3FWNDVWb2VvVFp2bndINEtWazNnYlpTY1lKNzBhMFJ1aEh2THdIVDBRVHBjaUUySmQ1?oc=5",
-        "date": "2026-12-03T03:02:10+00:00",
-        "source": "Perfil"
+        "title": "Neuquén abre su mapa petrolero: cómo son las licitaciones para buscar nuevos socios en Vaca Muerta",
+        "description": "Neuquén abre su mapa petrolero: cómo son las licitaciones para buscar nuevos socios en Vaca Muerta Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWY1MmphVXhmc2dBcEhlQmswVWREN3hWRlpXTWtremhJVUMweHRaQmVqaVJDUUdCSlB4ei15OUdTSFVpUnpheTJHeU43RkM0SW1LVDdkRjU4QVJhMEE4NTlKdTFHWTJhQVVpVnpDNkpaQ3RIcnBjRjBsUDNVOXdDQjBFbll2N25ZVTRYZ2VLdTlFZDBHaXI2eUpNTmhVS0ZnUEU4dXJBOW90STc4MVU3VnM3MTBqSWdMN3kzcFFHZVJPaG85NWV3WDlXeTU5ZTTSAdQBQVVfeXFMTlpWZ0QyYVRxbVppQU1keHZvQWFDWVF3MjZBRFRidDVVWlNSeDNWNGZhazNqZWJjTk9jek1jdXp4aGl4Wl9OcnQ1enVSU3l6bld5emFOcm10MFd2VzNjdHNKS1pnMUlOc2U0UE1sNGxIZnNLNk1UMUJxcF9LaGxzcHVqMXh5dGZ5ZFh4djFrdmlmS3JQVmNLeW5Na19zRGNURXUtSDlZVVU3ZnYwT0pXcEFYVFB0ZURzempyd2d6X01EdzdfLWdfSmljVkdlbk1ZYjJwTTU?oc=5",
+        "date": "2026-12-05T02:55:00+00:00",
+        "source": "Lmneuquen.com"
       },
       {
         "title": "El megaproyecto de YPF para exportar gas de Vaca Muerta",
@@ -184,25 +177,32 @@
         "source": "La Nación"
       },
       {
-        "title": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL",
-        "description": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL Perfil",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS1VYRGNZYlJ3WUtMVWQ0WUVoOERpdlVTZi1Cd3FHenJTOTdIVk04Ump0U2k0NXM5NkhJdEpWUnpFRjFBTDgxZkdIREpsdEVXc1RxSlBfS3VMdGdjUkJMak9FVHJRd0N2ZEZKQ0VrY29qMl9IbDdLN2xoVDNkQ3RGd0RMN3l3RjhLNmdSU2thLVR2LUowY0tRaUtzS2tNT0h6MDl2MnVkNGpHSF85RWZVQWFSb09lcFhYY29vSkVrOWd3eU5HODRqdHdFTlRZemlzdnRWYzcwMjVxVzZ3bWJHLVVkNWlieTQ?oc=5",
-        "date": "2026-12-04T23:31:16+00:00",
-        "source": "Perfil"
-      },
-      {
-        "title": "Cómo la exportación de gas de Vaca Muerta impacta a favor en las PyMEs santafesinas",
-        "description": "Cómo la exportación de gas de Vaca Muerta impacta a favor en las PyMEs santafesinas El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUhlXy1JSmV0bXhBRHVaM2k0dmpLQ3VGMFgwR1Nxdms2X0dSX2d1S0VHeV9ma3pxTU4wUVhUWjVYVHp3enlhV205aS1EMEUtc1llUEsySG9UY24xTWZ5R2hOUDZJcTZGVXBoQjMtX3I1S0xhNXhGRG5JQVFWM3oxeGpDN19Sb2xoTTdZN1h3cXhZUnNFX1VFcV9xZ0dwVldyVENSTUNDRXE3a21GWTAxcmFEeTRFaW4wYmVKbC1RSjc3eVppYW5wSTZxV21XWFo5UFU4R1BjN2tfVHN6WlJ1b19LX2U?oc=5",
-        "date": "2026-12-03T09:34:46+00:00",
-        "source": "El Litoral"
-      },
-      {
         "title": "Por el boom de Vaca Muerta, la Argentina se acerca a una cifra histórica en producción de petróleo",
         "description": "Por el boom de Vaca Muerta, la Argentina se acerca a una cifra histórica en producción de petróleo Infobae",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbW1OZFdUU0o1Vjl0cVZURTZranFrZzgxTlZTWVFFUmpfRzZScWxDWE04bmtkV05TSmdHbU45TXM2U2RkOGMxWnR1ZnpRQmx5S0pvblBaQWtfRE5DM2tjWkg4aFNsV1VtZUhzR3dVOWhnRkdaYTd6VW1taU1uM01MeU80MzFfc2JZV3FzOTRORG1xR0RJdXl4U1ZVQVdWNGRLNko4M2ZrTllMbFRONHBvenV5b0E0YndCYU1IcnZRbE1ORlc5bkhna0ZxRFZDZDMzMzJqaERpenR0Z9IB9AFBVV95cUxQSHZxYkZJb1NablRkeFZlSUdQckVoa3B4QVplLWMtdkROaXhjWEx4ZnVyVjg3dzJuUzNqaDZLdUVkU2xPSGFuZUJRUUg0UWpNNUc1YXhXRFc4VlU3bjdUc3VlaGwwWElqb3FUZWd0Tk9WVVBSSmhYSWN5QlYzLWJUajlCMWF2Y2JJV0sxY293THZjWlZ5eXZhMTZRS0JyY3BLTEp3TGxIbE5odVhfMFQ5aGlnbUpFbFMtbXdKbWNpSGpKczA1c0dBMlpCRDJFT0pnMkpaU1ZndUJUckdfeWN6d2NkeU9RWDFDOElOcDFndVNFWUFo?oc=5",
         "date": "2026-12-04T05:17:00+00:00",
         "source": "Infobae"
+      },
+      {
+        "title": "Energía. Más allá de Vaca Muerta: los deberes en infraestructura y en planificación a largo plazo",
+        "description": "Energía. Más allá de Vaca Muerta: los deberes en infraestructura y en planificación a largo plazo La Voz del Interior",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHZjVlUtTnlzNFUxaWR5Y1NybDZHWVAtWUpiT0RzRnp1cTAzVFNfbTFSZ0N5czVkMFRuV2J1Rmt3OG9ISWp4SWFaRjFLNy11NTh1ZERyTlVRRGlJdXRLdFRXUElIQW40aHJNWi0yNEd0bnZzQVpPakNDWWFvSDhaZWpRN2VLUlFHZFVSMWV2amF6WnNZQWZZbW9LSnhWbkRlSkhrOXUxY0tXLUJFTElUcnVlcld1bk9yNlE?oc=5",
+        "date": "2026-12-05T03:02:00+00:00",
+        "source": "La Voz del Interior"
+      },
+      {
+        "title": "Grupo ST refuerza su apuesta por Vaca Muerta: acordó la compra de Neuquén Pymes SGR y Parakeet Capital",
+        "description": "Grupo ST refuerza su apuesta por Vaca Muerta: acordó la compra de Neuquén Pymes SGR y Parakeet Capital Ambito",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmNHVE1WQW1tYng1VzlKWjUyVDlpYV9nZTA1VVd5ODJHMmRzeWdfcmVGSks1UzRPSFJ3NzRYM0d4WkNFQnFNQkl0Wk56WGhlaVY2dnVzT1ZiakNidWYyUzhzZVBaRWplc3VHMWhxakNoUVRPMzNoMmVGbnp5RHBtVzV3R1R5MHVJTGk2TjROVXlQVmpISXk0Y0pITWR3RTJISXp5Snd2YXBQM0pFU2E3X1pYcmNuaTVZTWxGaUYzWEVrRTVNQTZoc0hQaDJTeWRw0gHWAUFVX3lxTFA4aldyT1A0Qm1qS05VeU9YYXEwMG4tLWgwRnBhS2Iya2NuXzdWc0FsOU96eF9tTTBaZEJ0WDgtM1ZwMkxtSW8tLWhnTVNwa1JuN0x0WU5rdVlqLXVnTV9JcnNwaUt4ZzFJTzZhbXJzTUoxRVRrZm9mZ29rUmE4Uk1KNEdKNzFzWEdJTUxpSVJKcWRPZU51ekdXOExiVklDSmFDc055dk8tMUEzbWtEQUg4YmNEX1BtaXRBU1JMb0pJOUl0akE4ZFFWZXMzOXpKOWljcWxkYnc?oc=5",
+        "date": "2026-12-04T17:40:00+00:00",
+        "source": "Ambito"
+      },
+      {
+        "title": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL",
+        "description": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL Perfil",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS1VYRGNZYlJ3WUtMVWQ0WUVoOERpdlVTZi1Cd3FHenJTOTdIVk04Ump0U2k0NXM5NkhJdEpWUnpFRjFBTDgxZkdIREpsdEVXc1RxSlBfS3VMdGdjUkJMak9FVHJRd0N2ZEZKQ0VrY29qMl9IbDdLN2xoVDNkQ3RGd0RMN3l3RjhLNmdSU2thLVR2LUowY0tRaUtzS2tNT0h6MDl2MnVkNGpHSF85RWZVQWFSb09lcFhYY29vSkVrOWd3eU5HODRqdHdFTlRZemlzdnRWYzcwMjVxVzZ3bWJHLVVkNWlieTQ?oc=5",
+        "date": "2026-12-04T23:31:16+00:00",
+        "source": "Perfil"
       }
     ]
   }
