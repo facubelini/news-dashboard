@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-05T19:46:09Z",
+  "updated_at": "2026-12-06T01:24:39Z",
   "categories": {
-    "Microsoft": [],
+    "Microsoft": [
+      {
+        "title": "Microsoft cierra la oferta de salida voluntaria a 60.000 empleados en Estados Unidos",
+        "description": "Microsoft cierra la oferta de salida voluntaria a 60.000 empleados en Estados Unidos Infobae",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTg0UDV5RjNLRXlHQlRUSV9NS3h1aE93VFh2SGdOTm1LeHFVWWdFNTBVWEF4QUJRaTRfSktndjU4d0V5d0lpZWVXU1NSMUgxNXYtMi11cU9rejZNdmhLcXAyZVU5Y2drdWRzbzg5bF83UFd1dXhGRjR6bFdXeUZwVXF0dWFySVAzSWd3UUhlZDV0X3dkblZhYUtqbGVkT1Jmc2trNW5vQnd6ZGZobWFESVJ0c2l6Y1g5NTNnakpuSzllRTN3cmNTUmV4SU4tUmvSAeoBQVVfeXFMTUswcTQzOEFQM2ZKVC1WUmhSeC1fUTlHVWswVHozUXpra0dwWXBvUnl5MUZUMm1qNnhrdjkzWWw3RXpWWWZNVGx6RjBuZ3NHamlOZ01jRjJ5WnV3VnN5U2JZaW5MMWo2dEFTdzNtay1pc3BfLTR1RUN5NWp2aTc2WjF0SWl2NWJMUEVmTXpKSXRNYXZrb0cyXzhuVDczdHpDUEQ5TjVDOGM4YTgzZ0JacldvQXNGWTVnZFcxcG4wS1NiTm00Z3Jydl9uLXg2dHhGcGFaTEFUNGl4ZkhTV1ZWaXFBUHZFczBHMUF3?oc=5",
+        "date": "2026-12-05T14:00:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "Microsoft quiere acabar con uno de los grandes problemas de jugar en PC",
+        "description": "Microsoft quiere acabar con uno de los grandes problemas de jugar en PC 3DJuegos",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ044SkVkajRpZzhWVGd0bXRZdk03c1RYcXRwOEV0dE9ub3BhdW9NNzk1QmRUQVV6Nmc2dkZOUnV4eUFGVmUxNHJQdVZaMnlwR3R1LW16MXRjeFFnamlqVnBiSjc3NVZsS1NldGxUUk9hd21TaHEwUkEzXzhPWFNCaGFFeUROeWU0WnpBdFl3NExlSXEtMkHSAZsBQVVfeXFMTU0yUG5tQVVxcUNiSkx4c3JGSFpXMm03bFNIWVkxQk9Ya3lBbHRsVThLelZFckVRSTladlFENGx6Tl84Vi1GVzZfYVBERUNUQ0hQb3J0SFJhNFBjN183Y21kcFh5cG9GMDhiYTZXTHV0NEl2b2RMQUhiMUxiZ2NIU2liNGVzb3VkbDR3YU5YWkhLUF92d0tYNTBacTA?oc=5",
+        "date": "2026-12-04T07:16:20+00:00",
+        "source": "3DJuegos"
+      },
+      {
+        "title": "Bill Gates presentó siete medidas para regular la inteligencia artificial y reducir sus riesgos",
+        "description": "Bill Gates presentó siete medidas para regular la inteligencia artificial y reducir sus riesgos El Litoral",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbFZBY2FwUkRTSlFBRVpYLWp1czE5VnJQUHp2YTh0VUctN3U3MVdEWktKNGJjME5icmpmX1cyRng2RDdWVVg0dlNHT1pRSDlxRGFpUUs0UDRSQXdPeVVuVU1ZdDBwc0hlWmdUVjI3azhPMkdvbm5MVVlKUmVZM29NRk5icF9XTW9JS3lMcnlma01iOUJGSHNheENJRVpLVGpZTXg1M2M2QVFERFFFWGtMY1pENFhULVZnVjdCcDdwZURKN2hFYXc3V1kwMmZMeXZpZFFhbDhFYUpmakV3SVU4R0Q5WHY5bjFsVmo4d3lpb19hU0RPdF9VOFNNLWxndjdfQnJZUXRMMWpoTFpaT3A0dEZKWlhGbXdRUzRFbWdUQlE?oc=5",
+        "date": "2026-12-05T13:00:41+00:00",
+        "source": "El Litoral"
+      },
+      {
+        "title": "Resumen de la caída global de Microsoft, Outlook, Teams, 13 de noviembre",
+        "description": "Resumen de la caída global de Microsoft, Outlook, Teams, 13 de noviembre CNN en Español",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDJJb1BsZFZTakhUVzlrYTFVZ05PZGhzOTZSTHBPMjFGc0FwZ1ozV0hIdjk3b0U1ZzJtVUFuWDFHYlNvTnVVd1UzWVdsakFWR09DTDhjZC1tT0xtZkxHMzJ6QTd1MlV1QVJJMFoweGltT293SWdnREV0SXE2OFNab19aZEVmbTFIM0NKSjVjUUhxdXlQSUpETnl3T2Nwa1paYTFSdmR6N1o?oc=5",
+        "date": "2026-11-13T08:00:00+00:00",
+        "source": "CNN en Español"
+      },
+      {
+        "title": "OpenAI, Anthropic y Microsoft alertan por los riesgos de la IA y piden acelerar un nuevo sistema de cifrado",
+        "description": "OpenAI, Anthropic y Microsoft alertan por los riesgos de la IA y piden acelerar un nuevo sistema de cifrado La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRkYzQmplTkg2ZHRJbjdCNlFHbFFHYnRnbFRvSV9RdkprNTM1U1F0RmhWR2czZTRJMmQ4d2NNajB4cXdTOXFMR2JBajNYbFladU16V1ZLcjdGd1ctQTN0NjBPV29odHZkSmRiMU1aMTU3Ymx6SUpCb29wQ3NLdGVhX3Z4ekh6TU9wUzltMS01T1dMNVViUDFCMnJhUmRFWkE3dENXV3p0NW1Bb1lXSkpyMEZZWHdmcGdxQmVHTWVfT1dHc2I4cGpyWVhaTWFZZWYtWFhnYWttYnl1U3o0NGE4bzgxZXI?oc=5",
+        "date": "2026-12-03T11:03:00+00:00",
+        "source": "La Nación"
+      },
+      {
+        "title": "¿Por qué caen las acciones de Meta, Microsoft, Alphabet y Amazon?",
+        "description": "¿Por qué caen las acciones de Meta, Microsoft, Alphabet y Amazon? TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5cWdHVWE5aklnUVVmdGx0YVAzYTY5bF9BSEpDcmxSQlJMbUhPQktEM0RlMUFNa3lLem9EX2JxU2I2WldyZWtyM2tfWF9qY0pfMG9oQVBsS3BEcWttSV8wLXAyYkJMUQ?oc=5",
+        "date": "2026-12-03T13:52:33+00:00",
+        "source": "TradingView"
+      },
+      {
+        "title": "Google, Apple, Microsoft y otros gigantes tecnológicos lanzaron una advertencia sobre el futuro de nuestras contraseñas",
+        "description": "Google, Apple, Microsoft y otros gigantes tecnológicos lanzaron una advertencia sobre el futuro de nuestras contraseñas A24.com",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN0tPSUZYRkQ3Y3o5UmlmNlY5am1fb3hMclN4cVE1SC1vLTNtZzg1NXRhVVJfWHVtbTlrMTVlb3ZJMmNpZGg0dlRwSTl4LS00S0JZS1d6ZHhyS0ttelE0OERiTXd6NmZqZlBLZFJFYm42c3AtSWZpU0tXWGJfS0RQN2FIcktlY1FWQ1lndmtyRnFpM0pTX3BHRXZoZnBDZFJiemVKNEtPWC1RYnl5M280OXpSbGt5NDJvS1dGNjlKRDRUd3dlMHZVc29NYjgyaUVpbmpBSW5BQ09SYlXSAeABQVVfeXFMTTNnVW9oeU5helN2SktFaHNpc1NYMVBOOFhLWnRYUjJQdk90VTFfVzVLVWdUT3Z4Zl9TOWRfa0xVZC1JT3VFNzRjdmpHc0JEN050STRoYmIyb0E2Qk43cXlFcVV6SjJycXl4SFpfRFluR3dDZEk0WF8yZU1HNm8xbGNadVNVT1dHbThuSEdwWDBCOU9JOHoybXljMTRPWE1QZWlfX1I2MFNNeVdmOGw5MmZBSWtwZ18xRUZodlg4WURsYjBqLVItOHZiaTk1ZzA2MjJ3QzU3eWVOM2xBSmRxS0I?oc=5",
+        "date": "2026-12-02T08:00:00+00:00",
+        "source": "A24.com"
+      }
+    ],
     "Marketing": [
       {
         "title": "Realizaron una capacitación sobre marketing digital en la UART-UNPA para emprendedores de la Cuenca Carbonífera",
@@ -25,13 +75,6 @@
         "source": "El Litoral"
       },
       {
-        "title": "La red social tomó varias medidas para limitar y señalar el uso de la IA, ante los riesgos de desinformación, infracción de derechos de autor y pérdida de calidad estética, entre otras. A principios de septiembre, Instagram impuso el uso de una etiqueta a los p",
-        "description": "La red social tomó varias medidas para limitar y señalar el uso de la IA, ante los riesgos de desinformación, infracción de derechos de autor y pérdida de calidad estética, entre otras. A principios de septiembre, Instagram impuso el uso de una etiqueta a los p Instagram",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vX2VVX0tPV2F6aVZSeGlPbXdSS2ZFb1ZKLTRnajRweC0tNDRtZHZIOHB6RnViX1ZPaFAyejhWalFaVVotTm5nOG9TZF9aa2pnYXc?oc=5",
-        "date": "2026-12-03T21:56:24+00:00",
-        "source": "Instagram"
-      },
-      {
         "title": "Repasamos la última edición de Conocernos: innovación tecnológica, experiencias de estudiantes y formación en marketing digital",
         "description": "Repasamos la última edición de Conocernos: innovación tecnológica, experiencias de estudiantes y formación en marketing digital MisionesOnline",
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjRJYkhPX200dVBDMmM0cF93bjhvMVFSYkFzT0haNWVRSDMzVk1ablBKbDFnUGk4b3R6LTFSX25IOWtleTA3UDVqajJKWDJobjI4ektWRThlOFdWNS1XWG9NbWlUbmZrb3NnNmFUNXQ2UVl1SVJOc1JVOG9hQmJCZHBGcTZiM1lzMFV5N2prTkg1Wkt4VjQwM25fU1huSTFrUU94OXlQMHNyUWxMakMxSHU2QW4zSURhVXpLWUEzdUhrV3JTS2Q3QnRGMWVnTFI3NjRaTU0tNlk0WmFhVnpHUTRKNnlVNHd5dEZyNE15UXhDMEVNR1hz?oc=5",
@@ -39,18 +82,25 @@
         "source": "MisionesOnline"
       },
       {
-        "title": "Educanext lanza curso gratis de gestión comercial",
-        "description": "Educanext lanza curso gratis de gestión comercial El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNemlTbXFYMmJFa3BQOGVaRGZTWnpnWm9hQmRObUctaEZNWU1Xdk10cnlsdnA4YnJiLWxiNVlIZ2ZTc2I1bUc2QU9zTkJfZGFQUlJINllxbzJJOEhURlRZN2kzWGZyV1ZXdjViMVVNMnN3TWYzaHROamc3eTl1Q2hBNmJ2XzJPd28?oc=5",
-        "date": "2026-12-05T04:03:30+00:00",
-        "source": "El Ecosistema Startup"
-      },
-      {
         "title": "Rollins mantiene calificación neutral en UBS por cambios en marketing digital",
         "description": "Rollins mantiene calificación neutral en UBS por cambios en marketing digital Investing.com España",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbXgtZVlOMnhPODFlMmU4M0VBZUNTYnA1UjVzS0hMMVVWVElKSFdrY04zWC0tYVFmS2swOG1fdmdCbHFBSXlCMFR2MGoyVmRMNktkc0I3MEZNZkZERHJlNnE1aXhTVDNERXVYWEt2OUZzV2oyX3BJYXBDLWxleVVNSVozUmFIWGV1Z3lrdGxfWk9jQU90RXlQa2xnaEswV0NTbW5zbGFHNUdmS3RVVURocURPWHBxeXRfNlJSc2RKY1RYQWQtNG1RYWdxNHhhYXhZbGc?oc=5",
         "date": "2026-11-30T11:19:00+00:00",
         "source": "Investing.com España"
+      },
+      {
+        "title": "La red social tomó varias medidas para limitar y señalar el uso de la IA, ante los riesgos de desinformación, infracción de derechos de autor y pérdida de calidad estética, entre otras. A principios de septiembre, Instagram impuso el uso de una etiqueta a los p",
+        "description": "La red social tomó varias medidas para limitar y señalar el uso de la IA, ante los riesgos de desinformación, infracción de derechos de autor y pérdida de calidad estética, entre otras. A principios de septiembre, Instagram impuso el uso de una etiqueta a los p Instagram",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vX2VVX0tPV2F6aVZSeGlPbXdSS2ZFb1ZKLTRnajRweC0tNDRtZHZIOHB6RnViX1ZPaFAyejhWalFaVVotTm5nOG9TZF9aa2pnYXc?oc=5",
+        "date": "2026-12-03T21:56:24+00:00",
+        "source": "Instagram"
+      },
+      {
+        "title": "IA en publicidad LATAM: 8 de cada 10 ya la usan",
+        "description": "IA en publicidad LATAM: 8 de cada 10 ya la usan El Ecosistema Startup",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0Vhb0RsOS1YdW96RTVwZGpwNHlpbUNwVVgxaGdZRFU1OGNkVzU1M0VwYURDX2hpMFF6clhTVVYtMGxVNkVvYzFYZEV3bGhYR19rZUUydlhRUjFGM3A4RXVnV2F0WXVvSEU5SXNKRkNSdEdfcUdmYUZGakMxRVJ2a0pWTQ?oc=5",
+        "date": "2026-12-04T20:39:36+00:00",
+        "source": "El Ecosistema Startup"
       }
     ],
     "IA": [
@@ -62,11 +112,11 @@
         "source": "Xataka"
       },
       {
-        "title": "Juez usó IA para redactar una sentencia y no borró el texto que lo delataba",
-        "description": "Juez usó IA para redactar una sentencia y no borró el texto que lo delataba Infobae",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVllNSy1TOHBEaVpvbkpHU2VrcFU3WnVpX0FaZHd2TmNVS2pQY1lwdEZ6RkFrMWdrZkI3QkxBdTN3aWxnTDRFckV2UFVzYUtKd1ZlVWFBNGhkV2YtdWo4OUpVM3VRZURDSUpLRk5TZERYQXpDSEcyOU81a21DcDNsTFhVNy1FWERBOVFCMjc2dnNfWHhFMjdpZFlscVRUODY3UUw1SWcxVU9LVzljS3RyNzFDSE1FSGfSAdIBQVVfeXFMTVZ2OElWeUppcm5jd3FMZlFlbC1iaFRrUktjM3Yzel8tSWQwWS13TlB5THU5OWZyeUZTalZLak1XWFRlRHRpSWZzQ0Q5Rm1FQlVNcVh3QnFDTS1PaFFydGwzTHVHeGt5SGNMUVlKaGx0ZVhMUHZtazExTkE2UXZxV2Z5eERpUXljcTFTOE5QOEN1amIwbGlFNVJNeXA1dC14TXU0ZFUzQ3RZVzgxVUR1SXZvQ3VuMTZNMS00RlRRZHlaNC1tbFIyMm9RWnNxWGJwQWx3?oc=5",
-        "date": "2026-12-05T18:52:00+00:00",
-        "source": "Infobae"
+        "title": "¿Habrá Superclásico? La contundente predicción de la inteligencia artificial para las semifinales del Clausura",
+        "description": "¿Habrá Superclásico? La contundente predicción de la inteligencia artificial para las semifinales del Clausura Olé",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONTJuUlQ5RTBfLTJYSGcwb3N3RHQzLW9lR1RxOW5mYlh6YXRvcUpDampmV2lBa2gybTRYVFJleXFjek5TTzJDdlNvUkcycGRtNUJDU2tVUTJnT0hRNFhNVFpDT1hiZVpFOXh6RzBvVXVnd3Y2b0E2TF9RLXVEQ3ZNSk55eEhTY21hcThadFdxM1RTMWh3MjUtdW9ZZ3Fnb1hyUXdCLUtVMzlKQ2RuTEFPNS1DTmphR1RHLVhzZFpzLWV6VWpzTS1mTVFISkFNblk2SE9mYjBMUE1xSXJOZmpWaHBCS1E3OHNUTHEwX1Y0Q1pUZ9IB9wFBVV95cUxPY2lSQkFQRFZLc3IxbXVpRFRCZVdzejVVTzB4WG9rWjdNMEplUjNCbk1TalBVX09GQklnbVJGQXBlbnNZQzc3VVhSSElTWW9vZm53cndaQjVkWmc0OHA3cUNHZHFxUzQzc2Nqa3hpcDV4Q1d5RTlwbnlNdlBZbnFPdmhha2xCMHlFYUJoLXRxNFhUMUpEeENQaG9QY0NxMVBVeDF4VGx0VlJmYl9GczZOUGlZS0pvRTNteUk1NEJSMy1zcU8tUW5iQzNuT0hOS25vWkt5bE1CLVZyV29vYmNRYVB1WlN2MTZrR1dudFdHNGUtWjVPb21j?oc=5",
+        "date": "2026-12-05T23:31:36+00:00",
+        "source": "Olé"
       },
       {
         "title": "El disciplinamiento sexual en la era de la inteligencia artificial",
@@ -76,6 +126,13 @@
         "source": "Página|12"
       },
       {
+        "title": "La inteligencia artificial y el nuevo valor del conocimiento: una revolución que transforma la economía",
+        "description": "La inteligencia artificial y el nuevo valor del conocimiento: una revolución que transforma la economía Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNekJVRGtSNGZ2N0djQk5EM3VqTWY1YnMyTG1ZZWpMcklUUW9Vbk95cENrQXl4SnNydjRJYnVDcjZ6VHVhRkNyMnlFX2gzMDdBbU9BbkdGb1pHX3lHa09Qam1jWWZDTlQ4TFZkWHJpTWNSTlFzVkZXU1d6aFZURXNVMUxFRnpfWGxPR0VJN2FSRmx4bVp5Ync1eGd5SjVfaldWekFGMFg0ck4xTTBucWQ2ejAtUWR0dURuTmpzODNKMlhRa2N1SkNTSUhnVlM4aWtWaXJkVzBmYnVocE5Kdmhj0gH6AUFVX3lxTFB4YWVPTjk5TlRNQ3BCaXp2TUpYbm9Vc0xTNERCTGwtOHJTSks3NUtKTmtfQXp5V3poM25OU3ZKeHhBcEpYcGFhaDdyelFLdERiTkRwYU9qNG44dEVSTU9XTGhTMHBEdGtWZjFWRHhNaU1oMlR5dE1mN1dxRmp6YzdSYlhhU09oZ1lmdUZhSlQ1b1c4amtZVkJlUDV1c2VVNWNMb2c3c1cxM19MWEtnSnhIYlJhdXRWSkYwU0NOT2N4ajhQQnJyVy1MUlV1RDVkN29kSGxpNmF0dlF2enh3MjBBT0JaWmJ4TUpuRXZqMFBPNTdvQ0VGcE5yRHc?oc=5",
+        "date": "2026-12-05T03:30:00+00:00",
+        "source": "Infobae"
+      },
+      {
         "title": "Bill Gates publicó una carta con siete medidas para usar la inteligencia artificial de manera beneficiosa para la humanidad",
         "description": "Bill Gates publicó una carta con siete medidas para usar la inteligencia artificial de manera beneficiosa para la humanidad La Nación",
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNXBpNURpZUlMdllPMld3akh1enh4cEQxMGI2TnJhdFNZSEZmR1RzQ0NnbzMweENKeUFIYVIxQUpialFKQ1h2cmhtMmo2TkpXdmgwcnowQ214eEhUMnNCOUNGN01jMFVQN1h1OHJFRWJUNDhycUU0bVlPaUNta3B6Wlo1Sy13WjhfaDQxZE8zNlVUQlMwazJzMjF0WGhyRG1FYmpvVGVleGVqajRCbldVTXFZajh0Nm15RzBkVjNLb29LSDVtM19ZSlYxQTVNYU9YbEdGM29kNGs3MWc?oc=5",
@@ -83,35 +140,21 @@
         "source": "La Nación"
       },
       {
-        "title": "Las 7 reglas de Bill Gates para proteger a los humanos de la inteligencia artificial - TN",
-        "description": "Las 7 reglas de Bill Gates para proteger a los humanos de la inteligencia artificial TN",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ01hUmdSVE9fQ2l5ZFBEWmNSVnZ3NEVqMktfSkhqLTZPU29EQmhydC1wLVNRUks1LV9lSW1fcTg5eS1tLUctUi11NUFNMEhWQ1A2RllHb09JdXpacDhmZHhzUDI5cDNGV281MTZLTnFiV010a2VpUm0yLVFDVWtpeERMczNYNW9fQUlxUmlnQnJGbzhkZjlWWHhucUJ1WjUwX1FQMEdSTElxZEVzdUhrd1ZUUkNwM3VmaEVTMmdxQm1FU040VXlmTW5B0gHeAUFVX3lxTE9adWNUcW50MzhDOGQ3TTJUOWdEN3c4bXNKSGNCMXVpZHZUVnp6NzdlSGxyUUlTRXU2Y1Z6Vk9kNFlKWmt1OEJwMTBzNUVBRjlmOHdvSXFEQ3puOGcyWGlGMk5NT0ZLTnlvNERUYkZJSUQ4SWFwb21mYTZFcnVCZ1lNejY1MGQtZ19UMVQzMngyVXc0YlRXaDNQeHVfQXJabVpsRkZxTlNMZDlVZjdNX01pMVBCTFhxNlJtTXBwbEo0UkVfUnJQNUQ0VzBqSWgtXzhVbTBlZjJsR0lhcHRkZw?oc=5",
-        "date": "2026-12-04T21:37:50+00:00",
-        "source": "TN"
+        "title": "Bill Gates sobre comparar la IA con los PC e internet: “no se parece a ninguna otra herramienta inventada”",
+        "description": "Bill Gates sobre comparar la IA con los PC e internet: “no se parece a ninguna otra herramienta inventada” Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWTlXYkR3UTBCaEhsWEgyYWJzY3pMSWd6Zk1uTkg3MnFGcGZQcG15eTlyc3JzSlN0QUJ6dWZIX2RIN1hpcHQzY2ozX0VZUzZSYUZjRmZhWnZHLVphXzJiazZDUkdsaFlqeXJWb2VHM0Y5Ml8yLVRwbm9vbDJkTTBsMlg4clRtai1YNnBzUl93Yi05cTdiWkJ4cEdyc0h4bnJMeXppR1dSdTA4QTA3R3lFS1BYTjk0bWc3VDdIaFhnRnNSVXVZR0RfQXFjVFR2NVlQQnR3YkFxWlZaQ0JDR2fSAfgBQVVfeXFMTTJ3SUpQMG5CVEcxa0tnWnBMcWdRMEQwMWY3UERNektueDlvR24ycGs3UURDdnZjX2Q0aFI1Z1VFLWtONmV5N1JiRG5IZ1l2VWdSUlRkdHNISGVNRFNIVTFWaGYyRlBidHdiVUFSTDh3cUZDUWpKaEczZ0dQUkdFOWFjUGZkajJfXzBXekQyZTNiZ0FiaXRHd242cFM5TEFPemZTYzNVR01ZTTdudVR3WHVqWGxScXdpb3VRQ0NuODBTejZQbEdpdGZXY3ZsSkF6RGgzZTQ1TF95RE0xeDdUTmROREc3R3AyWHRuSF9CX3FkcUp1ZVZrd3k?oc=5",
+        "date": "2026-12-06T00:02:00+00:00",
+        "source": "Infobae"
       },
       {
-        "title": "Bill Gates presentó ante el Congreso de EE.UU. siete medidas para regular la inteligencia artificial y proteger a los usuarios",
-        "description": "Bill Gates presentó ante el Congreso de EE.UU. siete medidas para regular la inteligencia artificial y proteger a los usuarios Perfil",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQnEyTHIwT01yNVJ1S0tkVVUyQzdkMDNuVmlveS1vQURRWm5GeElJVVd2VFhvQlM1M25Va19mWjhTVGNocHkyR05maEJ3bGE4aENRSnJ3eGZubmFhMExDTE4zWEItX0tjVVk4Z0hzQm1UUVZHRFczLW51MUloc25ydGdldy1COElnZGlNeXFKeDJtSTVEMDE0ODVrM2R2Q0NMSjhINkIwMTNmSi1ndmFmRlhoaXEwVFQ5UnRFRzhlMDc5QU1IMkNPVGJPTE9WTE8xblRoQzRIV3ltUURSemthZHdQcFdXMjR3alJUcmxWQ0padmJLRmJZWXc0cThjRkdYUzNvZnRxNA?oc=5",
-        "date": "2026-12-05T14:30:27+00:00",
-        "source": "Perfil"
-      },
-      {
-        "title": "Jueces y especialistas ponen la lupa en la inteligencia artificial y su impacto en la sustentabilidad de los medios",
-        "description": "Jueces y especialistas ponen la lupa en la inteligencia artificial y su impacto en la sustentabilidad de los medios Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMmR0SkdTOWNkQTk0ejhxZkhhV2plNTg3QmpfYktOZnFuc1VwbW1ua1BNSVdpeUVSZ0d1eEQtZTNpelIzQnBtdnBoQWFicTBsUUVkcGRkN1dmQWhrdTQzMllQdG1XdXF4YlZWY2tqb1Y5RWU5QkxGR21lUk16UXF5Tm5RSnhuMjBFVzFBZFJEUGxKTGg4Y2pjdDNsZ2V6MXJmQ0NDR0RWdHRmbFlJWHBmTTEzZjZmbnBkZ1d2UEY4emxhNlBBM2VPcGpvaEQtdU40Zmc?oc=5",
-        "date": "2026-12-04T22:06:54+00:00",
-        "source": "Clarin.com"
+        "title": "Bill Gates presentó siete medidas para regular la inteligencia artificial y reducir sus riesgos",
+        "description": "Bill Gates presentó siete medidas para regular la inteligencia artificial y reducir sus riesgos El Litoral",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbFZBY2FwUkRTSlFBRVpYLWp1czE5VnJQUHp2YTh0VUctN3U3MVdEWktKNGJjME5icmpmX1cyRng2RDdWVVg0dlNHT1pRSDlxRGFpUUs0UDRSQXdPeVVuVU1ZdDBwc0hlWmdUVjI3azhPMkdvbm5MVVlKUmVZM29NRk5icF9XTW9JS3lMcnlma01iOUJGSHNheENJRVpLVGpZTXg1M2M2QVFERFFFWGtMY1pENFhULVZnVjdCcDdwZURKN2hFYXc3V1kwMmZMeXZpZFFhbDhFYUpmakV3SVU4R0Q5WHY5bjFsVmo4d3lpb19hU0RPdF9VOFNNLWxndjdfQnJZUXRMMWpoTFpaT3A0dEZKWlhGbXdRUzRFbWdUQlE?oc=5",
+        "date": "2026-12-05T13:00:41+00:00",
+        "source": "El Litoral"
       }
     ],
     "Vaca Muerta": [
-      {
-        "title": "\"Tenemos una Vaca Muerta de cobre\": la definición de Javier Milei sobre la minería en Argentina",
-        "description": "\"Tenemos una Vaca Muerta de cobre\": la definición de Javier Milei sobre la minería en Argentina Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXo5eVhjX2NlcEVoN3otMVBsM3dsSy1obklGY256eFF0MnZrd0NDM25kTkJlbl9VUkNFTFRtSmRYVlVFOVZEODRTd0dnUEhVUmVNTnJ1LVlZaV9xZTd1SUZIQlY2WHI2c084aWMyV2xUam4wVl9nU2JoMTZ1VVZwalBzeFIyQ1NQd0I1d3IwaEp5Q2NsQjJ5QzZZa1RacVBSN2ZsOFhzSnM5dnFJZGRVNE9PV1dYZHJZUWRqNDMxMjR0UEU3cWJwZF9qbHFJSUJfYWxpMNIB3AFBVV95cUxQSTl0VmNjamR5S0ZnX0xwelBhMXdMbGFaQ09LamFJMTctYUlMVzdHUlF6bFh2SHVLNEJKREtFNFBjc05sV0E3dlBIcjZSWktKdkh5S0J0UkNtYk5RWjEwRWxLWmJrTXdlVkF0UFNLVkVZZHJOVVBEVk96QWN3aXhiNnB3VUt0YVI0b05wTjM4NURMTy12dkZlcFVVLW9mUGUwczdwaEpPREJMdmhmX1dwYkpPanB3UU1GdFhiTUpZZTdoMlYwUXZpd0lZbF8wWElubmJ5OGRRMlk5X2lf?oc=5",
-        "date": "2026-12-03T11:38:42+00:00",
-        "source": "Diario Río Negro"
-      },
       {
         "title": "MILEI VA POR OTRA VACA MUERTA: el negocio multimillonario que busca impulsar en la cordillera - El Economista",
         "description": "MILEI VA POR OTRA VACA MUERTA: el negocio multimillonario que busca impulsar en la cordillera El Economista - Últimas noticias económicas y financieras",
@@ -120,18 +163,39 @@
         "source": "El Economista - Últimas noticias económicas y financieras"
       },
       {
-        "title": "San Juan mira el modelo de Vaca Muerta para impulsar su desarrollo minero",
-        "description": "San Juan mira el modelo de Vaca Muerta para impulsar su desarrollo minero Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0ZtTXRQcWd4Vm9xNGcwQ2V2SmdXRHNrazVoUTM5SEswZ1F4bW1CZUNGUkJWY0ZaQk5RcUE0OTJWZFdZNm9OOWQxam1SNUFXaGRfbXFUbE1VMF9vLUFFUTlZUWpCc2ZUcWdkcko2SnJ3bUJmVWc4Y3dOSUNYaFRSTmdydGk1VUZycDhHcUFjTllnMGozN2VsR2ZVeHZjcHhHMmRvTVFFcFJtNkxZTWpr0gG3AUFVX3lxTFB1Z1BPRXRQWWVaY1c3anJReEJrQW5TMnl1c0xqYnJsVklDWVY3Y2xtTFVBbE92REx2YmpvS0wyTnk5U0NPV0hLM3NEYVd5NjR3aHpJbHRTaUVPal8tLTA3UVJEWE05djVSWkxMRFJvMXlHWDJxODE1MjZMWkVyT19zQlQyM0E4OVA3Q3lnQUNwZU5JTnZtT3VSVlgyMXN1QldCSzlscF84RVlvMWFZMmJtaTlEU1Ywbw?oc=5",
-        "date": "2026-12-03T19:30:00+00:00",
+        "title": "\"Tenemos una Vaca Muerta de cobre\": la definición de Javier Milei sobre la minería en Argentina",
+        "description": "\"Tenemos una Vaca Muerta de cobre\": la definición de Javier Milei sobre la minería en Argentina Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXo5eVhjX2NlcEVoN3otMVBsM3dsSy1obklGY256eFF0MnZrd0NDM25kTkJlbl9VUkNFTFRtSmRYVlVFOVZEODRTd0dnUEhVUmVNTnJ1LVlZaV9xZTd1SUZIQlY2WHI2c084aWMyV2xUam4wVl9nU2JoMTZ1VVZwalBzeFIyQ1NQd0I1d3IwaEp5Q2NsQjJ5QzZZa1RacVBSN2ZsOFhzSnM5dnFJZGRVNE9PV1dYZHJZUWRqNDMxMjR0UEU3cWJwZF9qbHFJSUJfYWxpMNIB3AFBVV95cUxQSTl0VmNjamR5S0ZnX0xwelBhMXdMbGFaQ09LamFJMTctYUlMVzdHUlF6bFh2SHVLNEJKREtFNFBjc05sV0E3dlBIcjZSWktKdkh5S0J0UkNtYk5RWjEwRWxLWmJrTXdlVkF0UFNLVkVZZHJOVVBEVk96QWN3aXhiNnB3VUt0YVI0b05wTjM4NURMTy12dkZlcFVVLW9mUGUwczdwaEpPREJMdmhmX1dwYkpPanB3UU1GdFhiTUpZZTdoMlYwUXZpd0lZbF8wWElubmJ5OGRRMlk5X2lf?oc=5",
+        "date": "2026-12-03T11:38:42+00:00",
         "source": "Diario Río Negro"
       },
       {
-        "title": "El megaproyecto de YPF para exportar gas de Vaca Muerta",
-        "description": "El megaproyecto de YPF para exportar gas de Vaca Muerta La Nación",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjdiMG9VR0FLZUJhRkoyaFFBcDA0cHNfemczYjBtN0hkTlMzV1BmYTc1M1NKNDllYjd0VEtiZW1nYlA5TmMxbjNOcmJJakFOdG53aExRM2dLbGRpT1JoelFtMHo2MTBTY3gyQlZkT1FjbkxvcWF5U2g0MTBTM0c5SGZTdjhZVl9kWlZEYUl5N3lRbms1NUE2NVVmMHhrbU5OcVdzSW82MGt1OGt1?oc=5",
-        "date": "2026-12-04T03:10:00+00:00",
-        "source": "La Nación"
+        "title": "Milei dijo que Argentina tiene “un Vaca Muerta en la cordillera” en un encuentro de industria minera",
+        "description": "Milei dijo que Argentina tiene “un Vaca Muerta en la cordillera” en un encuentro de industria minera Perfil",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT1pXNEdDTHlEcGRjTmpkUlpaM01nRE04aG44Smk5dGZYZVRJWnE1cDVDYWVGT0VsbVpRTDl5VW9TUFgydG9DYVdZMU4waFNncVZIT0lTTXl2eEZETGd1Ri1oZ3FWNDVWb2VvVFp2bndINEtWazNnYlpTY1lKNzBhMFJ1aEh2THdIVDBRVHBjaUUySmQ1?oc=5",
+        "date": "2026-12-03T03:02:10+00:00",
+        "source": "Perfil"
+      },
+      {
+        "title": "El fin de la era del petróleo y su impacto en la promesa de Vaca Muerta",
+        "description": "El fin de la era del petróleo y su impacto en la promesa de Vaca Muerta Perfil",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdDM5OThCUzA5cnBiaUMzaENBTlVKc3BxVkpYd1lNV0pkVGFUUFpRbDdCZjAxd3ZQNm5MbFdidlZhVk9fUlJXdW1sWGN2TldORnVhYlQ2cUV4T3pIOVRER2d1MlNsWUVpVlc1ZkNoa29JTGRUUkRGeWEzV2JnS3dDOC1ScUh0bFdyaFRGMS0ycXFvOVBiMGtGOTlXMEZROTk1UlpHRkx5Tks3SFVTNzZaUVBaa2QtMm8?oc=5",
+        "date": "2026-12-05T16:10:27+00:00",
+        "source": "Perfil"
+      },
+      {
+        "title": "Neuquén abre su mapa petrolero: cómo son las licitaciones para buscar nuevos socios en Vaca Muerta",
+        "description": "Neuquén abre su mapa petrolero: cómo son las licitaciones para buscar nuevos socios en Vaca Muerta Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWY1MmphVXhmc2dBcEhlQmswVWREN3hWRlpXTWtremhJVUMweHRaQmVqaVJDUUdCSlB4ei15OUdTSFVpUnpheTJHeU43RkM0SW1LVDdkRjU4QVJhMEE4NTlKdTFHWTJhQVVpVnpDNkpaQ3RIcnBjRjBsUDNVOXdDQjBFbll2N25ZVTRYZ2VLdTlFZDBHaXI2eUpNTmhVS0ZnUEU4dXJBOW90STc4MVU3VnM3MTBqSWdMN3kzcFFHZVJPaG85NWV3WDlXeTU5ZTTSAdQBQVVfeXFMTlpWZ0QyYVRxbVppQU1keHZvQWFDWVF3MjZBRFRidDVVWlNSeDNWNGZhazNqZWJjTk9jek1jdXp4aGl4Wl9OcnQ1enVSU3l6bld5emFOcm10MFd2VzNjdHNKS1pnMUlOc2U0UE1sNGxIZnNLNk1UMUJxcF9LaGxzcHVqMXh5dGZ5ZFh4djFrdmlmS3JQVmNLeW5Na19zRGNURXUtSDlZVVU3ZnYwT0pXcEFYVFB0ZURzempyd2d6X01EdzdfLWdfSmljVkdlbk1ZYjJwTTU?oc=5",
+        "date": "2026-12-05T02:55:00+00:00",
+        "source": "Lmneuquen.com"
+      },
+      {
+        "title": "Añelo: nuevas obras de agua potable, asfalto e infraestructura social en el corazón de Vaca Muerta",
+        "description": "Añelo: nuevas obras de agua potable, asfalto e infraestructura social en el corazón de Vaca Muerta Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVnJvSWwyZ2MzNnFieGlsVW9HTkl4MDVwZmtJVF9IdkhMc0puTHcwVnZNMUdYcjdjSDdRWEROR0lUQWsteElCLXJCcjAzQlAwNDE3Skt4ZTR6bEtuSW52U0NJUkJhNzJpMTdpUDhYZzFRcUJPRlBXXzFHOTFMSjNBTHVVVDBpUHpwOGNNMVpvN3lwWXBTVU10LXBCb2FON3VOQ3BudTU1Nl9uSXQ1NXpnOXM5SlZyUDRwdE5xd3ROcDVVbnlTdjVmVTlLX3YzbTFhVW5GbDdZS3nSAeABQVVfeXFMTnA1b0dqSktac0treVFHc1QtRHp6R1M4R0xGMTR5RmlCeHhkUWtQOVdCM1JvdDBkY2lNbmRKSzRnUEVCMXdVU3k4alA5OHlQZ2poNlhGWnNIQm9zZEFNM2xjNDJvcUtCUXkyc28yWmRaWTNreEdRN3VKUDFnRktaOG15ZXVhS3hIUnp6Mlp6Vm16RFF4ZjVPVFZINHVWUC1XY01UTWQ1Y0tkQ015VmhxNmt2UGIzNUg4VlBCVEx5U1ZTRkZiODVqUU9xNXRnOHBMcldnbFJSeTM0TklmdkJNZWo?oc=5",
+        "date": "2026-12-05T20:11:19+00:00",
+        "source": "Diario Río Negro"
       },
       {
         "title": "Vaca Muerta: una inversión histórica y la oportunidad de transformar su logística",
@@ -139,20 +203,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzN5VTZvcjNVWjhqVGl5dEd5MElRS0ItcTZmZkxOdmE2NnFVY3kxLWhUdkZrTVRhRlZYTnpibTJvT0N2SUF6VW8yS043WEFKV0NnTzdJalNTd0FSNlpZeWpZT2JRRnFZZVR2ODdkOE1BUXNuU0JKN21haXFrSl96bVdaX3hBdTJJV0RLZVlSSEpiX21CVXpKQ3E2eTBmZ2hyY05xdExPWTQ2a1AxNkxwdndZLWMxN1lEQ0pVcWN6RHNkd9IB3AFBVV95cUxPcmY0RVVJWWp3WFI3OXFOZE16MDB5WkkwSkt6bURiVGl2dHhBOVhQS3VqUmstYnBtdDJGNW9LLWJFUFg4aXFRVnNVRFYzRV9HVnR6U0VJQXNhTUFrTWwxQ1dlcktFRDJCdGRQT0wwVE15bkNYWmhycFEwdmtRQkNzc2doc3NvdVZaUjkwRkc2MjdvT01YbEY3aEo3RkRKSy1fS3VxaHF2ZzB4WjgwT3lvZmNvQ19UeS1uQjV6SVFUa0dpN29ZT3QySngtMW1ZdnhDVG93YnZSV2JXMEFL?oc=5",
         "date": "2026-12-05T19:07:00+00:00",
         "source": "Infobae"
-      },
-      {
-        "title": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL",
-        "description": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL Perfil",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS1VYRGNZYlJ3WUtMVWQ0WUVoOERpdlVTZi1Cd3FHenJTOTdIVk04Ump0U2k0NXM5NkhJdEpWUnpFRjFBTDgxZkdIREpsdEVXc1RxSlBfS3VMdGdjUkJMak9FVHJRd0N2ZEZKQ0VrY29qMl9IbDdLN2xoVDNkQ3RGd0RMN3l3RjhLNmdSU2thLVR2LUowY0tRaUtzS2tNT0h6MDl2MnVkNGpHSF85RWZVQWFSb09lcFhYY29vSkVrOWd3eU5HODRqdHdFTlRZemlzdnRWYzcwMjVxVzZ3bWJHLVVkNWlieTQ?oc=5",
-        "date": "2026-12-04T23:31:16+00:00",
-        "source": "Perfil"
-      },
-      {
-        "title": "Energía. Más allá de Vaca Muerta: los deberes en infraestructura y en planificación a largo plazo",
-        "description": "Energía. Más allá de Vaca Muerta: los deberes en infraestructura y en planificación a largo plazo La Voz del Interior",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHZjVlUtTnlzNFUxaWR5Y1NybDZHWVAtWUpiT0RzRnp1cTAzVFNfbTFSZ0N5czVkMFRuV2J1Rmt3OG9ISWp4SWFaRjFLNy11NTh1ZERyTlVRRGlJdXRLdFRXUElIQW40aHJNWi0yNEd0bnZzQVpPakNDWWFvSDhaZWpRN2VLUlFHZFVSMWV2amF6WnNZQWZZbW9LSnhWbkRlSkhrOXUxY0tXLUJFTElUcnVlcld1bk9yNlE?oc=5",
-        "date": "2026-12-05T03:02:00+00:00",
-        "source": "La Voz del Interior"
       }
     ]
   }
