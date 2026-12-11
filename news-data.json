@@ -1,13 +1,48 @@
 {
-  "updated_at": "2026-12-10T10:10:45Z",
+  "updated_at": "2026-12-11T04:03:23Z",
   "categories": {
     "Microsoft": [
       {
-        "title": "La IA comenzó a hablar un idioma que nadie entiende y Microsoft lanzó una advertencia",
-        "description": "La IA comenzó a hablar un idioma que nadie entiende y Microsoft lanzó una advertencia iProfesional Microsoft advierte que la IA empieza a hablar un idioma que nadie entiende, llamado neuralese Infobae Microsoft alerta sobre los riesgos de la IA y pide fijar límites Clarin.com…",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1FSMkdKeXVTNGJqaXZaa0xqQl9Id0UwLU5WY2RHa3JLclBKMTEtUldlR2Y1X2ZQb2ZmU0dTLU9iV3NzNGtiNjVIenlZQkNSLTlNRFlVazFWZF9VNzRFMnFBZGtSenVranMtTU5fSkdHTUJISDdxYURqRVVBUUNKcDVPTkFnbUxUeTlBbDhkV3Z3Ny1sTTZxNDhxVGIxWlJnbVg5bHRoYnlYQlNOcjkyZGhvQWwyclBEZjlYcFJqNGdoQWNJdnRSVXJhMTnSAdIBQVVfeXFMTm5qdXJKSExKOXp1MWhIYXllM0dkX0FHQV9wYUs1akpaamVuVmNqSU1tOGwybTQ2S1BZMGlCa3MxQnFvdVo0d3Z4YXlaYXR4cmpFVmNRekYzV2NFRlVTeWp1SXd1blh1QW9Nank0azlzb29xUGM0SXY2NmRFTzB6MDdXckY5Ny1aT25MNjd6T2VWc0xrOFpZb3Y1ZFNEdktTY3ZHWTVoUlNlbHVIem1yNGh6UU5QbXgzb0xrWDA0M3U3NUFISFNEbm5vMHhMZ1BzblF3?oc=5",
-        "date": "2026-12-08T08:00:00+00:00",
-        "source": "iProfesional"
+        "title": "Microsoft da marcha atrás con Outlook: la compañía seguirá ofreciendo soporte al cliente clásico hasta al menos 2029",
+        "description": "Microsoft da marcha atrás con Outlook: la compañía seguirá ofreciendo soporte al cliente clásico hasta al menos 2029 Xataka",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNHRjTnFzM1JJS0s2cnl6dzN5NDVCUjhoNmFpSExLZVZjYjBlYTFBR1JqdVl5Q3ZvLW8weVk2cjIzdnM0dHJmeXRnb3F2QzdHNnQ5TXlSc3JKZXl1OGpyd1I5Mmo0S0ZoVFFOb21QYjNkbXIxWVN6ek40cGJjM0JzNHJLYXRwWFI3X21EZzk4Ql9HQkd1dHZpVVhfU25mTV9NazA5aGZqLWt4MlZjcVdjV3dPenlUQ3AtVjZSWGU2UVlrd0RUMVpSc9IBzgFBVV95cUxQcWhFRGFXUjFjbG5nN191VFFoVVhqZHVkajRydHlJcFEyZ3ZNREZ0bjROMzRZRDRNMGJ2QjllVkExRW55b1RzVnZxaC1oME1VZTZkWkhKY0g3ZUpOWjdrVTQ0X3Z4YjI0d1VOTVRVdjMxV3hLWDZBeXk2MnpvcmwxRnh2cjRkclc0a25VNGZ4ZktQQ3lZVEZDV19oVlVtMHlveEwtQUtPc1JfYzBIR1h4YVhMdzl5SzNadG84ZGZNdHlzVWJJOHIyTXk4QmREZw?oc=5",
+        "date": "2026-12-10T14:36:09+00:00",
+        "source": "Xataka"
+      },
+      {
+        "title": "Microsoft advierte que las IA empiezan a comunicarse en un lenguaje incomprensible para los humanos: qué es el \"neuralese\"",
+        "description": "Microsoft advierte que las IA empiezan a comunicarse en un lenguaje incomprensible para los humanos: qué es el \"neuralese\" Clarin.com Microsoft advierte que la IA empieza a hablar un idioma que nadie entiende, llamado neuralese Infobae Microsoft advierte que los agentes de IA…",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0tKTU0wRW93NGpLZUhBOGJaS0ZuMzhjYWM1R1ZjcDJyVDY5MF8tUkt3TzdFeW84VTRvbXlfOGNlSHRxbFBqdXVsQmR0dlhvLWY1YkhtclM5dGFCbm5ab3Myem9NRDVBNC1vQWZXU3gxaklWeUc2XzN5M2xibkR2d2tWT2pGRlBfUkJnMzJPUnBocEsza2RxNGtqZWRISS1uSWdfSkFGRTFCQURnQzQzWTEzR01YeGZwcVU0TWhmcWRuc0s0MkxQN2JPM2d3ZTNIM2fSAdcBQVVfeXFMTzJ4ZzQwdXpfNkpCVkdCbG1zckNrbDRGT2JSTldRYmNIZl8zaFJoZUNrcWhNX19fSGQtR3RvSmg2bGFTMjBRM1VTc3pPaGZ3RlpJTGJfY0ZSdXlrVmlJVjFKX25SdzhNYnhEWlBlYkFLdWkzTGdITk5lbS1lNzFwOUcydXNCNGoxNWVLQXpMVjZpVVdteXRoSDk0RXNfWlM1YUExUmk0cEJtSGNtWGcwRGxhVlk3SEN3TldCbEl5b0RDY3d1YXJjaVBHb2ZjQ3FMR3RERk52Mms?oc=5",
+        "date": "2026-12-10T08:45:24+00:00",
+        "source": "Clarin.com"
+      },
+      {
+        "title": "Hackers atacan una falla crítica de Windows pocas horas después de que Microsoft publicara un parche de seguridad",
+        "description": "Hackers atacan una falla crítica de Windows pocas horas después de que Microsoft publicara un parche de seguridad Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb2Z5cTdqcE9ROFc3YXZPUWhUX2VzU3Vab2U4MFJ4RWdPSFVleXRPZUZmTG5lYW5fd2JJc2R3UWY3ekxucmRYOVpacVlCbzNCcW1EQWNzVjN4aUg1YXJHdHE4clZRMmVIb3VCdEJ3anFOem1YUDA2UEoweUl2VXJSRW8tcFJ3OW5fNXF2NEpzUzdwMjFOQlZyZVdMaUpHdTNtLTR1T18tRVZMSGdaV3Fxdi1ETE1lc0Q2clhBZGhac2lSc3F5Wi1oWkV3b1BHTEJBNEFmX1JQYWxwR1l4QXJaLVVoMFJxOU00bTVz0gGGAkFVX3lxTFB4Rl9YMFhaQzFld0VnMkRRT2h6UXg0ZUFPZjRDRmJjNnBYSlZUS3kyRE5ZcGNwOW9laVVyejVVQ1JpRVRDaXh0ZXBTWjIzUkxZRjB0Q1Q1Y0JidVBGOGx2SUJQb1o5NmxvQVA2MlNkRGt6cFBSY3d1LVVwSWVZUDRqQk9MaEZMdzlPV3BDVTZ3NW1hSlBQUU9Ma2liWXp3Qi04cVdncUpUWXBmdUt3ZHUxYlBWMEl3cVpiNkdsTjFBZV9nSFRaSFV3dWxBUTIzM21oZHJpTzFhckdyd1U3a2RlcWtTS0xXWVQwQkNoYUhJcUZkbER0cGh0RjFlbGMwNmlRWlBFcXc?oc=5",
+        "date": "2026-12-10T17:42:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "Los amantes de Windows XP están de luto: a los 84 años, murió el responsable de la imagen más icónica del sistema operativo de Microsoft",
+        "description": "Los amantes de Windows XP están de luto: a los 84 años, murió el responsable de la imagen más icónica del sistema operativo de Microsoft Canal26",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaEVSd0NIWkxVVDVpQmVDVkpDVVFyanZ6S3VfTVB4VUpldGZFdGFSUmR5TnBqbFZYRlU2X0pFY0VPMFRhRVpfcE9sQUN0eENlQWctRzhfckp5cC01X05HT0N0SVk5Z21wVHVycnBxNTQ4clg1OHZoODNXUnJRdWhQTXNmd1FiSDI5dkNzRzhvdWJmMkJzUUpmYldjdm90eDdNTTBLRDNISU8zSUt2SzJUWlJNZmZ4SmtrWFVzSXlNSU9rc05DQUE0NmEyTFFZZHB1QmFJZGxxLXlhRVZLRUZUVGUyTUwya0wxUVRJWE4zNUduWHE3YlNBMzhzMHBfWFk4bFNIOURvU0swaFNiZkE?oc=5",
+        "date": "2026-12-10T18:55:58+00:00",
+        "source": "Canal26"
+      },
+      {
+        "title": "Un nuevo tráiler de Star Wars: Knights of the Old Republic aparece en la Microsoft Store",
+        "description": "Un nuevo tráiler de Star Wars: Knights of the Old Republic aparece en la Microsoft Store Eurogamer.es",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODRMSnprbGFkNC1rOGczeWY2TVNfanVkUzJfNVZvdHpnSlQyVVhuUWNNVWU2X3lzOEN5RTFMTE1XRHB6YnJmOFNBMzFYanZyWGwzeDdkWGRVWS1VZEFpdV9iOERDWWRwakk2YmF2ZjlFUFNBbVNjZzhhblBfRDdRZHk3cVhWc2J4MW1GQjlwRVdRWkVFaTdCSXhMek5WTks3UmY2OWV6cXpVdkEzOW81TUxB?oc=5",
+        "date": "2026-12-10T10:18:30+00:00",
+        "source": "Eurogamer.es"
+      },
+      {
+        "title": "Microsoft publica corrección de emergencia para una vulnerabilidad crítica bajo ataque activo",
+        "description": "Microsoft publica corrección de emergencia para una vulnerabilidad crítica bajo ataque activo TradingView",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42a0h6cXBhaEFubWhpd0lIODZkdXAzdzRvd2hPMGtnenl1WkJQc1dwYVlHUm9RTm9meklmdlZTMjBwNTR3UWxDQVpsdW9UNk5aZ2xELVRSUi1JVXlXMk9kYlFhcFU2TGVxQTJ1ZUdBNVg1cHA5UXRv?oc=5",
+        "date": "2026-12-10T20:21:26+00:00",
+        "source": "TradingView"
       },
       {
         "title": "XBOX cierra el 2026 con una sorpresa que alegrará a más de un jugador. Pronto tendrás opciones 'infinitas' para decorar tu menú y eso no es lo único",
@@ -15,71 +50,15 @@
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVl85NC04dGJKUlhQa1Q1Q0VvS0dheWRGcFMxdzdzY1VPZDFnZVRqMjJRZFNKZFAtNGRrMXkzeVlYWkZNdnJESEdrY3h5SjloUEg3QjEwOWVlUnNGaEdBN2pZc3pqMndxa05WWEhzY3VTdUNnMmw2ZjUwOVRURnM3cW1udlE5TGY5bk1Lc0poVVdmeUxzak9sdmROV0pfVTRPMVVjRlJpY19laVB1TEV2aFdNWU54aDdJZzY0TllBQjZxWXVPVXluc29YaG9CRkV3U2pyMC15ZzN5SHItRnFmc3RBWlgzNk5Kc29mVjJtbkJPU1YzQWRHZNIB_gFBVV95cUxNY0pDT3VMN0N1ZC1QaGhOb0pvWFNiUGZRZkVZNGtEMV8zTm11a0s2RVgwQUhpaWtQWXctX1JZWXFhaUp4eDIyTTRYdGE5UUdjX0RmaGpqaUo4aTEzOUt4YWxUY3FZaFNHMnUxT1NiTEx3VHNxWE9yazNpajJ6R19xdDEwTUhOQ0JsY0tid2Vmd2owLW1HdDE4MURDdVNqVHdGeHN6RUlLTXhVd2pCbnNuMktoM3ptb2dQMzVIRE1TWU9wejZlT1RhWk1oUWZqbzRmTU14bkFobkpxU3NXaUlXVVJKTVI2SWVDM2VEeHE5X1RIZVBLdkEwTGNJaDI2dw?oc=5",
         "date": "2026-12-09T19:16:55+00:00",
         "source": "3DJuegos"
-      },
-      {
-        "title": "Seguridad para la era agéntica, impulsada por Microsoft Perception",
-        "description": "Seguridad para la era agéntica, impulsada por Microsoft Perception Microsoft Source",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWZvMzlOSkRQNUdnTHU3VnRMQ3pMdEpsQkZpTXFDd092anotbEdzNUFvRnBFazFxT0ltaUY3QmhSb1pEN0RqZVd2VnFVUGZvSG8tMmwtaWMxcHk2SU1NSGJfWExkV19WOGkxaWRBRDRPWHBTS2haOEtzTU1WWUFKM1FrbTFRRXNCamlvU2hyRDNHNjZFOUVRQTlCYlM?oc=5",
-        "date": "2026-12-09T17:36:52+00:00",
-        "source": "Microsoft Source"
-      },
-      {
-        "title": "Datos clave: Microsoft corrige una vulnerabilidad de .NET; presión sobre Azure; propuestas rechazadas",
-        "description": "Datos clave: Microsoft corrige una vulnerabilidad de .NET; presión sobre Azure; propuestas rechazadas TradingView",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdDlTTlgzT29DUkpibFRPR1VxTS1VS29xbTF2Wk5TQm1OcnJ4OWY4bUFpRzEtTUxaZTRoMW1CZTIyYXBlRTlBa2hJS1hKQ3d2ZWZJa2IxQWRBdklITldnQ3QyY0tpVjVrU0hJYw?oc=5",
-        "date": "2026-12-10T08:00:00+00:00",
-        "source": "TradingView"
-      },
-      {
-        "title": "Microsoft advierte que la IA empieza a hablar un idioma que nadie entiende: el neuralese",
-        "description": "Microsoft advierte que la IA empieza a hablar un idioma que nadie entiende: el neuralese Radio Mitre",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWtMNDlCT0Q5dnpDNnpJWlVSc2ozaXJPQVhmX1BYWHp5TmxTMGNuMVVpZjhpOXpYWkRBWDljTHo4VHk5aE1TeU5tTmxWU2c4LTZNVjM1dE1udW5YQng5MEdya3JiOGh5ZGQ4QXZOdGJIWVkxb29XX1gxaEcyaXdxLTI5WkZONk5NQ3VoY3NMNnY5dGdnQTR3dDNFeERoQWRVd0tvV08zbUQwU0JXNlNJejlGTXQ5MEgtb05mTFFhNWRhb2t1aHRkbWwxV2FJZw?oc=5",
-        "date": "2026-12-10T03:43:41+00:00",
-        "source": "Radio Mitre"
-      },
-      {
-        "title": "Microsoft advierte que agentes de IA ya utilizan el \"neuralese\", un lenguaje que los humanos no pueden comprender",
-        "description": "Microsoft advierte que agentes de IA ya utilizan el \"neuralese\", un lenguaje que los humanos no pueden comprender Forbes Argentina",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMzFKSmladmlYTXdsTGZmY2RHMnFuZ2pLYzM1NThFS3VMeVBzdC0yV2hUaE51NDJVcl9YMVZfMk9lVFI2ZGRfb1YtZWdsRHpyT21Db04za25MdTk4VlFHdWhuVmwyQWpCU05UZ2p2SnlmdmJPOUQ3MGpVS3BNdzZQNjJkX2RxbTJZYVdma09VMjJiaW9SUXNUT0dPZ0dENWRjSFRMaEFvdW9yR3JkSnBtV0I4SVprQlpKcklvZ1dtWGE5eTZxUE5xci01Vy15UUxSQWJ30gHYAUFVX3lxTE9POTZYeHlvd1ZzbWE3WHZSNXFlckJ1Mk5Qd3B5OWtqQUI1bnFBV0xfNFBzLVBJbDlSTGg4UkN6QjUtcXdrRWR2VEpVeWIwM3djQkFzYkZLOXFiU0xhc1VMUVROZ1JjcF94UFVZbnRLd2U5YUEtZnpXeEJHbmVOd19kemVCa2taQlF2NkxKS3pjbGNlenE4XzdRcXdLem1rRVhwNnlENmhJMXlWb0JzanVKQ1VSN2JlRHNPVVhHVXgwdDNYS3hicFhQamJPNzVTM3JZRF9wRVQ5Tw?oc=5",
-        "date": "2026-12-08T21:37:00+00:00",
-        "source": "Forbes Argentina"
-      },
-      {
-        "title": "Microsoft advierte que las IA empiezan a comunicarse en un lenguaje incomprensible para los humanos: qué es el \"neuralese\"",
-        "description": "Microsoft advierte que las IA empiezan a comunicarse en un lenguaje incomprensible para los humanos: qué es el \"neuralese\" Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0tKTU0wRW93NGpLZUhBOGJaS0ZuMzhjYWM1R1ZjcDJyVDY5MF8tUkt3TzdFeW84VTRvbXlfOGNlSHRxbFBqdXVsQmR0dlhvLWY1YkhtclM5dGFCbm5ab3Myem9NRDVBNC1vQWZXU3gxaklWeUc2XzN5M2xibkR2d2tWT2pGRlBfUkJnMzJPUnBocEsza2RxNGtqZWRISS1uSWdfSkFGRTFCQURnQzQzWTEzR01YeGZwcVU0TWhmcWRuc0s0MkxQN2JPM2d3ZTNIM2fSAdcBQVVfeXFMTzJ4ZzQwdXpfNkpCVkdCbG1zckNrbDRGT2JSTldRYmNIZl8zaFJoZUNrcWhNX19fSGQtR3RvSmg2bGFTMjBRM1VTc3pPaGZ3RlpJTGJfY0ZSdXlrVmlJVjFKX25SdzhNYnhEWlBlYkFLdWkzTGdITk5lbS1lNzFwOUcydXNCNGoxNWVLQXpMVjZpVVdteXRoSDk0RXNfWlM1YUExUmk0cEJtSGNtWGcwRGxhVlk3SEN3TldCbEl5b0RDY3d1YXJjaVBHb2ZjQ3FMR3RERk52Mms?oc=5",
-        "date": "2026-12-10T08:45:24+00:00",
-        "source": "Clarin.com"
       }
     ],
     "Marketing": [
       {
-        "title": "Cómo Vilkas convirtió el marketing de influencers en una disciplina medible",
-        "description": "Cómo Vilkas convirtió el marketing de influencers en una disciplina medible DossierNet",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWF4WlU2U2FJVXF1a3JHbEEzV1hXOFZCNVBEM2F0ZDczWGJPOVc0TC1tMTJpdmIwZHdPYkhFYjRaTnhBbjZuelBDcDJuT21WRWJGVkRyZi05UmdWWFpYdjhUU3MyMXNTOVlIcGxacTVKSmVhRExNZVlDbjRSbW1aUHpCc2Vub01ocmptTlh0d1p2a1FURXlDWHdJQmtQbTFNTXNfQVQ5UGUtdVJUX29uekdYbw?oc=5",
-        "date": "2026-12-09T13:21:01+00:00",
-        "source": "DossierNet"
-      },
-      {
-        "title": "Eventos fintech y banca 2027 en LatAm",
-        "description": "Eventos fintech y banca 2027 en LatAm iupana",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXR5SWJMQkFrZUMtbEFvRnJoRkRubm1Ud1o3dVNUeHE4UmtrNHo1RW9jaUk4X3l0a0dJWW4xMFlkcHltaVQ0YVJMcmJiUFl1aDdMTEVUX3ZxVGE3Yll5SEdqdVZFUHI2X0FjUmFzVUNpTFAtNnYtTTZfanJWQjV1emxrdGdxeWVPNWRMMw?oc=5",
-        "date": "2026-12-09T21:11:59+00:00",
-        "source": "iupana"
-      },
-      {
-        "title": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores",
-        "description": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores gualeguaychu.gov.ar",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2ZxUWM4dEJsUUFBbmVaWVpXNmRENnFKZjR3OFVIMzlfaFNjVUp0QTRNRlhBc2pYaXpTR3duU1hxM3RHSGROTm5jMnBOVkF2c1cyRXhWZFphSm9xN3Rkbnd4RU91UXFHUTlwZ3RZakpnNGdIYV83ZlJyd2hVTFFQQ0ozSUxNY1NTdlozZGNTTWlROUxGRU12LWlheFVIVnZqczY5V1pPZnBlVW1Jc1NNMHRtSWVmOXZoMlM2UXdwNmt3ZnZMckEwRk10dWZVamxLLXc?oc=5",
-        "date": "2026-11-17T08:00:00+00:00",
-        "source": "gualeguaychu.gov.ar"
-      },
-      {
-        "title": "PHI: las 5 claves del marketing digital para 2027",
-        "description": "PHI: las 5 claves del marketing digital para 2027 El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEpGbTFNRGNXZnlBd0dMQVg5OXpsMU1NZ21Ta3puUVBpNVpVTXUyc0JWejI4QTNVSmhMZEVSN1dTVnM5aldMSUNpU0lFaHZLazl1OExWYUJIZmR5bFBsNTNLNVo1d2xBR2ZYbW1VWWEyaE84Mi1qNjQwdVUwUDY1ZlpBVzNQZw?oc=5",
-        "date": "2026-12-08T09:51:36+00:00",
-        "source": "El Ecosistema Startup"
+        "title": "Nuevas herramientas para el empleo: 45 egresados recibieron su certificación en oficios y marketing digital",
+        "description": "Nuevas herramientas para el empleo: 45 egresados recibieron su certificación en oficios y marketing digital Municipalidad de la Ciudad de Mendoza",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSmZvRzVVOVR2VWo5NnEwUUZKZEpHYjBVOUFyRTduYzB1aUc4cFNUZ1BlazBOd2lPa2haUENSUk51Vk04SDd1dUpmeldvM1RyeElQUUdOal9sNldqa21fZV9Jc21KbzJzcVlhLVhHV21UQzJJNWItYXJtVmY0QnYzWnlycjI5UmVEUHJ3Q1ExUktfdUR5MFVSNzBOamlHZnd6RTNzdTZxTHVHLUNFRnZmUkF3TkxWeHhKWmltdmZTZ0tvazdhNEtLbmMzOGJUWGgxTzR4YVFzdWtTcVRvNlo3ek5jSi1xbnVCcEZubw?oc=5",
+        "date": "2026-12-10T19:59:48+00:00",
+        "source": "Municipalidad de la Ciudad de Mendoza"
       },
       {
         "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
@@ -89,18 +68,39 @@
         "source": "Municipalidad de Chacabuco"
       },
       {
-        "title": "Las mejores herramientas de SEO y GEO en 2026: suites, datos y visibilidad en IA",
-        "description": "Las mejores herramientas de SEO y GEO en 2026: suites, datos y visibilidad en IA PuroMarketing",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2ZwT0xsZEFIZ3QxX2d5N3pTZi1ELXZrSXU2UXdfUjJwM2c3N1lDODBqenV2Q1pLS2xNUFQzNkJRaWh3bXZ6R3dCN2x5VGkxYVdGeDNjcDl5aHczREFVT0lOVE50REJ5ekI2QThONkFGY2JtcFlOVnVhLXAtNWhxRlExTWNYNFR2WVUxbFNOWnhZY2M?oc=5",
-        "date": "2026-12-10T09:18:27+00:00",
-        "source": "PuroMarketing"
+        "title": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores",
+        "description": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores gualeguaychu.gov.ar",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2ZxUWM4dEJsUUFBbmVaWVpXNmRENnFKZjR3OFVIMzlfaFNjVUp0QTRNRlhBc2pYaXpTR3duU1hxM3RHSGROTm5jMnBOVkF2c1cyRXhWZFphSm9xN3Rkbnd4RU91UXFHUTlwZ3RZakpnNGdIYV83ZlJyd2hVTFFQQ0ozSUxNY1NTdlozZGNTTWlROUxGRU12LWlheFVIVnZqczY5V1pPZnBlVW1Jc1NNMHRtSWVmOXZoMlM2UXdwNmt3ZnZMckEwRk10dWZVamxLLXc?oc=5",
+        "date": "2026-11-17T08:00:00+00:00",
+        "source": "gualeguaychu.gov.ar"
       },
       {
-        "title": "Emprende Joven en Avellaneda: capacitación en inteligencia artificial y marketing digital para impulsar nuevos proyectos",
-        "description": "Emprende Joven en Avellaneda: capacitación en inteligencia artificial y marketing digital para impulsar nuevos proyectos La Ciudad Avellaneda",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVzh3WGplLUpUbHRMTWNMVFUzR1NGcmZEaFdjT0kta1lUeWdpMHVaV2xvSjZNLURWR0hndTR2YmlKT0pYN2FrbHB1Z21aaGxaVUVuRjR1OVhSdDFrT1BfNjdkQ1BMZ1VpRFhQZ0FkSVVQWWtUMzBudzBjWDVuX2VTZHFWMDNXM1d1akRsSFMxZHU2MlVQWS00dUlJVGxEajZPVTk4bW1POW1tSEdsYWNxaWdxbHVwNkpzZ1lSVFFCTVp1ZzhYMG9FMUZtNkFTdnhILXFYcHM1S1hJRkk2bjBjakc4ellNbUxtS1JFX0tSa0QwQQ?oc=5",
-        "date": "2026-12-03T18:30:34+00:00",
-        "source": "La Ciudad Avellaneda"
+        "title": "Semrush, Ahrefs o Peec AI: qué herramienta SEO y GEO elegir",
+        "description": "Semrush, Ahrefs o Peec AI: qué herramienta SEO y GEO elegir El Ecosistema Startup",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXU0UEV6Y2w4RUxoeGhUMHlEcFdTQjJMbWYySGdVN2tINDdGc0JtUjZYWUpnVG4wUkMtS29Da0hhMTMxU1p0Rjk2RkRya1dZZnVuc1U4WGVETHAzQU1SSUlQOFpMell5UjVnM282NjJaU193Qmk3R09jZnk2ZmZfelQxSll2R041ZldncGF0bnV3QQ?oc=5",
+        "date": "2026-12-10T10:51:30+00:00",
+        "source": "El Ecosistema Startup"
+      },
+      {
+        "title": "Cursos Extender: inscripción abierta para cursos de logística y marketing digital",
+        "description": "Cursos Extender: inscripción abierta para cursos de logística y marketing digital Medios Unne",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0td3AzS292aFdYU3BJa0V4dkRudHNZaWlIa2dNQmFfUk15c2w0Y1JIdmU1bkpCTHNfTmxNS1hKSUZjYXc0SkhFdGxDV2p5M0lNd0g0WWFVUUFVLUVBd0VvXw?oc=5",
+        "date": "2026-09-24T07:00:00+00:00",
+        "source": "Medios Unne"
+      },
+      {
+        "title": "Abren las inscripciones para el curso no arancelado “marketing digital: venta por internet”",
+        "description": "Abren las inscripciones para el curso no arancelado “marketing digital: venta por internet” Municipalidad de Concordia",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQUVHalB1YjgyaEJBOWpJd1Jjb29aNm9WbzlXMTlNbFBtcmdwN0FfQ0M3NktnaG1TVF9oa1c2cmVvVnVocWp1VFJVcHdFdGMxZGpTSDZEZ1ZoZ1BpVkhMd1c2VE9SeUFNSzVsZUVYbjczczdzdFRZRmdnaVBLTnZvTnhTNHNpT3hkOUNYREZtVUYtVEYtUFBiTzNGUkpseEdmQWpwLWw3Z2p2VXJLNzhNRmw2R2Vrb2U0ZzB6aC03cTZPYTBscGkzajZVVEg5R2lDZ2RyZmZfRndWQQ?oc=5",
+        "date": "2026-06-08T07:00:00+00:00",
+        "source": "Municipalidad de Concordia"
+      },
+      {
+        "title": "Eventos fintech y banca 2027 en LatAm",
+        "description": "Eventos fintech y banca 2027 en LatAm iupana",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXR5SWJMQkFrZUMtbEFvRnJoRkRubm1Ud1o3dVNUeHE4UmtrNHo1RW9jaUk4X3l0a0dJWW4xMFlkcHltaVQ0YVJMcmJiUFl1aDdMTEVUX3ZxVGE3Yll5SEdqdVZFUHI2X0FjUmFzVUNpTFAtNnYtTTZfanJWQjV1emxrdGdxeWVPNWRMMw?oc=5",
+        "date": "2026-12-09T21:11:59+00:00",
+        "source": "iupana"
       }
     ],
     "IA": [
@@ -112,49 +112,56 @@
         "source": "Xataka"
       },
       {
+        "title": "El PJ de La Rioja aseguró que el audio de una supuesta amenaza de Ricardo Quintela fue generado con inteligencia artificial - TN",
+        "description": "El PJ de La Rioja aseguró que el audio de una supuesta amenaza de Ricardo Quintela fue generado con inteligencia artificial TN",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdVM5N1RzMjNRb0Vqclhoak9mcmZSUFZ6LWRWaFBpdWN5WWwxcENWcXNmT05nREV2RkdnNWNMR19jUExHX3NKbzRJSHZ6WExOX3pMV01MYmpPSFNPRzVNV1ZuRE9WTmRlY1hlOFFnYk1DTVR2d1o1d2tNX1ZZZmRETVp3RkNFSjVybGYwdWlNaTduMXBBdzVXMUR4OVdueXg3MHkwYU9yenlOdUpFdG9Cd3ZtSVhWSzdkTXZ5QS12akRzMmp3WVdGbFNPNVRDNHR1RGhPX0M5MkNLcTdQekFSTndyY1Q0M2Z3UWdiMmZRY0hIUEt10gGIAkFVX3lxTE16ZXU2NDNYUngxMmVnQnZNeVRqZGFvQUp3Q1NnbWRXbWI4eG1kTnNXSkFQbHl6NjBfcVZsb3Y4U0lmNU41b0xyTG9GX0VjVkVwSnVib184bF9sRVdNaUNjMk4tWktUTmxjVUtxS1l3TjZkRVlwcGVfamlCUExGWW9DX1M2ZEp4VWVTNnZmOWlEUkVVV2xXUmNfbUJWSUhObUFsVk93SktqemxRZnNLdEo5bFRTaThCeG5Dd3FYUEtMZEFaT1YzYm1NZVJrX1Z0NFhBaEFIcmwtcHdRY2h3cTBPN1dld1BsNFd2cW94VDZkV3ZEU0V1aWdBdjl5SmxJWXFKbEY5bE5qMA?oc=5",
+        "date": "2026-12-11T02:58:00+00:00",
+        "source": "TN"
+      },
+      {
+        "title": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años",
+        "description": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años Infobae",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQnZ4SldWN3R2amVTZE42a1hSUDJKclhQQV9ZMUlDV05JSDhQZnJMZ2xlb1B5RjAtY2s2emwzRThSbnZWYTROYW9CNkJvcWk0TlA3bEJLUW02NFh0eGZLSG00aHRNNS1YSmZ3M2pEU3hmWkpLOTFVZ3ZTNjRvbUZLVWdTQURBcjZnem1DSW9ZS0ZUczRZSmExY1UyMy0zLUFILTA3dXN5OVlnQ1FSaTJrVWtqYVNkSk1oWWFyNmp4Z3QtNHRoSEhTTlpUeFlyY3owNURVT3AwZmNPZmZzQkY5LVdDeEE0N1E3MkZ3X1QxMHRNWTlWQTY2QkFBVGhkNWZ0WkJz0gGeAkFVX3lxTE91LTZEMDZjVkFoQUpjZmFRc0Y3blk3eExtblZSZ1NGSzdxWWM5a25UaTMzZHZ6b3NDcThYM1ZNa2pwTjhhUXZLUmJKV2FrSHhyX3dySXB5MV9sSjB2V3hxMGxRcmFacW9GQ2RyU0luYkl0eUUxRW52OVNWTE9ybWRmQ3lVZjJqMFJVR2d2dURzVWh6X3RYbXlubmR4MkFTazdQMFdUN01NbkZfTkYtNjAyRC1TV2JUbTlfU0JxcS1oU1I2ZGNwcGZEdlBoVHNEZ2pSaGtsdXpYYzBVamQyYjFjeExxN2xYaTRLLUFBeU5xMHZpUkF4WW82M2g2MGVuT052UmEwaFQzZmQ0cld3a2UwOWw1N3RSdHVHTjJ0bUE?oc=5",
+        "date": "2026-12-10T13:38:57+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "Tecnología y sociedad. La IA no necesita despedir: le alcanza con no contratar",
+        "description": "Tecnología y sociedad. La IA no necesita despedir: le alcanza con no contratar La Voz del Interior",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenl1WFlhbU1aZHdwSkRMWjZUUW1Gb3ZRVnVkNUhrNW1MV21kTmlaRVlXUXJhZnI2Vl9PZUhzaWxTaVZvQWUyLVNvTkQxcTZYeno0ckw1ZlBtNTEtSzNqQnpRakpVM1lyMFdHUzlORHRJbFo3TkZsNDVoQmI3ZzFhTDVEcUlsV3gwTkVic0hRV1dnaTA?oc=5",
+        "date": "2026-12-11T03:01:39+00:00",
+        "source": "La Voz del Interior"
+      },
+      {
+        "title": "RDEco: qué condiciones necesita la Argentina para aprovechar la inteligencia artificial y atraer inversiones",
+        "description": "RDEco: qué condiciones necesita la Argentina para aprovechar la inteligencia artificial y atraer inversiones Perfil",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQlRVSFRFU0s4N2U5dkZRWWlLY2hZbG5aclpHWDg1ZEpTMUxLZnpaVGZUeWFYalcwNnc1eGRScDhYSkdqVWZzb2J2TzFoWWZ3bmFxeHRobjUxQXlVa1pZOUtWV0ZWNnlsU2xuNF9BaFNCLWp2Y2xfazF0dDd0TENZUnNBMEdJZVY4MGhGX1NnTkc1U19xWE9KdHgxRTBiTk04UFU5S3VFbndEdWJ2S25HUHFBeDkzQWtCMkFIRzQ4UXJ2ZnMza0ppR0oxbzgwdHp0V2pvM3R1MkZiUVY0T0EzTGptV25zM1JKTVE?oc=5",
+        "date": "2026-12-10T22:18:45+00:00",
+        "source": "Perfil"
+      },
+      {
+        "title": "Pampa Energía construirá un data center para IA en la Patagonia: la inversión rondaría los USD 10.000 millones",
+        "description": "Pampa Energía construirá un data center para IA en la Patagonia: la inversión rondaría los USD 10.000 millones Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNUM3RU5KWHZtcU1xbVdBTWx1VmpERGR6ejdDaERfMzQ2YktLTDJSdjZUTnJOdWxYS1BLZUJCNHRxenp5dnY3RDM4aXpzd1BrR1RTLXp0NUwtZ2ZoLWM0Z2VrVlEwLXB1eXZZbGpUMzdFSUhQNk5oeVE0V0hxTm04REh5M2U2S1pOS2lhMUFobmVFRmhjaVJYMkhPVFZaSUhtV3d3UDBBVVhidVNaOHJNalBJQVp0UTVfX0VEU0VRNFhrZ0NvS0JKUjYxSmdBLXlQcUJkN1hUTVhwWU1lUEcxa0NDNTZDejV00gGDAkFVX3lxTE16emVmU29yS0hUMkRkQ0VOZC1Wc1JaZlhzcm96Q0tBQWxveUZpYUVDdHVoQ1owVGdUWnNOWVJMSkNPeVVtTzNORXFyWTk0WF8xN3FWRF8wX3dLQXBVakVnQjVFWTRHbndOMTd5TnFmc1FTU2VYRnV2bXd5dGo3RFIway1faHJTblJuOG9KQl9PTFRsOVRSOHJlc0k5M1AzckxQcFpLUWZuTm4yZ3RQUWlfMEVDa256M3NXNDd3VV9QckpJZ0ZLVmtnUFlhVDRGQmxZRnluOHgydWtWNzR3YjVfdmt4Z2pIdTVZeExsNFd1bU1JQnROQ2FsWTR5VVFMeUh6SUk?oc=5",
+        "date": "2026-12-10T22:11:00+00:00",
+        "source": "Infobae"
+      },
+      {
         "title": "La pedagogía en tiempos de inteligencia artificial",
         "description": "La pedagogía en tiempos de inteligencia artificial Revista Anfibia",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMG1Ua19EU2JhVXNQUTVXSWJHaTdkcnZyMGQ0ZUpZNm1XZVdCZ2NfWF9BMFoxS21UTXBGdjQzYk9tQnB1SWVoMnVNajJzZnRBeHZPSHRrT29jZDQtWmdDRmJDSlg0MnhOZFdUS0d0UEFMTFhOYXZWWExJUEU5d3UyTEhGSzQzeThQYUE?oc=5",
         "date": "2026-12-10T09:01:56+00:00",
         "source": "Revista Anfibia"
-      },
-      {
-        "title": "España se sitúa entre los 20 países del mundo con más patentes de IA aplicada a la medicina",
-        "description": "España se sitúa entre los 20 países del mundo con más patentes de IA aplicada a la medicina Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYmgycmVZUWlXOGVMYXJFaTNTZ1Rmb0ZwU2hOT2NIZEE5MkxsZkRlYmtLNjNhVkVuZVJoWEZvSHZrUnduU1E3LXVObWNQWjJDUWw0cTA5blBDbWZSdW9HSk5TbWhycmlTME1rbkFwSjNuQlFOTEJhN0ppYjNCYThIU1NBOEEzNTQ5dXI0emFTQzVEbFNhWWl0Nnh2X1h4a3ptUElFbm44alFBeVVTbUoxYVRnNHc2S3I0eXRkQ1AwQVo0RXNIMnpYMEhnYVAyUFB2Q3FoSGVNR1RPSm9F0gH3AUFVX3lxTE41MXg1eUNNaEk0QTltV2hhdGZjdEZaaGlLdmZqb3ZZQXJUU1NpVGR1TWRKdnhJTkJDZVgySUdJaG9QZ0xQRDFheUYtMlg1MGRCTzNvVFA5eC1wQlhZRDB6V2dvV2pJb3lENFRnM2hlYmFBa29tTnppaUVfRHJPcDI1S1E4b1plektjem5PTWFzZUtVeDJULTlzTk1BZERFRkJmUUtWVmJuV0gwMm56MmpwVzFhSzJMRTlWcDNoQmx6NV9zaGYzV296UTAzTWY1WnlTZGxRLXF4WElvTDFUTldsTmJzd2ttT0UzQnNlc2p5emtHMnVxSDg?oc=5",
-        "date": "2026-12-10T09:16:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "“Neuralese”: ¿se puede apagar la inteligencia artificial si empieza a actuar fuera del control humano?",
-        "description": "“Neuralese”: ¿se puede apagar la inteligencia artificial si empieza a actuar fuera del control humano? El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQndOSThSUkg3RTZOS3VzOTZ2bmNlZTd2VkFCWERJbkQ0Z3dvNmRTb2lHZGo3Mjg1UWdUVmdkV292MjJ6ZTk2WVVZajFfRVhwZV9udDRwdkx6bDU2cjVmdmJMOW05UU16ekRoUWsyUkgwTE44allmN1pqNWxYZXFNSXcwZndiOFpDeEItZUdXYlpweHZFMFVwbl9tejhFbXJfUGdRdF9XNXlhLS14Rm5lVDA3ZkhpN2hPVUoxWmxHY29DdEFOYlBfaVBaelA2T1FIODNHY1lQV3lxOHlqRS1SaUhQTnMwM1U?oc=5",
-        "date": "2026-12-09T20:47:17+00:00",
-        "source": "El Litoral"
-      },
-      {
-        "title": "Microsoft advierte que las IA empiezan a comunicarse en un lenguaje incomprensible para los humanos: qué es el \"neuralese\"",
-        "description": "Microsoft advierte que las IA empiezan a comunicarse en un lenguaje incomprensible para los humanos: qué es el \"neuralese\" Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0tKTU0wRW93NGpLZUhBOGJaS0ZuMzhjYWM1R1ZjcDJyVDY5MF8tUkt3TzdFeW84VTRvbXlfOGNlSHRxbFBqdXVsQmR0dlhvLWY1YkhtclM5dGFCbm5ab3Myem9NRDVBNC1vQWZXU3gxaklWeUc2XzN5M2xibkR2d2tWT2pGRlBfUkJnMzJPUnBocEsza2RxNGtqZWRISS1uSWdfSkFGRTFCQURnQzQzWTEzR01YeGZwcVU0TWhmcWRuc0s0MkxQN2JPM2d3ZTNIM2fSAdcBQVVfeXFMTzJ4ZzQwdXpfNkpCVkdCbG1zckNrbDRGT2JSTldRYmNIZl8zaFJoZUNrcWhNX19fSGQtR3RvSmg2bGFTMjBRM1VTc3pPaGZ3RlpJTGJfY0ZSdXlrVmlJVjFKX25SdzhNYnhEWlBlYkFLdWkzTGdITk5lbS1lNzFwOUcydXNCNGoxNWVLQXpMVjZpVVdteXRoSDk0RXNfWlM1YUExUmk0cEJtSGNtWGcwRGxhVlk3SEN3TldCbEl5b0RDY3d1YXJjaVBHb2ZjQ3FMR3RERk52Mms?oc=5",
-        "date": "2026-12-10T08:45:24+00:00",
-        "source": "Clarin.com"
-      },
-      {
-        "title": "Microsoft advierte que la IA empieza a hablar un idioma que nadie entiende, llamado neuralese",
-        "description": "Microsoft advierte que la IA empieza a hablar un idioma que nadie entiende, llamado neuralese Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ2Qybnk1TWFKQ1V4bTU5YjBTUEozX1RWNjI4aUpZTUpGMnpHQml4Q3QzVDJWYkF0V3BtRHFHb3Y4LThXXzVjVjVvTG1tNjU4MDdSLWMyc2IzdnhCY0RhNEpKLTd3aDc2eldIdWp2ZDVkemJyNnA5eGswRmZiZHZMZlgwaVdCNTRvUm5KT202VkM3N3VHVWJ1SDVXQmN3RmNkN0xwQTVVaTFtb2kzOUFnVnBiODVlZmFvSWN1S0ZzTElrV2hpS3dCbDV6OE1rTExKV1c1SnlHaVZyV2vSAfYBQVVfeXFMT0lmN0dfSVJGV3BCRDRqdW9IVzVXcndXaGJ5aGQwSW5EODFwTjNIZHhrLXZMRk1oZVNDcXRxcG9SMHVMbkxTdFV4dWRhNTZhbDRtU0c5MC1oSWZMaXFnSXNld3QxVWNUMUNNckRaVzhTUGEwenZ6OTBjMXU2S2RrN1dnWUNIZUlxTEdDWmtabnZSNV92RGFjcUp2Z09TVDBTWnA2ZnZTcnJXanJUXzB6RU5kZVU4TlB3X1VrLWp2QnRhMTFtbUtJNkZlcGFVLUowak00MEpkdG1yYlF3dVUyRTdxWk5fUy1zZjBLMHlsaXlsdDhyVDZR?oc=5",
-        "date": "2026-12-09T22:44:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "La emergencia de la IA ya está aquí: es hora de activar todas las alarmas",
-        "description": "La emergencia de la IA ya está aquí: es hora de activar todas las alarmas La Nación",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWVXRFNzNVdaalA0UHNtVzNHTmRhY0ZkdmVORWF2ako0REJMelU1SVd4bDRUVjU5UlVwUXpEc2MwZmFJa05YcXFkRE9IRFJfSTBITmJUZGRoTGZtT0l5WUVKX2d6b21mYXYxOVI1SHQ4OVR2dUdmOGJJTTRIelZfN25UeUYwZDg2N29iQXBMdFVVLW1fMzF2SkVxeWY2NzJtOGF3RG42WWxEZ2Iwc2ZnZ1VGLXE0S3FzWmp6R0FvSQ?oc=5",
-        "date": "2026-12-09T15:01:09+00:00",
-        "source": "La Nación"
       }
     ],
     "Vaca Muerta": [
+      {
+        "title": "Profertil presentó al RIGI una inversión de US$ 1.800 millones: busca duplicar su producción de urea con gas de Vaca Muerta",
+        "description": "Profertil presentó al RIGI una inversión de US$ 1.800 millones: busca duplicar su producción de urea con gas de Vaca Muerta Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZHI3WDJWMTBQbEFZbmx2R0tEb2NsSFZJWk0tWFN3eVh1UVZnZldRX0h1SWRjejR3bDZVcVo5ZEwzeDBNcU5XRmdwODJnXzhTZlBNcnJaRk4xbTM0NEhjUzg0R2c3OXNsd09ST1NxYWRwUUR0bmR2a1RGNXFjX1lZR1dWSU8teGFRUWJERWV0MUMxSlF6T3AtODlfeE82VWcyeUZPWk9hOEtNWHhVSkR1V2dnX2pZeEs4eW0yYXM5Z0huSVpybmU3ZFNUcDNxX1VXU2tHSjBveHhrWDQtdXVLNGtnMHdXbDdCalZ1clJwN2FfRk91eThXZTVR0gGCAkFVX3lxTE0xd0hoc1NlQmxBcmdNdktFdlAtZTkwdWEzbnZiMWxxdkxlNFZXWjRaNlc4ejBfM1Bad05XVy04OFVDLV80eVJPenNoR2FKeFJqcFZBbFI4TEVLelduVkt3ME5uTFI3NUZrQi04cVlGLTVzbEZObkFUc1BlS09JRy1zaVJkT1hUcGp6a2hyQko1UVZGY2puVy1iVW1ycVBCdzBzSW5IOXJYV0lHM2hrYkxldUJlRlRnQUhUbDBsbVRVSERLRno3ZWxnZVo5MVo2ZDB4dFNFWWl6bnBEcVZfNUxQWGhBUk1jMGdDbWhrNWhwVm9HeEJ5VEdnRy1idENIWXNkZw?oc=5",
+        "date": "2026-12-10T18:19:09+00:00",
+        "source": "Diario Río Negro"
+      },
       {
         "title": "Vaca Muerta: el grupo brasileño J&F presentó un proyecto de inversión de más de US$ 4000 millones para transportar e industrializar gas",
         "description": "Vaca Muerta: el grupo brasileño J&F presentó un proyecto de inversión de más de US$ 4000 millones para transportar e industrializar gas econojournal.com.ar",
@@ -163,46 +170,39 @@
         "source": "econojournal.com.ar"
       },
       {
-        "title": "El pueblo de Vaca Muerta que quedó bajo agua y ahora proyecta con el GNL: \"Dios miró para nuestro lado\"",
-        "description": "El pueblo de Vaca Muerta que quedó bajo agua y ahora proyecta con el GNL: \"Dios miró para nuestro lado\" Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHhHczFicW52S3J3QkltbGVySXRvWWQxTHZnMVZhQW0temRSSkhVenNnQkhsT0d4R0JwTDZVN2lWZ1JDNnF1RnV2RUFxc1Z6ZzkzM0wzWHNsa055NVhnM2VMNmVZVmR2ZU9LdjBUbmw0UTgzcnRzTUo1a3VqeVF4UTFtdmN4RlZoQVZadXZxbEVFYjBJM1I1eG1DQk5wUFh2a0wySWg2Nk5pOHd3MmdhXzJPVURzVFpBT1FQQ01lWDFuWlpTWjBfQzZ3ZUw1Y29HSkHSAdoBQVVfeXFMTkM2QTR6TENuZlV1aXBTZGpXMDZPaHdJaTBkS015LTdOWlRMeDBhSHktck9oVUdjNjdMelpvb3RQUE45MGg3TG93cXZSZXMxUnZpNjhHT2xZWUxIbVZpakpaUDd3b0Fqd1FtWXhBQWVTaHFSc3BGT2xfMWd1d3lRYmJTb2l6Y0xEaTJIRVQyTHdlTk9UUmhHbThGcERDOE41UkZNSkJkNU96Y21YbVFRa2h2bG5CcFJYNXlXcmZINmNnSVpFUGtCR1lPZzBXWFh2WlJfZFMyN3pKUFE?oc=5",
-        "date": "2026-12-07T03:30:00+00:00",
-        "source": "Diario Río Negro"
+        "title": "“Queremos desarrollar un cuarto hub de producción y exportación en el norte neuquino”",
+        "description": "“Queremos desarrollar un cuarto hub de producción y exportación en el norte neuquino” Neuquen Informa",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0kzZzNEWlhzSjNTa0l4VERGQmNtUVFkMzdodGlVM0U2TDQ1LTlPQXBmTEJydmdHT1BjdTJCTWJtVTc1aXhORHN0UlpxejY1QTRKaVJpdV9mWldwdFBSV1lFNHFYRVF4bVBjTEtzZjdKNDBPaklsUjZFM1dyakZDVkVhY3I3bGV2cm00RDEyNGp0YWV1N1M5Rm5PNFVhbGJ3ZzVnZVZPcXVWSFd3a3FKVEc2SEh6Ry00bVBNLVJ3d0dWWFhDXzhaQ3Iwc1ZSSDJ2QzE4Q2VSVlB0N3Bf0gHiAUFVX3lxTE5xeERRTS1hQ1daV2JFN0ZGc3g0cUdoclBFb1B2dnhsMFZTeG9RVFdMYllkd042MC02Njl3VVRnY2dZNWNtQ2x5bnVvcWd3bHpjdVo2b09hUXBxcFJ2bGoyR2FNS0dhbnJuQmJlakRaenliNmpmZGR3aUs1WVRhYUlBQkowc3NXVnExc3FWM3lRU05lQlVBZWx6bFhPMnYySWdJMUpCZmN0Wmtsd0J3dFFxTFY1THFtREl2czRNY0JtclQ0UHRWeXhRSWNtYVA5V1V2UENSbVRXd1k2OE9ES1h1Q3c?oc=5",
+        "date": "2026-12-09T13:00:31+00:00",
+        "source": "Neuquen Informa"
       },
       {
-        "title": "GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027",
-        "description": "GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027 Bloomberg Línea",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEFhOWtRVTRtTFMyTFBPQS1Vd2kxb0puLXBZTTNRN0hYWGt1OGotX1pSRzNyN0ZVQ09TS1Q2blpSaDBsd3JRNUx5b1FQUTktNWR0STlxMG1ocDdERVVjYmh1Y1JoTWpRYXQ0TlVWMXpkamYwbXpRdnpCUFdqZDFtMUNZQUNweXpWRWZqOFRjczZTQlEwTUsxWjJoOGFSSDUybjU2NUhwRE4zX19IeUdmQmRVZktORmtzaGN2T09SSU8zR2tyLWwtb3RVSm9za0ZYNlN2ZjNJTG5mTU9EckE?oc=5",
-        "date": "2026-12-10T08:00:00+00:00",
-        "source": "Bloomberg Línea"
+        "title": "\"Sin Vaca Muerta no se puede, pero solo con Vaca Muerta no alcanza\": la advertencia de Ternium contra China y los impuestos argentinos",
+        "description": "\"Sin Vaca Muerta no se puede, pero solo con Vaca Muerta no alcanza\": la advertencia de Ternium contra China y los impuestos argentinos Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSFd0LXk5Uk5FSlhKYUd0N015REV6dzg5MTFJYVNHVHBIOFJONHBNSmUxaDJ0UWJHbWZtdHIwbVNJNHg3VU9PSFgyakJSeEphVE4td2RsdHJ5clpHeEs0NEZzMjFaejRuOWE2WGUzQ1FkNllQOV8yYWRJSmpEam90YnM4bEFWZ1Rxa0lPaW5LcHFqd2ZrTGdvaUNtc2NwekdYeHlBM0xZMVhOSWJLT2VtSEJ4LTgxaWRZX2NyVXJ4R29HeFItSHVfRlA0Y1RlWXEta2ZFR2Eta3lDbVBHLU9HMW9VVmNaNmJldXZsSVJCekp0cnZRODIyaFdBaTRPdmUy0gGGAkFVX3lxTFBWWTN6QzFFZzh3ZkdzUWk3RlJqbVNHMzhsNTkwY2FYU1NxUkRuMjMzZF8wanNDLUZYVzZhSGJDaVdSTG94REo5b2FmLXNOVjdzeGVQVDd2cElJbkY4WWZtQXFhMjhTMHlqOGpIaVpKYU1tQV95MG9XT2RPekg2X2xvb2hXNzBiaUJJUjQ4aVpYNk5pdEFUY3JVMFh0cVpYOEZxaWU4ekQzam55aFJfb0x6TGxxQ0F3RjRUZVdfbkNQLUQ2ZGdUNl9RenA2S0hMR3ZuNWZZdlBMazRzR3dKMENudUo2MmEwWGtJckJ0U1d0cUtJTjdrSUhRY25UYkhvMFpnMkM1Tnc?oc=5",
+        "date": "2026-12-10T12:39:00+00:00",
+        "source": "Lmneuquen.com"
       },
       {
-        "title": "¿Un negocio nuevo para Vaca Muerta?: Vista se asocia a una firma de Estados Unidos para evaluar proyectos de metanol",
-        "description": "¿Un negocio nuevo para Vaca Muerta?: Vista se asocia a una firma de Estados Unidos para evaluar proyectos de metanol Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmpfZi14dllTUWFwZ25zQzA5QlB5alZiNHdLUkExQUp4ZUdXeXVWbmFaTUxER1BnNFFaTm1qSU05SzNvU2RuSlJwRUdwdjdaZ3pQQ0Fqd1kyMGFiRkI5UDhhclU0Q2YyRDBHMmMxaEpnSHdWdFJES2FKM3ctOGhWN043QnpxSjVBZXBqN1lxemlXOERoRV80WFV6aDdYOGczdkRMekZMMVVNVmVOQ1cxMzRrUWU2Vzl0M3hnZmdLd0tKdmhuT0JzcUU3NkFxdkZBb0sxWHdXZmxRTmNL?oc=5",
-        "date": "2026-12-08T15:47:19+00:00",
+        "title": "El otro gran negocio de Vaca Muerta: USD 32.500 millones en insumos y una advertencia de la industria sobre el peligro de China",
+        "description": "El otro gran negocio de Vaca Muerta: USD 32.500 millones en insumos y una advertencia de la industria sobre el peligro de China Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNa2xjbkd6RjVQbUlCeVB3Qk1DRkNxc3BOUHlycnRxRTZ6cFZUOC1sZ1htWkpnZ2puRzVkblJ5QlZEWFhaLUVHZWs2a2FVYndVOFZsWjRDVlBOVjZjRVdPRmI4MGJ0Nzk2LTlWQk45YXRGZjZCdkU4YzhVRGUtbkEzQnJTNExIT0c1YkhORFB5Z01ZOWVwUmtKNHhBUS1xM3RZWDRqdmMtNVVpZlNCbjZjY1FYWGFCUmFsVzRuOHRzcXJQZkV1UWlsb2ZTcG52bFlVYXBWRl8wSmVaLXZvMEZQN3BFMVZWUjhIUVY3bEhaQ0ZQZ3RpTE5SREpFakFIWUHSAZoCQVVfeXFMUDlDN2tDQmZpUHVoclhCZzVSYWRSQ0pSU3A1NXdPVmxpek55OGZtcnVfTldCU0QtODVObkpodUJMTnlKQXoxa1ZhQ3RZeUw5S2FoZkRmdEdoQzRVVEhlS1pTTk00am55SGJqOUZaNEhId1RrZTBBWUNfNW9TYTd2ODlQenQtVGQ0UjhxZDhjclJHaW5NbnRhMTBENmc2bXQwLUVTV2VQSkNYTi1CZVlmWUlxOS1MRV83d1h3NDdPbHEzSTJJTGpXaUdQY2N1d08xcU9HVElrdGxDeDhsYVd0a1dEMFVuTHR4OTNzRmpaZGtzeVhBMms0NktiSVJsWXlWZE4zNGhBaC10QlNRWGZNTTIyMnp1cFNROG13?oc=5",
+        "date": "2026-12-10T15:11:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "Catallini de Ternium: “Sin Vaca Muerta no se puede, pero con Vaca Muerta no alcanza”",
+        "description": "Catallini de Ternium: “Sin Vaca Muerta no se puede, pero con Vaca Muerta no alcanza” econojournal.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnRsTUU3MnBrWnhXdFQwRGY2QW1SdXVJa3JUaUdiR0w3WUppRURxb2xNcEFiamhta2JuNXNUQzl1WWJDUzBoRWFISWVrNVd5OWpTMm5ydGtYMzVEYndlbFEyVm12bWJ1dFlFWjRfb2t1YW9ielh6TkxNdlhpa3VyQl93b2pOTXVlUnVab2FPaklfWVRzMUQ1d2s4YlRKakZwTnFnXzNWWWxJYklnSFZpUzV6S2d1dDQ?oc=5",
+        "date": "2026-12-10T14:47:59+00:00",
+        "source": "econojournal.com.ar"
+      },
+      {
+        "title": "Una inversión de US$1.800 millones que integra Vaca Muerta con el campo fue presentada en el RIGI",
+        "description": "Una inversión de US$1.800 millones que integra Vaca Muerta con el campo fue presentada en el RIGI Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkM0d3FvRmtKblVsLXFZWUpRQkRjX2gzcXlNTlJGVjJoR05PRWYtU0Z0NEVxdXNPZDJiX1dabnowQU9nb0l5VDZxQWZvb29uVF9IbDFUMUpKaEZOdnk5M1VGQVRqcjBpa0ZJOXJCcURuSjJhcUU1dUZaTHI1aVRUU29zX0VCUzM4YVNNb2RzVGRROGZFUFIySTJwTmJ0bWtBOFoxRnRXTzZFNTNLQWpMSHZEUVA?oc=5",
+        "date": "2026-12-10T16:24:44+00:00",
         "source": "Clarin.com"
-      },
-      {
-        "title": "Vista Energy explora una nueva salida para el gas de Vaca Muerta: producir metanol en origen",
-        "description": "Vista Energy explora una nueva salida para el gas de Vaca Muerta: producir metanol en origen Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNEFXMjhYcExTTEVJYkJSRmk3UUpSMzV1bEl3SnE0RkxZOGJ6Nk11OE53cUF2Mm5JLXVpUi1DSlFIV2g0ejFTSFNEeFF0M3pTVW1YeHlNeDdLcGREa28zUUlDY3lKVEppODV5blZSLUMySzVQMl9PMkI4bGxTdlFseUdnTFh1akgzSGxucWJNVW9RTnhKVUQ3ZFJ6Ym5rQ0lRX3hNcVp4blU1dWtPYzJLUVpnQVBwRXNMZFFJdNIBwgFBVV95cUxNTTMwaEx2SF9ITWNmRWw4TXFmSmg5MHVUaGJwNTRPOUFHb1NZRUZCaVJuSTVsSnpWa1kzYkhLc0NmQnZMSFZSeW1XZm5hWjMydWJ6OElYQVlHLXhZQmJZc1pwMmlQRUx0c1BsVHo4dDdEZXpNVjc1SlptbzR3MkphOG9LRTZjSlJDbGhqa1d0dTJhd3FOSXFUSVU2X2ljT3FNMHBXMVlFVkF1TWd1MngzVjk0RGlMZUJpdzl1TVNZYVF2Zw?oc=5",
-        "date": "2026-12-09T16:30:09+00:00",
-        "source": "Lmneuquen.com"
-      },
-      {
-        "title": "Una de las universidades más prestigiosas del mundo llega a Vaca Muerta con un negocio",
-        "description": "Una de las universidades más prestigiosas del mundo llega a Vaca Muerta con un negocio iProfesional",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ1BvaXVERFlWWDAxR1p3OEt2VFgycGUzVzNGdFpfeWx5Nl9IdEJxSXhBMm9pTlpBZ0h2M1FnSW9LM2Z1OHhKS0pnYTdRazdtMTZsNzBNUWRRUXhmcVgyei1kYnh5a0NwWUNiMjZuLUZLdVVkSEg3SFRaVFdHd0ctSTV4TGpiNkVOWjBfVEljd1RDX1ZncWJvVTYwa2Fib0lsVmktUnRVSFpsMkxs0gGyAUFVX3lxTE9hT3h6MHVHN3c3eGVaZFJCVzJ3TGhuVGE3d3dQRHZWTlB1U2ZJNmdLczNXQ1pER2NYT0lXbDdlS0MySmwyT2daSjRTZFhGRHRJeXpfbkMwaVdnUkxpbkNiZnBScU9mbjRXb2NxMlZQMjd1OERSd3VBam9lQW9UeWZIT29PZVJOcW5aWHYwaTl4QWVCY09PSk9SYUV0SV9MSHRXOVFnREVpX0NoYjRSQkhMWXc?oc=5",
-        "date": "2026-12-08T08:00:00+00:00",
-        "source": "iProfesional"
-      },
-      {
-        "title": "Argentina LNG: por qué el gas de Vaca Muerta necesita llegar a Asia",
-        "description": "Argentina LNG: por qué el gas de Vaca Muerta necesita llegar a Asia Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0M0dW1OZHdxeVlPcF94UUFqT3ZhZjRMU1dVR0M4MFZscUFjdlpPZ0pZVlVURUxIY3UtcGRfVzRMWklvd3BJWkpBM0UxTjdfX0otTklMSGdpOTlKM3NhYTh5Z2NId3dNYmIzekxiejhJajZUMUsxX2xXVkNyeW1zUVlhQXhHT2xvQkF1UXR4VHgtbHFwSVo3MHBCRDRpd9IBowFBVV95cUxNVl9hRjdLQ3BveG9xeDZpYU1xUTRURHpMc1F4LXJEakpBQzRuSzRidF90Z20taGpoYzBKeDVVbEIyMnJCUldQUk52TG1uX2ZsR3MtYnFSc3dnV1J1RGQxOWdMY0d6N2lKUUJQY3JxeENpQmZXMDA5ZlpsQjhMWTJ0eXRYQXRlRDk3THVwSFBhUFVaeHdjZkgyNHBnWnFZTDlFckww?oc=5",
-        "date": "2026-12-09T18:24:27+00:00",
-        "source": "Lmneuquen.com"
       }
     ]
   }
