@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-14T08:26:12Z",
+  "updated_at": "2026-12-15T05:59:31Z",
   "categories": {
     "Microsoft": [
+      {
+        "title": "Microsoft soluciona el fallo en Azure que ha afectado a clientes de todo el mundo y descarta el ciberataque",
+        "description": "Microsoft soluciona el fallo en Azure que ha afectado a clientes de todo el mundo y descarta el ciberataque Infobae ¿Qué pasó con Microsoft Azure y por qué afectó a una aerolínea? El Destape Una falla en la nube de Microsoft afecta a decenas de empresas en todo el mundo El…",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkFSMGk4MWtfazNJTGZrWldNSmRMbDVFOElwSC1idURmRlhCLW5SOHBvbUFvNENwNnRORGN3T19VNVZJVUNvSUJtRHFRSTE3NmFJUER6TFlkMklReWp5OEVjdFBXT1draVVkaHYyTG55YkNUWkQzRUpPREFUMjJ6Q0VubjQ5aHRrVmN3S0lscDJSbmxzSU4xVk5MT1ZFNTJQQjB1ODRPc3E1NE5lc09WZXB4ajdXU3Z0dmpad3BrcU9LSjdKUDRLZ2tLSFE4SWhHb19zeGhkcEFCVmF5OW15ZEZGWmJlV0lfSy1UOTg4c2hsZ9IBjAJBVV95cUxPZjhETGVEU1ZER1RDRzdLXzhsYjlrWGhweHpnRDVoeloyOTVTUVVhOXd0cVNHN256NWtxNnNWR0RvMW9YRDREYnBsSWYwQ202Zl91OHFJUkE4OHIzemF0NEdObDNrc3F5ZHRFeWNuR1FiNmkxaTVMQXRYZjRkQm1rcHpNazE3M2Q2bWs5R2xNbXRpRDdhQ0JISGY1Ty1pLTZ3VnhhcGFpZ2xDajNLYnRScTg0VWREMnNaNnh5STMyaGNDMk1VeUtweHIwU3pBcjQwZkFBSHROeDB5N3JnVThYWlU2RklFSjA3N2FwblpQUkJodnFhcG9PcUZ5ZWs1dVRURmNTdVJ5OEZENHhB?oc=5",
+        "date": "2026-12-14T10:01:00+00:00",
+        "source": "Infobae"
+      },
       {
         "title": "Si tienes un PC gaming, Microsoft quiere darte una alegría en 2027. La clave está en Windows 11",
         "description": "Si tienes un PC gaming, Microsoft quiere darte una alegría en 2027. La clave está en Windows 11 3DJuegos",
@@ -10,62 +17,76 @@
         "source": "3DJuegos"
       },
       {
-        "title": "La India cancela cientos de vuelos por una caída en los servicios en la nube de Microsoft",
-        "description": "La India cancela cientos de vuelos por una caída en los servicios en la nube de Microsoft Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWjhpYTl6SmVVQmRPTENZbUxsR0FXdzgyRlJfQUZWTXAwdDlGeXJIRXdOcExza2hYZ2o5TlFxX3kwM0ItRHkyZElFZUhoMFpjUmpNUVg2YTZJTlllT2VlRFdvSC11ZEk4TFlqLXprbmFwalRUeTRHY0xjOXdFOFB1SWpCN3FLQnBSNmRCRnhlYXRUTTRnVmhqTEVGLXc2SnNmRkhJbW8tOHpud1NRX054Q3hQb0twaUxaRUE2TTZYMTdNSzQ1T2VQR2s0SUNKX0tIZjh4X2dMcTBlQdIB9AFBVV95cUxPLU1ZUjRoV1k2dVl1Smk2TWV3SkRQenJfRDJVNDdpd3NPZ2F3Y0lGcHlEYUNRVXFlbk5vMEMtbzFOUlZqbmhVWDJ4cU1uNTJLeExaSWhldUNMdThvVUloU09uTUkyZ2tpYlZzS0c0NmN0Ykxac2dLako5cUowX0xwVnRSYk45MS1IckFRc29WLWl0YVpXOUFaTHhWUm4zQjBSLVFEd3FTTk5VUFd5SlhFbENvTVliMDJQX2hMel9iQl9qQWxXelh6V0RXcTlUb18xTk9Ma3FZZ25qek1Qc1hYdVU1UmdqTFVYY2lSRnFlQm5sZDZ2?oc=5",
-        "date": "2026-12-14T07:15:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "Una falla en la nube de Microsoft afecta a decenas de empresas en todo el mundo",
-        "description": "Una falla en la nube de Microsoft afecta a decenas de empresas en todo el mundo El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWDV5UXNjcU00RkhmajhSUGVXR0s5a3ZBOEh0X08tLTlhc1gxcU0xdDQ0dzI2YmZoQTRUOW9hZHhLMFNienRLcm5lR1lSb0dQNGNmYk56eFdwNHlzeUE4TmFXek5PdzZWc1laR3JFTThSWVFXdUxabnZGQnV4V0lPLVdUa0xBcENSTG4wcUl0OVJnQUFpMGw1cFpNTnYtMWFqcDdVc0xiYWhXTUlHOC1ORnhGRFRzME9neDNldUdVbEFZb2dhQjRRNUZxN2VRZE1vRXlUektsSzZndTlET2E0d1FaNGx5WTVBTEJEd0RCUHZDZnBEY0V2YWx5bGtUUzFnd2c?oc=5",
-        "date": "2026-12-14T02:58:21+00:00",
-        "source": "El Litoral"
-      },
-      {
-        "title": "Microsoft alerta de una interrupción en sus servicios de Azure",
-        "description": "Microsoft alerta de una interrupción en sus servicios de Azure Yahoo Finanzas",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUtrWm9STjJvY3VaVmkzWVA5M0Z1czZnLUc5cTNmTDJhV2tIS2g5UUlvSjRwZ1FybHE2ZGJRbUhEZ1lFN25vZzdNcWpldk9IM240cm16MTZscEM4cFVHejVpUnJYbWdBUWZoaGxiM0tKcWNwYU1kWFM1bzJtVGFmMkdaVFNyaW5XVEhlbHgyOGVsd3l0UXBEVzlPN3pET2YzSzVrMjZpR1lDUkk?oc=5",
-        "date": "2026-12-14T00:50:00+00:00",
-        "source": "Yahoo Finanzas"
-      },
-      {
-        "title": "Velocidad del CPU en Windows 11, Microsoft admite que está mal",
-        "description": "Velocidad del CPU en Windows 11, Microsoft admite que está mal HD Tecnología",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrWUZ0eENSaVM4MWtTTV9kMDZqS25XTkhfLTh2T2ZwQTh2YW5kWDh6RWJxSjFpN0lPX0FZWWpsd0l3dzh1dmU3dGZqMEx3a0xTWngwT3J6TGVrYVpJeFFzQ3NrclpzR1FjZ3V4RFB5enZLUERhQks00gF8QVVfeXFMUDJiZkNFWG1uTHNCcDdTckE1N20tZVQ2ZG9EUG5IUl9qc2xEWmFoYWJ6dmYxNlRyMjExY09pdENVSlFaT2MxcWZBMGphcE81Wjd5ZHRsZ0p2bndla0ZOc0FFZDJRdzRrOU9NcER3TmRkVUxvVk5LQXVEZUZmbw?oc=5",
-        "date": "2026-12-12T22:00:40+00:00",
-        "source": "HD Tecnología"
-      },
-      {
-        "title": "Bill Gates advirtió que los ciberataques ocurrirán “todas las semanas” a medida que avance la IA",
-        "description": "Bill Gates advirtió que los ciberataques ocurrirán “todas las semanas” a medida que avance la IA La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSTBwQUtSaDIxcnlrMV9rU3RGYzJKX0llNjJWVDZheEdfUi03N0FZMGl1TzRkT0lqak0wd1Q4RHl2RmdERWk5Mkgtel9XQ29ra0JMdFZRVlR2TXhmUzh2cUVPTjlXTmVlYllnU2RQUS03bTJqUEhlV19UMndCcnVRSFplcE1PZUhlVDNWcHFhdnRVWHl5OXVNaEN6VXhHTmFMYVJKNUJLOU9wQ0tDX2FGQlFkWjItSDhneVNGdUNZMHFkcE5QYl9kSTFRNE1heGtja0dwZ240X1g4d2s?oc=5",
-        "date": "2026-12-11T18:59:00+00:00",
+        "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+        "description": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1RLN3VUR1FDcUlzaGZMZlBMbnFNS21HSXo3MHcxYXI4TDlMUDFncFJLN29mMWg1dHA2QTZ3Vk8yakY2NWo0V2xPd0lFRTdDb3puODhQYnVzOE5QQVNUV3RHSml1NFcwMXBuaWY4QjduRzJOeVQtSWNrZVYxT3M1UDBzV0MtcWNBeDZvNHNnZGl6ZGFYRlAwTHptR0FtOTFxYUxvN1pPMDV6MndVbGtHd1VXOEtJSFNJZlRRbTlObGpkbktnNGphY29ZODM1SHJBOU43SjNB?oc=5",
+        "date": "2026-12-14T23:31:00+00:00",
         "source": "La Nación"
       },
       {
-        "title": "\"Nos tomamos muy en serio los derechos humanos\": Microsoft se defiende tras la llamada al boicot del creador de Big Walk",
-        "description": "\"Nos tomamos muy en serio los derechos humanos\": Microsoft se defiende tras la llamada al boicot del creador de Big Walk VidaExtra",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY283cHBKQ1BBWWRoenRhQWswYjRQMTJZYUpnbmdlbzgzQ3JLd2dGSV95SkZabURhSWhzOEVfUlB0Q0psQWFzdXFVMjdXU0VBa0IxV3hXRDB4R0hpelFSenl2eFN5ampNMUNOVzVXVTJteGN1UTFya1d5WTZrc2VuS2VZVGo4OHY4eXREeW90N25jcWRzR253OEpEcTE4VUd5Z2trRkZqZXVXNTBRZ0g3YzZlNnFrNkQySzJGTlJZcTRLa3lGSGJUUTVpdUhvUQ?oc=5",
-        "date": "2026-12-11T19:33:08+00:00",
-        "source": "VidaExtra"
+        "title": "Se reportan fallas globales en productos de Meta y Microsoft, como Instagram y WhatsApp",
+        "description": "Se reportan fallas globales en productos de Meta y Microsoft, como Instagram y WhatsApp CNN en Español",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVvczNuaVVRdW5oTl9LQjR2XzE5QmxUZUVmQTAxUHVfbTB1T2NtZ3RXVE1kUlBLUzUtNzQ3LXp3QUlsXzAxa05NcU96M0VLbFpYbHZBaWJIaHdJdXcyWkJwSUdHdkc0QnUtZXV5NlF3MnhSRzJTN0tkLXhTSHRfOTljWkw3Zm1zWEFEa3h0SUI3cm41d2dOU3FUNjdUQ1hUOXl3aThTeHEzVkNadkE?oc=5",
+        "date": "2026-12-14T19:26:46+00:00",
+        "source": "CNN en Español"
+      },
+      {
+        "title": "Hackeos con IA en Estados Unidos: atacan a la NASA y a unas 80 agencias tras una falla de Microsoft",
+        "description": "Hackeos con IA en Estados Unidos: atacan a la NASA y a unas 80 agencias tras una falla de Microsoft El Liberal",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdHUzRVhkNTNvcTkySDJLbldnd2hCN0xYN1NZNGJkbExDLWJHX1NhRVRQbGNDNlFSWkRNdXdfNGVraHFuSTRSVFA5aHZCT0VYMEJlZWJwTXRpeG1WczY1bXVsWFlpX2R4WS0wY0o4bC1qSEhHUDhiem1WT1Y3cG5OY1ZUNzZ5bTcwSTNKOXFsUEhmbVJiM2F2SkJfcmpLWllsY3lvYXNmdVlpekJTSEE0cVFWX0h0Mmh6VGdIRlpmdm9GdG5BcXZQblNnakFBeXFrQk5MbUxoT05qMEJtTWY3N25R0gHrAUFVX3lxTE5va3kzQk1mVWxGLTlTR255QjFnbTNnT2xHSWlYbm5INEcwa3Vad3lpTGpmVnpaazNuVGhQMFZuT0VyVW5aa19HWU1jNllHeXFOaEFsUHRKZjBHZGprTlhtd0FmT3B6QUx3aXN6TTJRU1VvdndocW9qVkJKS185Tnc0Y2tHSXhMQV9iVjJ2SkE3RDlseE5zNVdQQ1ZuZ0NvcUlSUlJoWmc0UFRuZEFiN0FoLXctSGZvcUdDR1JSNUhEOGZEUHJJOVk1MVR1STE3XzFKYkdXSzlsQXV6Wjd1Z2NITnFybFZlVjZtM0U?oc=5",
+        "date": "2026-12-14T23:13:00+00:00",
+        "source": "El Liberal"
+      },
+      {
+        "title": "Oracle revende las GPUs que Microsoft dejó y cobra 12% más",
+        "description": "Oracle revende las GPUs que Microsoft dejó y cobra 12% más El Ecosistema Startup",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjR3TWJNT3JsZGxZYWZVcjhsc1R3aTlqaGNDa1U5WGRrRkdQZlY5MXN6OV9BY2VFaTdfd1Y0SXhyRlVqalB4LXE4ZFBucXBJRVJqb2EtN2t3eUFYWXhpbmNmMi1waDhVd1MwQlVqQXFodnZmRUtTZ2pqNzBZbGZReXhYQTFkazhFbnp6TkdkVlpPZw?oc=5",
+        "date": "2026-12-15T01:21:23+00:00",
+        "source": "El Ecosistema Startup"
+      },
+      {
+        "title": "Microsoft reescribe la App de Xbox para PC en Rust y ahora inicia en solo 1.7 segundos y consume un 70% menos de RAM",
+        "description": "Microsoft reescribe la App de Xbox para PC en Rust y ahora inicia en solo 1.7 segundos y consume un 70% menos de RAM PC Master Race Latinoamérica",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ScmN2Sm5QaUhaTDFaazQ1ZUFwc05iSTlZWmQyX2V1Sm8xRkFMMDhLNm5zazUyVWZFV2ZUS0tJODFGR3BacUIwMFZMS2tFM0ZFTzVlaVNoSUZJTERRYXpOSU92V2dac0xDZk1BaWNBRl9EMlFz?oc=5",
+        "date": "2026-12-14T22:22:41+00:00",
+        "source": "PC Master Race Latinoamérica"
       }
     ],
     "Marketing": [
       {
-        "title": "Nuevas herramientas para el empleo: 45 egresados recibieron su certificación en oficios y marketing digital",
-        "description": "Nuevas herramientas para el empleo: 45 egresados recibieron su certificación en oficios y marketing digital Municipalidad de la Ciudad de Mendoza",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSmZvRzVVOVR2VWo5NnEwUUZKZEpHYjBVOUFyRTduYzB1aUc4cFNUZ1BlazBOd2lPa2haUENSUk51Vk04SDd1dUpmeldvM1RyeElQUUdOal9sNldqa21fZV9Jc21KbzJzcVlhLVhHV21UQzJJNWItYXJtVmY0QnYzWnlycjI5UmVEUHJ3Q1ExUktfdUR5MFVSNzBOamlHZnd6RTNzdTZxTHVHLUNFRnZmUkF3TkxWeHhKWmltdmZTZ0tvazdhNEtLbmMzOGJUWGgxTzR4YVFzdWtTcVRvNlo3ek5jSi1xbnVCcEZubw?oc=5",
-        "date": "2026-12-10T19:59:48+00:00",
-        "source": "Municipalidad de la Ciudad de Mendoza"
+        "title": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial",
+        "description": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial Multimedio Genesis",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazZKNndEaGd0RVFsaE15RTJ6WGxFWHZGQmlpYlpfcTcxTVRJallESEFVSUN6S3NrZGVvZmc1MWtBVWFjdXR0NWM5QzdfcDhNV3FnSjZvMW5TNzFYQVNwbENtMEdweEF6UkJmYlNvUDFCMkFEbVd1LTJiOTgtdW5aTkZrbC1YSnc2eVJFakNMTXJZVThna29qSVlTYndfYUV2ZkVKWmIySGhIcGNsR25QRzl1NWlEQVA1bnFXeVN5T0tpTjFhMVpGUTJEeHVvR21C?oc=5",
+        "date": "2026-12-14T13:28:00+00:00",
+        "source": "Multimedio Genesis"
       },
       {
-        "title": "Ciudad de Mendoza entregó certificados a 45 egresados de cursos de electricidad y marketing digital",
-        "description": "Ciudad de Mendoza entregó certificados a 45 egresados de cursos de electricidad y marketing digital noticiasmendoza.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SUFljRjVDMU9jNDVvYXVqT3J6enpoTC1LczVlWFhPMmxUdUJua2dZTWRLa0x1a0Y0UjRUcTB2anRubVhfNFRRS3lEZnEtTmp0Vzhaancxa2w2Nm9rWlJfbGNVVDdFWDV2M3JxT3ZqNDM?oc=5",
-        "date": "2026-12-11T13:29:38+00:00",
-        "source": "noticiasmendoza.com.ar"
+        "title": "Del desorden digital a la eficiencia: el papel clave de la integración tecnológica en las empresas",
+        "description": "Del desorden digital a la eficiencia: el papel clave de la integración tecnológica en las empresas La Vanguardia",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWWZIaEJlTnJwd2pmOGxHOXJsSUF5WG51a1c4TXRuNEl5Q25uYjA3cXV0b2s0NmpLVWhXMUR5NzBTLS0wV29FTmo5R2YyQ2ZzbXdJZloxQXhqZkptLW1TRUM0REUtOERHM3ZtWkRmT20zSWJoOVRjS2JyU2dQRjI2cm1MNzRhTkR2dkM1aXBQWVJpZVZEYWRfSElJOFJRSTlyZlltZU11bm04R2tpcDZfbUJhN2VZalZUQmMxeDdVSnBSQm1ucHI3OEFqYm9FYUdSb0xRQklQZU4tTGJpMHhiNmNKOGhtVHB5dmNqQ3YyVDFTTU5wNW5BNWl30gH_AUFVX3lxTE8xT1p2VUtheWlSSXBUUjZsVmtRckgtRHhiN3VsWFNVLWZ5UU13TExINWktQXltNXhzcTA3UFVTZF9ac0ZDYkNiZGNQQmhaLTFBVmZVMlpwbnQzaHdnZFlzT2JqQVVabFo2WmNzMzJxLUdnQ1JzdmRxdmpOOExKLWlOald6MVpUWFY1ekdqVHpsNUphei1ja1Y4OTBod1JYLXFwYTR5VXZiLVlzOEFpLVRIaUdTNVVtVU9hYmJFbWxCenJCUVFJcmFoOGUxMGFqVGZYWnVSWE1McHk5cmxzdFdFYUVPY2NtSlhzVXRrSWVvTXZDRkVDZFA3MjN2RzhHQQ?oc=5",
+        "date": "2026-12-15T05:00:00+00:00",
+        "source": "La Vanguardia"
+      },
+      {
+        "title": "Del social listening al AI listening: las tres señales que el marketing digital no puede ignorar en 2027",
+        "description": "Del social listening al AI listening: las tres señales que el marketing digital no puede ignorar en 2027 Marketing Directo",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajVyOUZmSjlGbmhDZTBFVGZWZmJ5elpleVFVUDFzM0FXNEtNZDBkRGFBMVd5SkhHMVJnRGxmMDdBaXJzMGVxckJaWEJIUW14LTgtYjl2dDRsY3ZUT0V3SWJ5VTdkeWc0am8zTk1oVGJvWmdmNXdPTzFnbW55WXppQ2xxaXVZQlVwNlpRSXRZMnIyYW1yQXd5MEY3VGNyZkxscWpPOG1QLWdzWlZ0Q0FCeS1PQ3kxOE83N3JjT08yRmI4MFhaNmFBYWlXT01hQdIB0wFBVV95cUxNQ0lqVlVSYmtIWFhLcmdNNjJzNEd1YlgwcnBHRXZ0M2FPU3JncnItTkZkSUZlNnZ2ZjJIUmQxTFJnQjdfbzQ2VDlxRVZrV21FMHRRdTRMWTVnWnAtNEhwWUs4VGlXR3AxOFNxOFdld05vbkNDWk85azZVaVpLcDZQaHhEajlLc1BPLXFIUjZubVA0OElfaGZnNTV2SHU1TUtLQkFwLWNidVpNOTF5aG1mX0Rxc1c2dHlZS3VUU0lpcWthTEJNY0JfY0RyckVJWGkwc3NB?oc=5",
+        "date": "2026-12-14T10:58:24+00:00",
+        "source": "Marketing Directo"
+      },
+      {
+        "title": "Lucio Amaro, sobre los negocios digitales: “Cada vez más chicos jóvenes están facturando una fortuna”",
+        "description": "Lucio Amaro, sobre los negocios digitales: “Cada vez más chicos jóvenes están facturando una fortuna” Mnews",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGxURHoxano4OFhxVmhwdmx6UnNFd0Z0OFdVSWlQd0ZoT3dEOTlCdEd3MzdoSlFlaG1QLS1YUW1XUnlSMzFYZWxvNE9jb0xGRUt4ZUxtRWFJQmR4RjNiQkN5LWRMSV9aOVlMYnFhLXJXYlZDM01udjN3dGxJSUlSU1hrTGMtYlVBZVZMNlgwRTYxWGd5R0ZOSHR5d0dkUXEyaTBOc1R1RTFiLTNjNVZrRnJKUzZKUkw2N0wtYXJWUVNvMkt0R242XzdUX2Z1SXFNTDBEQmMxNS0ya296dEl5T2h4Z0hVWURFYWFwX1JMeGlrUQ?oc=5",
+        "date": "2026-12-14T16:13:28+00:00",
+        "source": "Mnews"
+      },
+      {
+        "title": "Ulpiano Suarez entregó certificaciones a 45 egresados de cursos de oficios y marketing digital",
+        "description": "Ulpiano Suarez entregó certificaciones a 45 egresados de cursos de oficios y marketing digital Los Andes",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGo1eVFWUXEwMThtd3VmOFV6LU9nUERzekxpTEw0RXRXNDZZMUxOT1gtYU1kRXJlVlZlWFREZ0FlekVod2Q1eVhMVFNwOHhmUGN4dUM1b1A3V1pyNTZMdlljYlI5a05vYThPaEdXbmFhVDZVYmtPOFgxTlc2UzZITk5OTVJkd2VwVjZpalRQVTJKcVNZVWpVWUxaUFhYRHpPMWFlM0RtLUptdDN5YXpSZEVOcGdCbTFRUUFpOVlvN1g?oc=5",
+        "date": "2026-12-11T14:03:51+00:00",
+        "source": "Los Andes"
       },
       {
         "title": "Gabriel Gorce, el exesquiador con un 85% de visión reducida que baja a más de 100 km/h y defiende la autoinclusión: “La discapacidad acabó siendo eclipsada por el talento”",
@@ -75,55 +96,34 @@
         "source": "Infobae"
       },
       {
-        "title": "La ULP lanza una capacitación en Marketing Digital con puntaje docente",
-        "description": "La ULP lanza una capacitación en Marketing Digital con puntaje docente Agencia de Noticias San Luis",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlNaYm8tU0JKb0NwNGZ3bFRWNThOTkZsWGlZcVpPd0trS2Uxbl80RFd1Z3lnZTE5ZDZoZnJuTlBVR2RUSjBWM1Z2c2tYTnVSWks3MERkZmdGdF9ZNzRtWDZiS1ZPREtheUxnUVpIN0plWTM3VVdCcWxHYlhGQ1hxWlVYb1lVaGRlX1hXeHJYNzlkM1k5LWRxN2FuUk83Y2pfTUNsZkllNThyQ1BLUUpfUGoxbFZ3b252?oc=5",
-        "date": "2026-09-28T07:00:00+00:00",
-        "source": "Agencia de Noticias San Luis"
-      },
-      {
         "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
         "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
         "date": "2026-12-13T00:39:44+00:00",
         "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
-      },
-      {
-        "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
-        "description": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB) Municipalidad de Chacabuco",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXhFUUZzS1FCQnpaQXpXZGZHUmNTQ2NPdC1OZmI4Mzc1ZzE1N1RjMzFxbjFpTmVKQlN0aGJWdDJkdXVNVFJKVVFoMXAxOWdtS3ZUbHBsbC1sSVhRU0d1ZkRTN05WMmUzOWQ0T3BmRWdIRlBmTGlfU3F1eFVhdEZLZTVPZ3BSamxBZ3RneEh4cWZETlZMenZibGVkeWJzWEowS1JkMWFPaEdjLTBOMGVXRg?oc=5",
-        "date": "2026-09-01T07:00:00+00:00",
-        "source": "Municipalidad de Chacabuco"
-      },
-      {
-        "title": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores",
-        "description": "Se realizó una capacitación sobre marketing digital para potenciar las ventas de emprendedores gualeguaychu.gov.ar",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2ZxUWM4dEJsUUFBbmVaWVpXNmRENnFKZjR3OFVIMzlfaFNjVUp0QTRNRlhBc2pYaXpTR3duU1hxM3RHSGROTm5jMnBOVkF2c1cyRXhWZFphSm9xN3Rkbnd4RU91UXFHUTlwZ3RZakpnNGdIYV83ZlJyd2hVTFFQQ0ozSUxNY1NTdlozZGNTTWlROUxGRU12LWlheFVIVnZqczY5V1pPZnBlVW1Jc1NNMHRtSWVmOXZoMlM2UXdwNmt3ZnZMckEwRk10dWZVamxLLXc?oc=5",
-        "date": "2026-11-17T08:00:00+00:00",
-        "source": "gualeguaychu.gov.ar"
       }
     ],
     "IA": [
       {
-        "title": "Bill Gates dice que tratar bien a la IA es un error enorme",
-        "description": "Bill Gates dice que tratar bien a la IA es un error enorme Infobae",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRDTEN0V19Tc0hjdUhKNzFlbVV3MWZGWGlYSmZiVGdKQVc5di01cGxsYlB3MU0yZUhqSE5jYmRhdTVLZ29pU0lreUQ3czZ3YnQ5ZHFyVFRkOG9hcmlsMlJhTld1QnJobDBqNmhiZTB0WHZ1SGd0UzVPbHV6aG9uaFczZFdYbUxkRllfY1pBQnF4LUljRkdvTlQ3bXJVbDZXNmfSAbwBQVVfeXFMT0VCcDY5V3MtZG1XcE9BbUZZSWhsYUx5WU1RcFNrblpwNDhhV2dFWXF6LTJsY0VoQktkZUtMeldpVGJuQzBZX0NaRHJIc0dfYkxJOW5UZ2NkZXVkX2FIS2ZIMEw5Rm9EeTJGU2dXLVJDSjlTdGIwRWdydEY0aFhnWUp3cTlHZXJqYjRBLWNzcUU1eWN0LUNEMjlLa2NLakNaenlLSHVqeFg5NkVpazRVWmY3OHNpTkFQWmxHeU0?oc=5",
-        "date": "2026-12-13T20:14:00+00:00",
+        "title": "Inteligencia Artificial y data center: menos agua y más extractivismo",
+        "description": "Inteligencia Artificial y data center: menos agua y más extractivismo elDiarioAR.com",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUtfSVRwQzRDb1ZXWl9hZHhKd3R0ZlBEMDlqWnBjbTlwOWZCQlI5NlVwenZZWWhtQ0dtd0lBWHNrTnB6X0F6TGJDZG93VlhFOXlrNmdzcFJfT3paa1BoQVNWTkZONjhOQl9IQUc2bndQMFp6ZUVBRnVqbmtIRHg3VDVad2JjLTI1YTk4SkF0cm5lTWJhY09FNVJuMkcyeUtrZGNMemMwR1RMS1drRHZGbEZCS3ZQYU90LVNUMjZn0gHDAUFVX3lxTFB5QTY3RU51MGRZUjB6LXBudXVRNUwtMGY0WC0zczB0Qjk2b0VrcU9qWWhISFVDZFk3VHJtcFcxQlpULWdDRVhWaC0zbWFreFpoNG1sODdMYWYtMndJbkZGZWk3RTR3MkNFLWFFWHVPNDZiN2tuTnVEWlhTM3ZxRnQ2Ml91dUVCQlRETmJZV2JUU1lyTUV6REc2cG5lbi1kakpnVjVKU0JWQUdfZ3JhZ19XWVFKd3ZwR0hidDEzTERuYURFMA?oc=5",
+        "date": "2026-12-13T18:29:48+00:00",
+        "source": "elDiarioAR.com"
+      },
+      {
+        "title": "Los ingresos récord de Oracle no calman las dudas sobre la IA",
+        "description": "Los ingresos récord de Oracle no calman las dudas sobre la IA Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUm4zQnpNWDVFU0FvOE9WdUV6Wm1wWmFfakxJZWdVN2lTSjlIVGdGN2RScUY4SGNpRWtVb2ZkcHhkVFE4RlNZQkpGWExmRFY5N19rOUVSVjB0SDhJR3VSVF9aRUxwOWlJVlh4SnJvOXdJRkkzeHpLRHVpZmtxX21fc3RES2V5dHJEb2dWOTE0Z09vMzlWZkNXaw?oc=5",
+        "date": "2026-12-15T05:38:00+00:00",
+        "source": "Yahoo"
+      },
+      {
+        "title": "Inteligencia Artificial y Educación: una necesaria reconfiguración",
+        "description": "Inteligencia Artificial y Educación: una necesaria reconfiguración Infobae",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSk1jR3dKY3RqY3RlWlhxX05Uam9ieWJzck5kQW5US3lEeGxya1BDZVN1OFJ5NU9hY25IeW83ZGF5Z2RoVDVuWVlPR0xZQnZCU0NfeUpZMHZqWVJXVXR5eW83Z3V5VWMtU1NSRXMyZE4zcXhPYzNsZ29MT3VoeE9xMG1IekpSVnZEMDNSQnBCVzBmUnVNYVdsbllKMzQ3MHIweEJfeHRSMVpDX0ZIVmfSAcgBQVVfeXFMUERDMWwyLXptckwtWXFSZ2Q5TWRhYnpMcW53bGd6ZHpBcmI0RW5iQmpaYWhtUFR0OUhaajJMWTljODNkcmphZTEwMFdDSU5DYzRJc0h3eGJrSnBSUWVxM2xKOFJRTFNKSXZjSUJNblVQckwxc242dWNJMXlBR0s0djlzQ044OHhwRTZuMG5VdS1vdFNJbUpBVm5yRGowM1Z0N1VmbTQxUnFBajlWNmd1RDdHNm1fb2Z1ZkhUdzFrUWJTSnNld0FVb2E?oc=5",
+        "date": "2026-12-14T21:43:00+00:00",
         "source": "Infobae"
-      },
-      {
-        "title": "¿Aceleran de cara al precipicio?",
-        "description": "¿Aceleran de cara al precipicio? Página|12",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FdTBLNUhnejR0bFpDZVpOMFZ0eE56ZWQ3YzMzRDZSdUduTnhtRXk4aS1PbVNwc3JTTXNrNEgzUFNrY0pzcjlyclg3U3hYWnR3d2NzbnVFMmJzVzZzZG4xeU5JZC00SWIxTUVOOEpDRTBJRUM1WWJMOUhB?oc=5",
-        "date": "2026-12-12T22:24:00+00:00",
-        "source": "Página|12"
-      },
-      {
-        "title": "La cocina de las noticias y el impacto de la inteligencia artificial",
-        "description": "La cocina de las noticias y el impacto de la inteligencia artificial La Nación",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcGJFTHJuX2ZsVkE2Q21RX2xSampjNkpLbGZ6ZmlPbXl6Y2s2dE9iLWJTWkRyLVhMbnFibGhCQUdUR1NQQ1NNLW41NkRFNkgwNGZ6VVNad08zR3BTd1N5NEw0OFRoNDYxbHFCY2tna1I5YlUtajNZU1c0ZFFtVXc1RDMwWjkxRnNhcGtSeGJiSjkxU25LUEt4UFlTVkItLW5mWHNIbFNiX2U0U3ZieVR5bGNTUmlZRGdO?oc=5",
-        "date": "2026-12-14T03:01:00+00:00",
-        "source": "La Nación"
       },
       {
         "title": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
@@ -140,41 +140,48 @@
         "source": "Ambito"
       },
       {
-        "title": "Un relevamiento presentado por la Provincia mostró cuánto avanzó la inteligencia artificial en las empresas y cómo impacta en el empleo",
-        "description": "Un relevamiento presentado por la Provincia mostró cuánto avanzó la inteligencia artificial en las empresas y cómo impacta en el empleo ReconquistaHOY",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNVhxVVFLOXFhbkxkaGVNZUpzQm9ZYU9fRnQtS3NHaXc4WjloZ0k5dmVKckh5eTRxU09iakhFOXRhUF9hdkwyM0tLM3VCdFQ2RmUyMXBxckdFN0pOUDFfb2dWS1VCTkpudWJaRkUxcEhVQm9YN1pTcXBCTWQtNjkzNUNyenNBb3BSNlVJcFB5d0lFc0g4YkZLVDlIV3MwY3dxRzZfUThrOU9LRjloOVRmM2c1Rkk3QTA0R3NEbVhfdzNISVZ4WXcxVndLRWZObTEwdmVsTVh6NUJWZnRKNGFsSld2NmxpdTlKbzNXRUpKT1ZYZ2dfM3QydEpaeV91RU90NEE?oc=5",
-        "date": "2026-12-13T15:34:28+00:00",
-        "source": "ReconquistaHOY"
+        "title": "Poggi entregó 384 certificados a docentes y directivos formados en inteligencia artificial",
+        "description": "Poggi entregó 384 certificados a docentes y directivos formados en inteligencia artificial Agencia de Noticias San Luis",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZmF5ajlrQlRCa3o2S1Z1akhISmtYc1U3ZXctLXM1dmRqbGFlSWdVUDE2emRRUzVqa1d6dExia2JQd2hHOVdEa2kzWlF1Q0d6ZEcxU01VWTdwbEFvd0JEY3B5UGVRakJucWozSS1GUG5KTkpmRGxjb2h6XzNSckl4aG5BcHc0WFNUSDFKdmJYek5WMDZmMnlJekdlS1E5R29BeXhScXpsajlJNEN2M29ZOXBMbE9qaldTUk94S0RSTG9ZU2RqVDE4clVJdHRjTXlwNzJ3?oc=5",
+        "date": "2026-12-14T23:43:00+00:00",
+        "source": "Agencia de Noticias San Luis"
       },
       {
-        "title": "La IA despierta interés entre las empresas, pero el desconocimiento limita su incorporación",
-        "description": "La IA despierta interés entre las empresas, pero el desconocimiento limita su incorporación El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGtkNjNWMlVoWm0ta09qQXF1UmkwbGV1VnE2T3JMeE5UOUN6ay10enRFNWZheTdua1B5dlBWQVhnc1dPOS1ub2Qtd0VGUEN6b1JQUjlrS290dWRUVE1aTndaUWc3dU10TEJkLW5wYmFXZVJLTDlZdEgzY0Q2YTM1cGJscGg4cTFpUllIZ1JCdWFmZ0ZPTlFfb0dNdkFWbzZ3aXR1S1g5QlRMSGYxVEc0eF9aMG9BbXhJRm42b3haY0NXMFU?oc=5",
-        "date": "2026-12-13T21:22:01+00:00",
-        "source": "El Litoral"
+        "title": "El Gobierno firmó con EE.UU. un acuerdo para impulsar la inversión en inteligencia artificial, energía nuclear y exploración espacial - TN",
+        "description": "El Gobierno firmó con EE.UU. un acuerdo para impulsar la inversión en inteligencia artificial, energía nuclear y exploración espacial TN",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY20wdkFqQ1ZnQnpSc1VoZGg1U0ZKaUxKNUR2dlZxM1lYX1gySzNhSmdXUkxIRW1DRWdxTnE3bGVPNjRBeVlsa2o2UkVFdnhTVklXUHJoaTFtUTF3c3BqMF9DUGtjM1NSVzFidkUzWElzZzVTXzliVkhPNk5FYzJ2a2Faem1Xb1J1Y01tblFHak93REcyTDRkMXMzOFp0clJKRWtCUnR5TGhZZVFxdnVxTkVocHpLalJOQnVWWUt3TWxHQWp4OFIxd21qVDNnSXJYWmJjYWFyOVhyYlIwQi1BTExDQ1NKemhGZTV4T19YWTNrX2RTbE5zVE9qRdIBjwJBVV95cUxNaUI1ZFJNQ1RuYVE4aEQ4UEpCUG5DdU1LZ1M3dG1vRmpoWmV4UURsdU5idXpackRvQWt5b0Z4czFkUjB0VGFUQ0ZQMEpqUlFwQkt6a181STNoM3RjQW1WWTVYbjVCM2V2TzIyVWtoZk1NTmV5RGJzY0gtbmxnT2kzSzhaX0p0QmMyWDFhUUhpLW8zQmtST1lOZm4zYlZpX1dzUU5SbHltei1VRWFJRHliUDZvWDZxQXJ5Xzl0MlUweFBaSHRHWHhtNUVaNXZXQm9aLWNtUUFMN3A1VDhrOFBMUHgzMkJFcVVkTzFfOHdGQmVxa2YyOEZpMkNNR2hKMHNIVEJrN2x2VW5jd3ZDdjlN?oc=5",
+        "date": "2026-12-14T21:58:18+00:00",
+        "source": "TN"
       }
     ],
     "Vaca Muerta": [
       {
-        "title": "Palermo Aike: redoblan esfuerzos en la búsqueda de la Vaca Muerta de Santa Cruz",
-        "description": "Palermo Aike: redoblan esfuerzos en la búsqueda de la Vaca Muerta de Santa Cruz Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeW9mSWtGUXVYVVFLMnd2aVpaQVJ5VlF1cXh1dzg1ZzZsUFkxd1FjeWJEd0NLOVRYTkpCWU5jaGl5MkgtNmpyQnNxQ1BYUHJZYUJPaXJ2NzFyOG4zTG9HeEhUSi1CTFdqS3NRWnMxOE51Zl9xNEJaRUc1WkhmNFRCODkxZzNNM0w3aUExZEpXdzdJWE5tOGhsc0NnRWEzV3FBMTRYMmRaeUp4dkI5cUxUZ1ZqM0F0UdIBvgFBVV95cUxOOHg4T0JOaGNrbm5QMEV0RTdsNUN1UWZ3bUEtVFlIdThEZFN6ZUNVdzBxS0dxNm5nSWgyYUhYQW9DcXpSVER0MGJ3TS1BVFQycVNIWWszOUdoeklKcmpIQXJMVURJSnVpdG9SU0xDaDk0eUVYR0ZMMUJnSVc3eE1iMzdab1p0cVZQZm5BaE1XNmFNMk16cWNBN3d4WTNGcHdEcXRTdC1VeEczRWRXTGZXb3A0VDdiZVI2NVdlZDlR?oc=5",
-        "date": "2026-12-12T03:30:00+00:00",
+        "title": "Vaca Muerta ya no busca solo petróleo: la nueva pelea es por los trabajadores",
+        "description": "Vaca Muerta ya no busca solo petróleo: la nueva pelea es por los trabajadores Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVZTV2ZZMElGMDRwZnBYeFdTcXdMUG13czhLVTVNUmhMaDdFQU9XWW9Qa2VrRGVjWURPTzJlV3BScWZiblpSY20zNEwzS2luam5YUTNMdzJzN3lvRk1lZXNCX0wzWkc2b3FvQlAyYkhaUno1UzNjZ185bmtHbF8wMVZ6TlJ6eGZ0ZlJiUDJ3UXlhNUlNQTBtSm8zVlZPNTJqTzFjNGtucUM2bjZoWThGN1RqeEZFRXA3SExSSF9n0gHGAUFVX3lxTE5ENERTcjBLU2JsMmdvNFd1ZXV1M2pyd2NibFh0N2dPT0o0RC1BM1g5ZU9BWkVLQVpZRzBEUkJrNVBFdk1WUVphUko3eVExYXdiQTlyZnBNVjNyS3dodkZWUS1YTkp2UFoyRTFBVEszSk1VZVQtaC1ZYVJZOWk0SUlZV1pnMWcweUNSSXZkNzkwT1Q1ODV6Vk1kY3IzX3VGZ29PVUlJcnlGQXhZbGdWbjg2VG5rQ2NoeF9XcFgzeW5BaThyaUNXQQ?oc=5",
+        "date": "2026-12-14T13:06:11+00:00",
         "source": "Diario Río Negro"
       },
       {
-        "title": "Vista Energy inauguró en Vaca Muerta un campus de alto rendimiento para más de 200 trabajadores",
-        "description": "Vista Energy inauguró en Vaca Muerta un campus de alto rendimiento para más de 200 trabajadores InfoEnergía",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR2NwTkJrTkJBZkdEdGF2c3hydHNGNjB3aFlCcnJhTXBjTUR4QktjOEdKMlhadXVRbVIxUEZXa2xfSUF0LU9YQjJ6M3FRUF9ITlA0X1JwTlZDTm9wRDRsRmtHZVpUc0MyWXBQVkttb0hac21ybHNvRE5KVHVLWm8wR1gwZlVpWGZXZEItY2dwMTNVYy0welJfQm1rSV9mTWlaQ0RBV2JMNkZEa3JRQ1dXU0ZCRGxpeGlnNWZpUkhURjJMcFdjbmVQaE1sYlcwck00VmQ2Rl930gHOAUFVX3lxTE9yeDExSUMzdWRwNnhuaTRXSVdqTnBKcEtlTXJvY1BXT1c0UVlzeHgyb0FUWXk5Y0Jhb2xfbkt6cXI0ZU9TNnVZd2pQV05MRXlsUkhnZjZVMHQ1dmRmbmtudDZDS3JJeGdyR2RSTUdYWlhQMDFRc2R1X2pLN2N0V0ZwakhJcmNWTzZ6bldzbkV1WDV1X09tOUJJdldyYVFnUW9ndnZ3TUthU09TcFpmTVhmTmJ1N2lfcWRldk9OOEhFZk5HMFA0WDNyRWRtdUZ3?oc=5",
-        "date": "2026-12-11T03:27:27+00:00",
-        "source": "InfoEnergía"
+        "title": "YPF, Shell y Pluspetrol preparan un RIGI en Vaca Muerta por US$ 23.000 millones",
+        "description": "YPF, Shell y Pluspetrol preparan un RIGI en Vaca Muerta por US$ 23.000 millones Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2xpUm84aVQzU2l6MWY4d0h4d2JOWXFCR25iWWM0dm14a3R6RENXRlFnWlY5QU5KYWJ0NUtoZTdqWlRYRnV2YVFhbGQzaXJyMXJpQzMzeEJaNmw4U3JWb19ITUEyVnhHUkROaTFhTnlXQlJOV0ZtWmVsa2I2aG5OV3R6N3BCU1U1bDF2WXR1bEJPUGtHSzBXb1VCN1RoNVdHS2gyRDV6dDlVY2JZNnpMbVdzSVB1RG5taS1PVDZJSzE2R2pYdjNrUlpPUllSdEkxMDdVdk80bW9EZw?oc=5",
+        "date": "2026-12-14T14:41:43+00:00",
+        "source": "Clarin.com"
       },
       {
-        "title": "Argentina LNG: en enero se perforarán los primeros pozos en Vaca Muerta",
-        "description": "Argentina LNG: en enero se perforarán los primeros pozos en Vaca Muerta econojournal.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkx6YjUzYTl5aWtMYWxUWFkybjFoYjAzSEN4bVJQcm43bGY0QmtpSEV4YktGQkRsdm5SU3NJODhuVk1zNl9oRTZJRTJwSkFPcWYxckpmcVN3dW1DZ3A3ZmIwcXIzUDQ2MmlnVy1oMXMxcWxMeElWVWpNLVFuQnY2akdOTVE1MWc4Y0Y5QUZGakNnSFY5QkxHNktGeVVlamJtYXRsb011QllRTDhvamc?oc=5",
-        "date": "2026-12-13T22:59:00+00:00",
-        "source": "econojournal.com.ar"
+        "title": "YPF, Shell, Pluspetrol y GyP tienen todo listo para otro RIGI en Vaca Muerta por US$23.000 millones",
+        "description": "YPF, Shell, Pluspetrol y GyP tienen todo listo para otro RIGI en Vaca Muerta por US$23.000 millones Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNG1GZ3RnN1YxZG1kMHk2ekpJZjdmVTRsMHhMMWNLallNVVIwaDFheUUwVjR4XzdpaWlXYjl4c2NvRHUyU3BLaEdJeEZVbm9VSTZNT0NFcElYNlBYd01qUGhYc2JUeWJERnh3R3FGTllhbWk2a1ctLWpMajY5dWpFdEM2SGEwMWw0VWp4QmcxYlhrR3FMMnBfT3EtS3FtNnFJSFQ3TFpOQjRkWjlVTnFXZDRGVVRPeUlZLXkxZGJGZmpXeXJjdUxCbDltLVdPQkVqT0p4MmlDN0nSAeABQVVfeXFMUEtKVVh1UG5UOW9zb2c3VWxhOGlWZzRIRmVMU3hDUV9EVDhnVGJoTHhuT0JycWZONG5JOEJWU0piS0o1di1JTVNjdTNiTmU1QlE3SXE4ajNMdWo5VUxGNG1YMkRIM1hSaGdFUWNZMElWN1o0ZjJjRHNWNUJRNkZqelJsZjFNRWdqSkZvYUs4cHExbl9UaW9BNGdEWWxLeFRBVUs5Z3VtS1NIaDZidk50X3ZkNl9kbFo1SVlsa0F6MW9reHlqd2otcW5DUTBXZUdCNUJjMWJ6blZpQXpIVVM3a3c?oc=5",
+        "date": "2026-12-14T14:57:54+00:00",
+        "source": "Diario Río Negro"
+      },
+      {
+        "title": "YPF presentará al RIGI un proyecto con Shell en Vaca Muerta por US$ 23.000 millones",
+        "description": "YPF presentará al RIGI un proyecto con Shell en Vaca Muerta por US$ 23.000 millones Perfil",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDliVHBPSzdrMHozU2lhdFoyZ202VktHcC1HWUNCZWFvWkxxRTVWUW5jZ1d4ajhGN3RMOWtteUc0OG9LekRPemVQSHBjbXBVMnZNeTNVNjBPOGFWQlZIOG1PYUJ2a3otUENHalNXT3ZyR1RyMG1tdGhxRGVOV3lsMDBpUHNrMlJYZnNkMVFQb0hxazNvNkZCRkZoaTZfWDZaNVFCbWcwRXphX214QzhlMmFtanE3d2x0eVhnUjhMa1ZvMjFNQmc?oc=5",
+        "date": "2026-12-14T17:13:08+00:00",
+        "source": "Perfil"
       },
       {
         "title": "El desafío oculto en Vaca Muerta que puede afectar el boom del sector",
@@ -184,25 +191,18 @@
         "source": "La Nación"
       },
       {
-        "title": "El talón de Aquiles de Vaca Muerta",
-        "description": "El talón de Aquiles de Vaca Muerta El Cohete a la Luna",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RUZ1Yy15Y2tKQ2lEVHROZmZNN19JT1lrWkN6WXg3QkdrQlh0alB1SENmUG1PSzJtRjRVMG5BTVk2aUp0LTRfcXctd0ZCbWFBT0VRZmVsRjBwNUNsTVBMNDlKaFZQbGJMZU05dmVaaGl2Zi1MQ2c?oc=5",
-        "date": "2026-12-13T03:00:24+00:00",
-        "source": "El Cohete a la Luna"
+        "title": "Argentina LNG: en enero se perforarán los primeros pozos en Vaca Muerta",
+        "description": "Argentina LNG: en enero se perforarán los primeros pozos en Vaca Muerta econojournal.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkx6YjUzYTl5aWtMYWxUWFkybjFoYjAzSEN4bVJQcm43bGY0QmtpSEV4YktGQkRsdm5SU3NJODhuVk1zNl9oRTZJRTJwSkFPcWYxckpmcVN3dW1DZ3A3ZmIwcXIzUDQ2MmlnVy1oMXMxcWxMeElWVWpNLVFuQnY2akdOTVE1MWc4Y0Y5QUZGakNnSFY5QkxHNktGeVVlamJtYXRsb011QllRTDhvamc?oc=5",
+        "date": "2026-12-13T22:59:00+00:00",
+        "source": "econojournal.com.ar"
       },
       {
-        "title": "China, Vaca Muerta y las oportunidades para la industria argentina: aunque no se lo vea, Paolo Rocca siempre está",
-        "description": "China, Vaca Muerta y las oportunidades para la industria argentina: aunque no se lo vea, Paolo Rocca siempre está El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdjhwVkRZRVdqNTVTMnp0NGlPd0gwVHYwUzZVSE1zWU0wcDhTZUpGNUFwWExEQzIwTVJ5dVZ5alFZRWJNSGp1dGctTjZuTnBLNGdMcnZxNjVkR090X25VdFdJVk0tMFQ5U1YxcXFBaHA4OUtZMU9KbF92UjlnQlJZTW81enhaSXF1WnNaWWZ4THVtcGtUNXNTVzJvN2JwZmtVQ1ZhVzhFVmZiMnRYQjNHZ3k5b2N2QWdDVzVhV0hEbURQbWlnYzhDdzFqOG5PMmM5MGZHWGtzNWdlYUxmaFHSAfgBQVVfeXFMUGpHLXlhUHAtbDUxUl90UjBPWDIzQ2JqLURnaVlpNmZLeFlnYWhWSzFFTUE1b2hWb2pzSlVzclpzV0pWNG5QOVBFQW5YcGlMYVk0d0w3elR0SFlCeElxeVRlVWlfWUU1eHZ1MlAyZUhGZkR0TzNDNjBMcW40YWRtczRlNmRFVnlta1BoVFBOZzd3SFVuN2d2UW10MXBubVBVTnZjZ201ODBoRzRGZDd6SGlCdlpDQ1pxSjlzcDdZMkloUjkxNThpTEZSSnBsQmJKUVZNVkdmTGhjS2ViZzFKSWRtbU5rZDdDMHpWUmNtbWlhcGp2OGhGWUY?oc=5",
-        "date": "2026-12-13T12:00:00+00:00",
-        "source": "El Cronista"
-      },
-      {
-        "title": "El tren, la gran grieta de Vaca Muerta",
-        "description": "El tren, la gran grieta de Vaca Muerta Ambito",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWhkQ1cxX2U2R0FhWWUtVU1qV05zakNDNUdmVWpQbzlROTJwcFFoZENOcmJmcWVfb25teFlMQ0Z0YXVlUllqVkpiR3BTVTRDWnBoUnk3SFk5X3ozNVdqVVp6Ty16NXo2WGhyU2VKaDRRaG8yMDNnZVUwNWNIb2IyLTlB?oc=5",
-        "date": "2026-12-12T17:50:22+00:00",
-        "source": "Ambito"
+        "title": "Vaca Muerta: los señores de la arena se disputan un negocio logístico de u$s 1000 millones",
+        "description": "Vaca Muerta: los señores de la arena se disputan un negocio logístico de u$s 1000 millones Letra P",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZEhuT0ZiWTItMGktTnJ5dVVSdnk3QUVRZ0M4TF9ka0J2UzduVGlPYzc0MHAzOS1BRFM2dU1DX052TFp4U0Y4bzhSSzFJeFZ5TEFVOWJ3QnZQU21xeWZfdlZGeG9EbWk4ZUtzNDBUclZJR3FtbE51ZjBRSHJRajgxeW9fR0l4VENQQTdNS0xKQ1h0cjJra1dHVVBYWDJENXczNUxDRTJhM0NiV3cxSFdyNWdYdU5UVHhNYjllcVZFVGdBMVF3Tlg5T05rekl2YVc2Mno0VlVPUQ?oc=5",
+        "date": "2026-12-13T22:15:00+00:00",
+        "source": "Letra P"
       }
     ]
   }
