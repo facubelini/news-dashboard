@@ -1,33 +1,12 @@
 {
-  "updated_at": "2026-12-16T02:08:03Z",
+  "updated_at": "2026-12-16T13:53:54Z",
   "categories": {
     "Microsoft": [
       {
-        "title": "¿Qué pasó con Microsoft Azure y por qué afectó a una aerolínea?",
-        "description": "¿Qué pasó con Microsoft Azure y por qué afectó a una aerolínea? El Destape",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVRWRnRsb1RNS09nOTJiZFpzNUlRblI4Mmlydk5UZkxFcDFVQWhkazRYYkkwQ2JKVktIVmNRSlZpZk1vZDZ5NEk0MnlwQjNCYzN2dG1ISHJyaG95MGZmaFgyNnN3S282RVdmemJvWElUbWY5aVRFMDF5N3NGSGppaS1GOWVVdUVaeWtRaTktUXo2Vm9uQjFB0gGrAUFVX3lxTE9oVVNPZnJpSDQtZ2lidzVNalRkeHV6cWZCeEtNejRHQXlCLXVGUDlkQ3lNZUNSd3g0LWpVYTU3STVXb21WRHRzUUNocElVbUpsR3RXMVJ6al9IUVNnUEhXWG9BRnBlYkgweVFyQ19NVXRpMWh1TFo5S0ZIc1RpLXZweTUyWDlSbUdzNEYwVEZSaUdIdXBFTndYMWhucF9ETV9MZGdwamJFRUQxUQ?oc=5",
-        "date": "2026-12-15T00:30:46+00:00",
-        "source": "El Destape"
-      },
-      {
-        "title": "Microsoft vuelve a fallar: Azure deja sin servicios a varias empresas",
-        "description": "Microsoft vuelve a fallar: Azure deja sin servicios a varias empresas Infobae",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUndBMXpOTXR1VUtqblFHV2VweW0zNzVTaTdmQzR5V3VxMHBzUGdDcjN6MmpzN3JMbkt1ZmNzcFpWQnZDTmstMVF2WjdwaEFTVENpRERTQ3lXLWtxYk40Nm9jb0w2WHo2QVZfenVES3I2YVlQY2lDUDBlM2Q0WEV2RFBoVXQ5cmdYM09kbDJmOHlzOGdDbTlMU0loVWMzQWxvTkYyMHpOaU5peEdGMGpQRm1HMElNb0NtUFppSE90RErSAdsBQVVfeXFMTV8wUDJYU29JUmh5bnpScGZzdC1PQnhrZHBoR3RSOVdVOFhLVE16OWZxZUlaZXlGd0RleE9uakhSOHd1azN3MC1fdlE3aHFoUXktNmtzRHpIdWQ4Q3c2eWQyeUJOZTItVHpfUFZmY3I3NS1uekxWQkwwS1A0TVdQNllLRXp4a2U5enRGWXd1RXFQNWVmSTM4bGk5a2VQQmRmd3JjbkRoeXJCZnNyTHdMQmRTTk1XeDlxVTF2clhoVTFmUldZM215T01NdktrLXNYRmRJYlpjdThmSXdF?oc=5",
-        "date": "2026-12-14T01:51:12+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "Una falla en la nube de Microsoft afecta a decenas de empresas en todo el mundo",
-        "description": "Una falla en la nube de Microsoft afecta a decenas de empresas en todo el mundo El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWDV5UXNjcU00RkhmajhSUGVXR0s5a3ZBOEh0X08tLTlhc1gxcU0xdDQ0dzI2YmZoQTRUOW9hZHhLMFNienRLcm5lR1lSb0dQNGNmYk56eFdwNHlzeUE4TmFXek5PdzZWc1laR3JFTThSWVFXdUxabnZGQnV4V0lPLVdUa0xBcENSTG4wcUl0OVJnQUFpMGw1cFpNTnYtMWFqcDdVc0xiYWhXTUlHOC1ORnhGRFRzME9neDNldUdVbEFZb2dhQjRRNUZxN2VRZE1vRXlUektsSzZndTlET2E0d1FaNGx5WTVBTEJEd0RCUHZDZnBEY0V2YWx5bGtUUzFnd2c?oc=5",
-        "date": "2026-12-14T02:58:21+00:00",
-        "source": "El Litoral"
-      },
-      {
-        "title": "Presidente de Microsoft alerta que la IA podría afectar infraestructuras críticas en los próximos 60 días",
-        "description": "Presidente de Microsoft alerta que la IA podría afectar infraestructuras críticas en los próximos 60 días Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd1NXMm1mUHh4eC02MHpZZlpMd0thYmQ1c3M2OGw3VzJQWGRLTWJUU19ZYnpmYmNKRmFvRU9UNHF6S2F3OFZNZU9jRmd1Y2RCRlRjTDdMTTJDWTZEVmdpOUZ1MWpMX2xGYzFMWlF0RzBydHc4Z1lFUzZTRENYZ3ZFUTVrbUdFcXJ6TDhHWjh1N0ZiZVROeTJFYW51a29hYVV3Yi1nRWRmMGlfbmJtNFBUMWQwMkxGa3BacUN5cUhoODM4ZVZoM2dFTmJjekE3bWFsbzU2eXNfYU5FX0tOUzNtOdIB-wFBVV95cUxObHRWek1GMC00Ym5MdE1UQVBTcGxKU2NfNlUwTUktNXVuYnQxM1lKdVdVZS16d3dRb00xSGJzNlFuT1JEZ1NNa1FscV9NZXJUbTJuVUFxRzR0U0hYelNGZGdvOTNBelhVdUt4YmpXZktTeTlFRENXZE1WdW0wclV6SWFJQ2JmRU9aTDBqMHV4R3NvN3AwR29IRlFIWFNRSmZ1NGpmdVJQWkNPNEdHVlUzdEVoXy1wM29welR1U0dFUXkzME9DdFFXUHV3b1ptUHBpM2RNSEZjc1piQUlVUHB4ZEljWHJWVjNheTZ6ekVjQjBCSWNZUkVFMVpFTQ?oc=5",
-        "date": "2026-12-15T11:56:00+00:00",
+        "title": "Meta lanza la app de su agente de IA Muse en Windows 11 a través de la Microsoft Store",
+        "description": "Meta lanza la app de su agente de IA Muse en Windows 11 a través de la Microsoft Store Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX3YtN1pUVzFJbmxxbEdUNkVXc19Va2dvUDNzb0cyWU1KRkJjcWd4SFA3NGxITUp2S19sU1ZBOG1seF9mZmVCa2JsY0phX04xRDdRUV9Uc3FWX0ZuUUo0TjBwWEMxeU1JeTVISDRZWURqTTZpM21ucE44WU5ET3VDWkZWdWowZkVsWkYzcXp2ckdXeDRoSE9XVTF5N3JPQTZZTWFjYUNiZ3JxX3loOGRrVDQ4U0lyUUE2OTBId1BpdGlQY292YUdERDNuUUpOenRqUUdrbzlB0gHwAUFVX3lxTFBvdENuRTNZUmxpT3habll5UmZQTVZvX3poUkZIUUR4QmZZM29teGtIVDRQREl0cV8xSHVrVmxBaEtvTTJpd1V1QWN3c295d0Z3dEpUT3Q4Z01Fb3V4TjVXLVJiZnJ4aFo2Q2c3MjFxZGw5bUxTdERQMjFuZG9xU0NLMXpUSVJWbFlEbkp2SDRSTDhDWWtxMWJuam02Ny13U2pNN0hpN0E5OHBlaFlCdXZmYnFuX1plZXVCdDZrVEk5MGcxcmlrR1JvNmJ5TGVHSGROVVJYTGZ3Zlgtdm5RcmNnU3JWZmZVclhaRnhZcHhvRw?oc=5",
+        "date": "2026-12-16T10:15:00+00:00",
         "source": "Infobae"
       },
       {
@@ -38,18 +17,39 @@
         "source": "TN"
       },
       {
-        "title": "Se reportan fallas globales en productos de Meta y Microsoft, como Instagram y WhatsApp",
-        "description": "Se reportan fallas globales en productos de Meta y Microsoft, como Instagram y WhatsApp CNN en Español",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVvczNuaVVRdW5oTl9LQjR2XzE5QmxUZUVmQTAxUHVfbTB1T2NtZ3RXVE1kUlBLUzUtNzQ3LXp3QUlsXzAxa05NcU96M0VLbFpYbHZBaWJIaHdJdXcyWkJwSUdHdkc0QnUtZXV5NlF3MnhSRzJTN0tkLXhTSHRfOTljWkw3Zm1zWEFEa3h0SUI3cm41d2dOU3FUNjdUQ1hUOXl3aThTeHEzVkNadkE?oc=5",
-        "date": "2026-12-14T19:26:46+00:00",
+        "title": "La BIOS Legacy se queda sin la próxima versión de Windows 11 y Microsoft ya puso fecha",
+        "description": "La BIOS Legacy se queda sin la próxima versión de Windows 11 y Microsoft ya puso fecha HD Tecnología",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00QUxyUmx2a1EtMGdhdTJsT2FPV3J2QktNdXN3WFpfRUxCNF9DTjZLRGhSY2lQZFdrR3hoZDZXczdkTTVVYXhDYVBVV09OMlNiSDdMMl9BRXoyZUdMNzYycUxacTlXWGI1cHfSAW9BVV95cUxPS183eGFZbEs3VDd6dEgyX2UwM0gwYlVVc2tBdmFoN296dW9OV3FMSTRQVU9VRnBWc1NGMmktMVkyNDFoQ05uQVdiRkpNVkpPd1VBa01tMWNXWEpuZGRNWjZ4aGRuUU5NS1MzeFZoNEU?oc=5",
+        "date": "2026-12-15T16:35:57+00:00",
+        "source": "HD Tecnología"
+      },
+      {
+        "title": "Productos de Microsoft y Meta, incluidos Instagram y WhatsApp, reportan interrupciones",
+        "description": "Productos de Microsoft y Meta, incluidos Instagram y WhatsApp, reportan interrupciones CNN en Español",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDUwZVdWRWYyYlc3a19NUmhsbVZjOE5pSnZtTnZ4RGRCMW5mNFo5RnpxR2dqZHN1N1Z4MzEwZUwzUk9zUjFMUnAwRDRLbWwyMVlXY1E5Q1JOUHZ1UGd4ZEhDaUdCUko3UFhYc09ybFBkUnlTcUh3TkFfTXZfXzB6cG1FZEM?oc=5",
+        "date": "2026-12-14T06:44:00+00:00",
         "source": "CNN en Español"
       },
       {
-        "title": "XBOX ha rehecho su aplicación para PC y los resultados son bestiales. Ya la puedes probar gratis",
-        "description": "XBOX ha rehecho su aplicación para PC y los resultados son bestiales. Ya la puedes probar gratis 3DJuegos",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2NmVlE3TEVONmlSUkRxOXJyaXMtMlF6VmNjOU91Ri12aUhmY0RZVmZHaEZiQmFuOS1iY3k1UTdHblQtYWNqYUYxZ25HcDFUcTg0ZjlnaXNZS3p4YmlHb1UzTUgtNVc5Unh1S1VSZGFZVFlRV255WXFocE9nNUNMQmQ3YUliTVVQYVpkRTl2RUp0MmpOY2RXOENJaXQ4Z3dHbnRCY1hpRmhhY01jd01NR2JpWUN1YmvSAbwBQVVfeXFMT3lOZ0FRdDBGQWtOb2xRWXFSdWxObXFhc2VSSllKS1FId0dIdVh5eVlrWXQtOHJsU3IzNXdiZnV4TzF6QXp0TDhkcnR3c1B6ZXozcUpmR3ZJUDB2VlM5dFVYWnI3YlVqZVNPcHRqd29BYjNDOW4wOUFTYzkyMDc3Si1rcDdUODBWT2dHZ2xscktZb2szWDJibmdldXoycE1BVDViRkgyNTRjSXNBWjFVWTAzdVQ2NXZ6Q2d2dmk?oc=5",
-        "date": "2026-12-15T14:45:54+00:00",
-        "source": "3DJuegos"
+        "title": "Project Helix podría ser la última consola de Microsoft: un analista cree que la compañía se desprenderá de Xbox",
+        "description": "Project Helix podría ser la última consola de Microsoft: un analista cree que la compañía se desprenderá de Xbox Profesional Review",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWW5HYm1UZjUxZTRUTW5RMHFlZVozS0VvN0pybjg0cVY1anhWLU55LUxFUkRCNHhhaHA1UGF2d3lZNG9NMTZ5UkxiaklnOGxQcldpdFpFN2VNWnpydTRfdmRfSmhZYXRFWXhvaWFCbEN4U1NQWHQ2S0NzaWFoczdhUHB3c2daMEE2c2trLVFtOGRMMF9PdU1EcGxyZFpMUFdOdjBLcVZHamdZTzdheWxsMjVYR2ZWZ0FBWktkN2tBRVZoSVBtQ21IbjdaUnJURS1hRjJONkpoQmFMVzJMQ2k5WlpJMDFndWgzZ0VkNFNn0gHzAUFVX3lxTE1jeDNRR0h0cTJQY2JMLWc0VFZLSS0zdjNxNGZTWXMtR2t4T3FwQlRqMlBFV3d1VWtfUmdYU3ZFSkEzVTJEVHp2Z19YZjM2UGJ2aTd6T1RDQXpCb0FzcWl3UzRFbTg3M01DRWFMTmtCbExGZ2h2aXY4eTRjUGNyZXlpdlc2SjQ4XzE0RnpaMWFBNUo1dGZwRXR2WEh0dzFLU1R0Z0pRemFHMzB1ZUgybTdYNXhlN2RaaEJ6am5wS2ctMWZOU01uZFNETV9jXzFxQ3NMcDAtT2VDenhKaGNNTDZNaHBqTHU0UDFZZk5BMmZHeENyOA?oc=5",
+        "date": "2026-12-16T08:40:28+00:00",
+        "source": "Profesional Review"
+      },
+      {
+        "title": "Hackeo masivo en Estados Unidos: la NASA y otros 80 organismos fueron atacados con inteligencia artificial",
+        "description": "Hackeo masivo en Estados Unidos: la NASA y otros 80 organismos fueron atacados con inteligencia artificial La Gaceta",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWdEMER0bE9Td29sRzZZeWoxVkZ5SUdjZndyLTA5cEtXQ0VKZU9WUkd1NWhWcV94U1VTb3FwVnBBQWtCbGxrVGxEckJuYk5jOVNTNk9ZdDgycG1MQ1BILTFiUXRoVkJ5VTk2b0dySFYyM19nTlcxT0gwYWZER1ZLMXQtMXdyODVucktwLVZQUjRWclN0MFJaZkhFdVA0TG5SSDl4SHliaUsta1JkT25FUjFoUlhUQlAzQm9EMkY1Njl2TWtoekVjSzdQbU9UWWZpS3RNc2lWaXlhZGJfekHSAeMBQVVfeXFMTnpGZ0FON1lnYmI0bGpxbXpWU1A1WTNqeEtvZk5mNDhoa0dURDhDVG5xeExiem1sVTZaT08yTTA2QXFKemdWbXRjTmUwUFBrYW5pdWg5V1R2SWRDSlNEZzFPa0o5TzFreTBEUG51LVN1YzFRcW5mekZDMFViWXZyUmdubXZPMDFXUDBlMEVNNE1ra21tTGxjOU5nX2ttNFR2bTdzeS1oUFRaZDZRenFjWWF0S1BhdjB6TnNpYWFwSFNsWnlZVGZHV1E2dWw3YVhlTHVZRGZNMDZqWlFPZTFObWpjLXc?oc=5",
+        "date": "2026-12-15T13:04:18+00:00",
+        "source": "La Gaceta"
+      },
+      {
+        "title": "Microsoft soluciona el fallo de Azure que paralizó vuelos, empresas y países de todo el mundo",
+        "description": "Microsoft soluciona el fallo de Azure que paralizó vuelos, empresas y países de todo el mundo Infobae",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZS01dmxwUHRVbGFvZ21yckFVZ01MT2c5SVRqbUZRaW5fWHRzcmtOSWh1cmxYVHRQTVVFc1NUX0ptYzk2eE9ncHE3ZkRnX1owTWNVaElJMVNvQkNsamoxVy1hbVJzdGNTMXVLcUh1dm5KVVhuVFVtZXduZ2hGNFU5bXEtVnpUUEtkZklsTTNHSnhBczFLR3RweGhOQ3pkWmhGX1FxRGhGSzFsYmtnUDZZM25EeXFFWkdKeDhRQlBrRnRpNlZQNDg2cS1LeHc0dHfSAeoBQVVfeXFMTWdZbkxjVkJpWnJlamhLQVByY25JYm1jY3NBaG9ldF83NUF6MXFSaUZRaHhrM0Vjc2FEcTEwQ2RRUVNHRUt2VlZKTEw0c0dwemEzamJpRkFLa3hPQkRaa255N1JLaFlrLWFILXQ4LWo3TkU1QmN0TEJHVzMwSHNia2hUcEE5WVBERmJCUF93WE96eGtmcmNkT1RhcWptbDBsWVB0SWRRMkxhN2lqV1RjVzJabHQ1Sjk5cEwtWUhOd2Z0VjJyekFfMDhjV01wTmxkUzd0WUxxVUUyVVE5TjBubUhFemRPU2ljdDFR?oc=5",
+        "date": "2026-12-14T11:52:00+00:00",
+        "source": "Infobae"
       }
     ],
     "Marketing": [
@@ -61,32 +61,18 @@
         "source": "Multimedio Genesis"
       },
       {
-        "title": "Nuevas herramientas para el empleo: 45 egresados recibieron su certificación en oficios y marketing digital",
-        "description": "Nuevas herramientas para el empleo: 45 egresados recibieron su certificación en oficios y marketing digital Municipalidad de la Ciudad de Mendoza",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSmZvRzVVOVR2VWo5NnEwUUZKZEpHYjBVOUFyRTduYzB1aUc4cFNUZ1BlazBOd2lPa2haUENSUk51Vk04SDd1dUpmeldvM1RyeElQUUdOal9sNldqa21fZV9Jc21KbzJzcVlhLVhHV21UQzJJNWItYXJtVmY0QnYzWnlycjI5UmVEUHJ3Q1ExUktfdUR5MFVSNzBOamlHZnd6RTNzdTZxTHVHLUNFRnZmUkF3TkxWeHhKWmltdmZTZ0tvazdhNEtLbmMzOGJUWGgxTzR4YVFzdWtTcVRvNlo3ek5jSi1xbnVCcEZubw?oc=5",
-        "date": "2026-12-10T19:59:48+00:00",
-        "source": "Municipalidad de la Ciudad de Mendoza"
+        "title": "Ciudad: Egresaron 45 alumnos de los cursos de oficios y marketing digital",
+        "description": "Ciudad: Egresaron 45 alumnos de los cursos de oficios y marketing digital Radio Regional",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWE91dnNPM2wzYmo3OHVCbFluVnVfUk9rMGVvVXNYV0haLUx1WW0wVDBLSEtIajFRZzlrVEZKUmxYckI2WnhjQzJKbWlIM1pBbjZCOUFqcmNBWW9uR1p1TXplNXBkZU4xZjFPaUdpakF2WmdiM0VNeWFwa3JsRkpHNUhuRkh3SUtCTmdoNXVTUWVpZGNCSEx2Y1NSRF9yY2htLXZ5bA?oc=5",
+        "date": "2026-12-11T14:55:49+00:00",
+        "source": "Radio Regional"
       },
       {
-        "title": "Agentes de IA: solo el 4% de las marcas está listo",
-        "description": "Agentes de IA: solo el 4% de las marcas está listo El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFN1S1hGSlBWem10cTZjS1hOdkQ5LXhWdjkzYXF1ZWZyTmFvcVJtRlU2VTFlbXBob19GN1o2RWlreEp2THZVLXF4d1p0eF91b2VlYXBuSlIwSUNiSjZVNWxreDdaMUJ4SHVJc2dzMHpGeUZhb3BMb2JKd19fSlFpZjBwVWp6QQ?oc=5",
-        "date": "2026-12-15T21:51:36+00:00",
-        "source": "El Ecosistema Startup"
-      },
-      {
-        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
-        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
-        "date": "2026-12-14T21:15:07+00:00",
-        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
-      },
-      {
-        "title": "Del social listening al AI listening: las tres señales que el marketing digital no puede ignorar en 2027",
-        "description": "Del social listening al AI listening: las tres señales que el marketing digital no puede ignorar en 2027 Marketing Directo",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajVyOUZmSjlGbmhDZTBFVGZWZmJ5elpleVFVUDFzM0FXNEtNZDBkRGFBMVd5SkhHMVJnRGxmMDdBaXJzMGVxckJaWEJIUW14LTgtYjl2dDRsY3ZUT0V3SWJ5VTdkeWc0am8zTk1oVGJvWmdmNXdPTzFnbW55WXppQ2xxaXVZQlVwNlpRSXRZMnIyYW1yQXd5MEY3VGNyZkxscWpPOG1QLWdzWlZ0Q0FCeS1PQ3kxOE83N3JjT08yRmI4MFhaNmFBYWlXT01hQdIB0wFBVV95cUxNQ0lqVlVSYmtIWFhLcmdNNjJzNEd1YlgwcnBHRXZ0M2FPU3JncnItTkZkSUZlNnZ2ZjJIUmQxTFJnQjdfbzQ2VDlxRVZrV21FMHRRdTRMWTVnWnAtNEhwWUs4VGlXR3AxOFNxOFdld05vbkNDWk85azZVaVpLcDZQaHhEajlLc1BPLXFIUjZubVA0OElfaGZnNTV2SHU1TUtLQkFwLWNidVpNOTF5aG1mX0Rxc1c2dHlZS3VUU0lpcWthTEJNY0JfY0RyckVJWGkwc3NB?oc=5",
-        "date": "2026-12-14T10:58:24+00:00",
-        "source": "Marketing Directo"
+        "title": "'Bueno no es suficiente': el marketing digital en pharma, contado por Francisco Javier Fillat, Digital & Health Marketing Senior Manager, desde Arabia Saudí",
+        "description": "'Bueno no es suficiente': el marketing digital en pharma, contado por Francisco Javier Fillat, Digital & Health Marketing Senior Manager, desde Arabia Saudí PMFarma",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRloxZzVsd3hxN3BWYmhtSHVuRy1vb1ctZ05IXzRTd3NxTVIxUVJrYm0zeFh6SXpkS0FUc0JHWHZBc2RNN0liazVzVzBrakpfdF84N3ZuQUh0dVB0dlYzU0FPUEh0Qk9OWUkxVlpOQWZCSi1mTmxsMVFveXJBQ0pkbk1HaDBIRnRHYUszaXJZSEI3Z0dLM0hmdWhHamthZmtLSWdTbDRBZmZibThaOEF3MDZqbEVOTUczdEdfVzlrc3BHcV9BclhGVVVLRnVxdTRfMG03T05SRWVydzhFNGl5WFFOMFNYS0o3M3I5V1VaTktrdzJtVmx2eHNmWkt5bEVfb2g3QXB4aHJucDA?oc=5",
+        "date": "2026-12-16T00:45:53+00:00",
+        "source": "PMFarma"
       },
       {
         "title": "La ULP lanza una capacitación en Marketing Digital con puntaje docente",
@@ -96,63 +82,127 @@
         "source": "Agencia de Noticias San Luis"
       },
       {
+        "title": "De tres semanas a tres días: así acelera Wonderful los créditos hipotecarios con IA",
+        "description": "De tres semanas a tres días: así acelera Wonderful los créditos hipotecarios con IA News America Digital",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZU9CTmc4NjlsSHp1OWhadTA3bFB4Sy1HZ0h0elVZcGxjWkJRTDVmTDdIZDc2dl8tRHFOYkRsZHJ1MlFTUW9QdVd3bFdwdUpXUy1pN2ZDNERKeU1LdVphbFpTQWwyMnRRMU0wSXdsQlZ6UGNRaVh1bFRvNkJvZVF5Uk1ickZESFZPanVtVXRscHpMU1pxOC1qaHl5TEhvb1o0YlJPejZlN1E2QXNlVXdxczA2ZllkSzVoRklZdnlucnNBYzFrX0VNbUpqaWctZw?oc=5",
+        "date": "2026-12-16T11:27:58+00:00",
+        "source": "News America Digital"
+      },
+      {
         "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
         "description": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB) Municipalidad de Chacabuco",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXhFUUZzS1FCQnpaQXpXZGZHUmNTQ2NPdC1OZmI4Mzc1ZzE1N1RjMzFxbjFpTmVKQlN0aGJWdDJkdXVNVFJKVVFoMXAxOWdtS3ZUbHBsbC1sSVhRU0d1ZkRTN05WMmUzOWQ0T3BmRWdIRlBmTGlfU3F1eFVhdEZLZTVPZ3BSamxBZ3RneEh4cWZETlZMenZibGVkeWJzWEowS1JkMWFPaEdjLTBOMGVXRg?oc=5",
         "date": "2026-09-01T07:00:00+00:00",
         "source": "Municipalidad de Chacabuco"
+      },
+      {
+        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
+        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
+        "date": "2026-12-14T21:15:07+00:00",
+        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
       }
     ],
-    "IA": [],
+    "IA": [
+      {
+        "title": "Inteligencia Artificial y data center: menos agua y más extractivismo",
+        "description": "Inteligencia Artificial y data center: menos agua y más extractivismo elDiarioAR.com",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUtfSVRwQzRDb1ZXWl9hZHhKd3R0ZlBEMDlqWnBjbTlwOWZCQlI5NlVwenZZWWhtQ0dtd0lBWHNrTnB6X0F6TGJDZG93VlhFOXlrNmdzcFJfT3paa1BoQVNWTkZONjhOQl9IQUc2bndQMFp6ZUVBRnVqbmtIRHg3VDVad2JjLTI1YTk4SkF0cm5lTWJhY09FNVJuMkcyeUtrZGNMemMwR1RMS1drRHZGbEZCS3ZQYU90LVNUMjZn0gHDAUFVX3lxTFB5QTY3RU51MGRZUjB6LXBudXVRNUwtMGY0WC0zczB0Qjk2b0VrcU9qWWhISFVDZFk3VHJtcFcxQlpULWdDRVhWaC0zbWFreFpoNG1sODdMYWYtMndJbkZGZWk3RTR3MkNFLWFFWHVPNDZiN2tuTnVEWlhTM3ZxRnQ2Ml91dUVCQlRETmJZV2JUU1lyTUV6REc2cG5lbi1kakpnVjVKU0JWQUdfZ3JhZ19XWVFKd3ZwR0hidDEzTERuYURFMA?oc=5",
+        "date": "2026-12-13T18:29:48+00:00",
+        "source": "elDiarioAR.com"
+      },
+      {
+        "title": "Una startup de EEUU es la elegida para construir y operar el data center de IA en la Patagonia que comandará Pampa Energía",
+        "description": "Una startup de EEUU es la elegida para construir y operar el data center de IA en la Patagonia que comandará Pampa Energía Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOS2NPLWU5UnNJZTRSeUwzb1N1QVJwMUczT2p2WGtrclYxWUZsMGpmaDV2ODc1TGx5SzZTS1BoeWttcURWNENGLVYtYnF3Und1cGFkVnB5SFNfUzdKbWJLNGcwNW4zQ3pLcDNxUGNOWDBZWHFhX01SNmk3MWtrbDlYR1NxcklTaTQ0a01hOTFEWmk3SUdQVlF2N1d5SktKRXpNQ3M4NkoxaGh4X3JSZXJHTHNiejh3R0NVakljdWdDRWp3TEtTZUZPYU10MVdQMnFOMTBnTzQzYU90Nmh2OFZpV0dZdVlhaUVkZ3hYZ2tWM2tYamJVVHFkRG9ZY9IBlgJBVV95cUxQZjUySXFhaFVjT2NXbmZSbzUyNGFHQkFpUXB5dEpyTnJRU3RMd01qZktSWHdkQzg2N052T0daVUZTcHlIYjNpV0pMVTE2eVVwUWNFeW52UUZRdFVHNXdpSE0tNmxmeGlKOEtGODZTckFVVFBOV0hOT05mc1A4Z19sX2lCRFY1SENobV91SlBHMDZ6SUZzVk1adktDemloZTk5cmNKb0FKT2s0bWVJZlRqWmw2M3plM3RNZk9oeHIwOGNhWHVtd0FJaUd0TG1lTDNtVkJqcE5OdGlPMFlUOUZXTGZyMUtpY21FZjh5ZWo0LWxaa1ZQOXA2OU8yME9RazJqVXBiNlRnUFQ0WVNtd1Q5dGpzMG1qQQ?oc=5",
+        "date": "2026-12-16T05:41:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "Estados Unidos prepara una apuesta millonaria por la inteligencia artificial en Argentina",
+        "description": "Estados Unidos prepara una apuesta millonaria por la inteligencia artificial en Argentina MDZ Online",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbXNHLUl5Nlg5ZzcxQTVqcFJfaWpmVGYzS1dPT2ZFaHJXNlJwNlNTcDgySW5ZOHJ6Ry0zbmE4S3RJNkZ6LUxTN3ZONHdka2pDU0UyN2ZwRWRDQkwycjBtbS1GdVJDR3E3WUU1aTNxMG5Lc1ZCM09JcThRb0VKMUZiMWE0RFVJZU85UDFMMTRWSm41YlI1ejg4LWdYYnpObUZ0R2lLclY4TkM0d1k3QkV4M1VPanFpWkQxNTU1Y3FiYjdlYnB3RFU0dmo1Z3g1ZzBjdlBMalViRHVtMDNo?oc=5",
+        "date": "2026-12-15T14:38:51+00:00",
+        "source": "MDZ Online"
+      },
+      {
+        "title": "Así es la siguiente frontera de la inteligencia artificial: hablar con tu IA sin tener que hablar",
+        "description": "Así es la siguiente frontera de la inteligencia artificial: hablar con tu IA sin tener que hablar El Confidencial",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNczgtMkVFMklQN3lnMnh2R1ZyY3VxYm45Q0ZNU2pZd205MG9jcmNVakJwNmw2VEZJVlBNcEJDZGwwZ1BGV1JuaWxOdEM0SklJaExGYjRaVmgzU29CcVJIUWlNcEdWbkh2OTAzQ2w1M0tHTk9RME1DRTNvSndtOFk3Yk1mdjBIdEtZRk42R00zb29WVXFFN0xvRGhOc3hzQUt2RXJUYWhSbmZ5enBlcnFlSm45dC04OW9hTVVzRXdHczY1YjVB?oc=5",
+        "date": "2026-12-15T04:00:00+00:00",
+        "source": "El Confidencial"
+      },
+      {
+        "title": "Las selfies con ChatGPT son virales: así se autopercibe el chatbot de OpenAI - TN",
+        "description": "Las selfies con ChatGPT son virales: así se autopercibe el chatbot de OpenAI TN",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWE5SGhKVk9LaEVaVW5zY19ZVXBVcXRuWnFpY0pCRVRsd2RBRDRYcnJ0eXRfeDY4MzR3eEx0eHpKYmZUODVwRTgzR29qQnlGdFhvaEROenNDaWIwdVZ2d0hkc0RKc1F2bUZCUDZtUXlldWJyLXlQZ1pnTWtxcUFkaUlQcmVtRG5uV3AzeVhfamQxX2l5bUlrLW1kOXVfSERTTkdHZVE1TThoOGRyTWs2d0tKM0R5dkJjRm1mSEVR0gHSAUFVX3lxTE9rRmF2Q0tfeXVPUzV2ZXRENTNtTFU2cnpSbUNQNWtkUEJrUlpTelI5UTA1Rm5xR0xUYUJmdU5rUVo1dHZRUHpzUDMyTjJSVE1LSVJ1Wmg1QWdwRndPbWpOOE9WV1JMc0tUREYyS19hU1dseF9yekVhd0xVZk1Cd1VzczE4TFpwTkFsdnZlR1lMV2hXQjkwOTY0dURtSUJsN0ZpcW5hRTkzLVYtUHhuLVZKbTFLdng3TFh4aXI1R1NESnVzLXc2bGpXWEFZRE1fS0VNZw?oc=5",
+        "date": "2026-12-16T13:30:17+00:00",
+        "source": "TN"
+      },
+      {
+        "title": "Skydive: la nueva función de ChatGPT que permite manejar una computadora con la voz",
+        "description": "Skydive: la nueva función de ChatGPT que permite manejar una computadora con la voz El Litoral",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb25zUEZtbFhZOWN5bUtUc3hHa2JJVmhsT0FHOUtoY1Vnb3VhX3JvU00zNVhJekNWOFpMUGlCYzNPTkpnX2dJeTBOazhMSk5sTjdQM04wUS1oOEV5ZzlUNktyQ1ZDdThLWWRrb0tJX1E5VWVPZkhWc1g4YTBmd2Q2clJkYndocFdyZ1dsbWhkY0xTREhKVkFhQUlXb0I0VzJtTVlndkFzZ2ZIWVJnbnJBYWJBcU5VSVNiQm41Nl9nZDE2UFg3NFBfeU0yaVdYRkhsSFVsd1BfdmNWUk4wU1J5OU1sNA?oc=5",
+        "date": "2026-12-16T12:31:05+00:00",
+        "source": "El Litoral"
+      },
+      {
+        "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+        "description": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMWlVSYU1WdWl1TlhfYklKWnp5b2N1VTliT2JKUHQ4ZTZWN0NTUzljVDVwU3hmR0Q5WVdybEEzVmRKTS13Nm9hVUJYYVVEY0tWR21Gd0tseGw5SXdJ0gFiQVVfeXFMUEJtcFkwOWtzQ1AtZzV6RE5FbUNXTmQxUDVYX2pQbVFKUGtmWDNmSGxpX1FyOG9ZNzRvX1l0cU1sSEpYNE51UWJGWFZabWQzZlNYWkVyT3lHLVl3T3o5YXVDQ0E?oc=5",
+        "date": "2026-12-15T23:29:25+00:00",
+        "source": "BBC"
+      }
+    ],
     "Vaca Muerta": [
       {
-        "title": "Vaca Muerta: faltan 10.000 trabajadores más y demoran obras petroleras",
-        "description": "Vaca Muerta: faltan 10.000 trabajadores más y demoran obras petroleras iProfesional Vaca Muerta, ¿frena su ritmo?: la demora en cubrir puestos clave retrasa obras y producción Lmneuquen.com Vaca Muerta ya no busca solo petróleo: la nueva pelea es por los trabajadores Diario Río…",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkg0blY3Q191QUtKVF91eFp6c1pOQ0dBUGd2NTZUZVIzUDBTNUZpUkgtMXdZRTMwcE9NVkt4TGJqdUFzbHNmMktKUEZxLTVNOXpEbm1oT2lhQW8tLU1BaTMxS0FyeGlQQjFYRTY1ZjNqeHFubTlZaFJ3Qkk1NVBRREsxY2lJMHloa3Z3NFdUd21LWUwwbmw2WWFiSDFvd2lQNDF0b0dDU2lwTUJlNEIyc0U1SnA2QdIBuwFBVV95cUxNakJvZ29mNjRKRG51ZHNOZjdhOW1IOXhtY25Ib1BJM1dkcFoxM2FXOGFrVEFfVmNKdDlpRWlsa250NXFCWHhPZUdOb3k3eldkTlg2RHdPYjRmY2Y2SkoxclIwb2FqdVdRSUNLb0lKWVRFajBWQ0Exc0VhUXJSRWdvVjdmNU5vYk5RazRuMDYyak5UYW5ERHJrMG9VR0pCeUZTTmstVHdzbGRGQlIwOTlmbjdqUk5lMU4xNXVv?oc=5",
-        "date": "2026-12-14T13:21:00+00:00",
-        "source": "iProfesional"
-      },
-      {
-        "title": "Vaca Muerta enamora a Wall Street: las dos acciones con potencial de suba de hasta 110%",
-        "description": "Vaca Muerta enamora a Wall Street: las dos acciones con potencial de suba de hasta 110% El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2JkMHVWdW5BeDQybWNwdXNMOWZMM0hxaVVDWW5kN1hieHdFUElKd0I1eDhLMndSVW1ueWc4MGlHZ19SNTVuSnotR0lFcEdPcHJTbFN1N1BDUnNsNk15WmNuTmQxUUJHWlpwbXNLWkVubXVWYi0xVkpnb2pPZEFaNUlkdEZ3X2ZBNlhvWGZFVHlhNDh6bmhBS1NvS0xCR0xyeklCV01pUGZ0NUlPeU9ia0xWYS0zLUp2TFR4SmNmQmNoSi1haGJxVzZsbExDSHJTX0g1dG9B0gHwAUFVX3lxTE1mRTdTdTNnclljWGlCRmhxM1FGYzlJNi1RRHpEQ3ItNUdhSnBNTG9nNHN5RkZ6QU9KcUhVVnZhUkxxQk9ZUi1KVnVSNk9RU3RLUFIza3B6WDREU3I5ZmFtb3psZ0ZsRndjMEx1TGROenJMMUdfYWRZU1BOMk4xR2RTSktlMUVid3pmRGltRUFRS0tmTWRfVzRoZHg1YzhLdjlRMDE4aEpWWi1ZNzRycm12WUllREs3SG9kN3VsTW9qMHpZeFR1bDRVMllCblRLZWd0Qkl0WElBVlJOdkVhY2YxV2NYT282QjRLaVpZUDZKMg?oc=5",
-        "date": "2026-12-15T11:22:33+00:00",
-        "source": "El Cronista"
-      },
-      {
-        "title": "Argentina LNG: en enero se perforarán los primeros pozos en Vaca Muerta",
-        "description": "Argentina LNG: en enero se perforarán los primeros pozos en Vaca Muerta econojournal.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRG52OG1XTnpMNUFFWDhGYXprbGRTNXlGTVVDbkltUXJuYmxBTTNRSmtHWGI3cElaWGtQQVFUYkZTQTA2aHJpcDBpMC1Uak1LSHZ0OW5QZ3RnUHY3SEloTEZZX2pCdUFoeng0Q01vQVpiMEFWb3BVWG0yYWFVM0hCUmVPZllTd0dOODVYcnJnQnBmTzd6WE5lVjFRUG40OTVLSF8xakkzazhuUQ?oc=5",
-        "date": "2026-12-13T22:59:00+00:00",
-        "source": "econojournal.com.ar"
-      },
-      {
-        "title": "Vaca Muerta: el mercado regional será solo un complemento para el gas",
-        "description": "Vaca Muerta: el mercado regional será solo un complemento para el gas Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1h4UVF5OUt5V0g3bGxCRjJNSlBRZmpya0h0aXpUUVliaWM3bTAxcU5RTVJEdVk0LW9WZUhmT1RONExjcVNrdGFQZkxxbXF1ZlVHUUVaeXIyZkpiaUl0YVpGNFctTkV3d1BjNmptcEEtaGJJM1NMVlc3YlZNbGlOYlF4M0locjJzTU5GOW5RdUw0eGJ2QTVraGZNNmczb2U0b2hqeTByeWRTYjJlWDIxaA?oc=5",
-        "date": "2026-12-15T12:38:00+00:00",
-        "source": "Lmneuquen.com"
-      },
-      {
-        "title": "Cómo es el proyecto LNG Del Plata: la apuesta al GNL en Buenos Aires",
-        "description": "Cómo es el proyecto LNG Del Plata: la apuesta al GNL en Buenos Aires Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXRKdHZFbmFCMEhUa3BMRWdUV1lMS2p5aDFJVWhlaXRoTGx6YW1iY3NOQngxcEJTcFltTmZHbGdmVENsSGxGTzB6ZzVvczZDenlydVZhbFhLZGNGVEJHV285dERKNDVxc29qUDU2dDZ0Zm5qcUhpejUtc2ZIRnB0QW5SU0pfQ0ttVl9IZVN1Nm5FYTg5SDBNbTBaWXBueVZwOTdpYWk4d9IBrwFBVV95cUxNenprcVdFcmM3U2FpZDl3ZzExTHNSV0Y1NlFycExNVF9vSDlNUWoxcUhQZ29KbjZxQ0trZ1VtZXJjT01raXY0c0dMZzlGTFNfMUVwdkcwMks0VEdXbUl1UnRnSW5CYVdhVWw0Q1JxLVdTdFpuYlpKTHQ4UGtvSFEzWXlmZFZCSE9XZFFaN3dBX09vd3pHeS16Szd1bDRoZGtzTnZBMmVGdWlNa0ZuWEhz?oc=5",
-        "date": "2026-12-14T03:12:00+00:00",
+        "title": "Vaca Muerta ya no busca solo petróleo: la nueva pelea es por los trabajadores",
+        "description": "Vaca Muerta ya no busca solo petróleo: la nueva pelea es por los trabajadores Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVZTV2ZZMElGMDRwZnBYeFdTcXdMUG13czhLVTVNUmhMaDdFQU9XWW9Qa2VrRGVjWURPTzJlV3BScWZiblpSY20zNEwzS2luam5YUTNMdzJzN3lvRk1lZXNCX0wzWkc2b3FvQlAyYkhaUno1UzNjZ185bmtHbF8wMVZ6TlJ6eGZ0ZlJiUDJ3UXlhNUlNQTBtSm8zVlZPNTJqTzFjNGtucUM2bjZoWThGN1RqeEZFRXA3SExSSF9n0gHGAUFVX3lxTE5ENERTcjBLU2JsMmdvNFd1ZXV1M2pyd2NibFh0N2dPT0o0RC1BM1g5ZU9BWkVLQVpZRzBEUkJrNVBFdk1WUVphUko3eVExYXdiQTlyZnBNVjNyS3dodkZWUS1YTkp2UFoyRTFBVEszSk1VZVQtaC1ZYVJZOWk0SUlZV1pnMWcweUNSSXZkNzkwT1Q1ODV6Vk1kY3IzX3VGZ29PVUlJcnlGQXhZbGdWbjg2VG5rQ2NoeF9XcFgzeW5BaThyaUNXQQ?oc=5",
+        "date": "2026-12-14T13:06:11+00:00",
         "source": "Diario Río Negro"
       },
       {
-        "title": "Bullrich reclamó medidas para reactivar el consumo: “No todo el país es Vaca Muerta”",
-        "description": "Bullrich reclamó medidas para reactivar el consumo: “No todo el país es Vaca Muerta” Filo News",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMTNvRF9IQVBreVNHM2daQUhEdm5XbFRCa1Z5a2NyM2UxUGEwVjhXaWw4Z01zV0JBQlU1QU10YlhsQ0RwVExLd1VjcE5kaC1QNF9kZnFFQUFJSjI0WTJBMDl2NWlZWXZUME9Sbmp6RkZYSkhCSDUzdFVSOGhQcjZ0TVF1cGZQSzZ6SlVZSlo5cm9zejBKUldSMVNWX2VkbjZUNWhpeW04dTIwUUgzY3BHd3poT05vOWkwZXpZZ1JoOA?oc=5",
-        "date": "2026-12-15T20:09:00+00:00",
-        "source": "Filo News"
+        "title": "Otro récord en Vaca Muerta: YPF informó que un pozo superó los 8,6 kilómetros",
+        "description": "Otro récord en Vaca Muerta: YPF informó que un pozo superó los 8,6 kilómetros Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVJNYnZxcnFzYVhoVXEzdnljUnJfeW9nSjU0S2N6QmdIeHNvS3dEcDJIblU2N25pWFBDa184dWNTQy1qbUxOX2I1b2dqRlc2Nks5dTM0Mk1qMFZqNXJRcDFxdWtkYmtmMHhnUTZNZWktVEZQY0lqcEMwTjlKRnNqRUU5dDRVcVNDV1hFNW9WRDlzM1NxQkZWUl92UWpXSnAtRlJJVW5WRm9TSndXN3NYc0FIVUhSWjlKbGMzRdIBwgFBVV95cUxQYXNoLXZ0QUsyVUVlekZrVGZfX0NMRFR2dTRjZ0ZFdkcwUE5EOUJ6SnpsQkltUDI4bnhjTXVlZlVqbUUzMHZEZFlGTEhya1VkamhSOC1iSXlYZ0p0b2lUU21ybzBCZndZS2dVWVFPSFZySW5xMHdqdEkxS1NkMVNsUUVOTldXeUp1S3Nob3VSLTc0Z1RDZVZZSTJTX3BuNkRUQWUxQVdkTWNQRzdDN0g4OUJ6aVRPWk12REs1NThnOVM2QQ?oc=5",
+        "date": "2026-12-15T19:16:00+00:00",
+        "source": "Lmneuquen.com"
       },
       {
-        "title": "Antes de su encuentro con Bessent, Caputo se reunió con el secretario de Energía de EE.UU para analizar nuevas inversiones en Vaca Muerta",
-        "description": "Antes de su encuentro con Bessent, Caputo se reunió con el secretario de Energía de EE.UU para analizar nuevas inversiones en Vaca Muerta Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMEFYdm9sX3o3aDUxc1hpc2t4TW5EekRNNEVFYTNnSlBOZXF6SlhhWEt6aHNrMFFQd19weHEwazBFRDVIYVZxZ243aTBSTl9NYVlIZUNPSndtNjBpa2h3YW5jVEU5SzJkV3dYVW43czFZSlNxeVZWY19TTmEtUVZyVEZ6M2pvVlEwcHNkS0E0ZjhDMk91ODRpZmVWSDE4Z1N1Xzc3V09fV19oUHRpYlRiamhZXzBqd2NxcElXUnJBaFh3UGtlT2ZjTXpDckVZM3g0QS1GblRXNnMtMWMwczdPTVBoZ9IB_gFBVV95cUxOdVRtNV9PZXdKY2d1czdEdWVnTWM2MFN5TW94YVZYTkVTRzRlQjV5dE01aUsxaFFFc0p2ZXM2dHBSRkpJMkttZlRoOVlMWUE3N19vQk5HWGxCcElEWTlDdEFfbnhsWlZVUU5TZVUtYkl0RGlWOXlXamVSTGNLQTlfOWNKLUg5Qy1IR2dXY1MzUVlVSEJlcVVrcWlPbE5LNGxibWlvTEg3YjFweGdfS09ZTHlIRkZ0cE03X1BacGRNQTdpVHhJaFFYYUVOVmd4dk5OTzdCWjRrOV8xYmY2cmZFdjBDd1Y0T01iQjNRcVVOMi1PVS1WYVZmcU5QbkFWUQ?oc=5",
-        "date": "2026-12-15T16:06:45+00:00",
-        "source": "Infobae"
+        "title": "YPF rompió su propio récord en Vaca Muerta y perforó el pozo horizontal más extenso de la cuenca",
+        "description": "YPF rompió su propio récord en Vaca Muerta y perforó el pozo horizontal más extenso de la cuenca Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOckZXR0x1WGpoRjdqTmw4VHBqdWI1S0dqZHg3bGl5M0VZeGxMM0wxcHpUNzJheEh0Uk1lYlp6MW9ZX1Qyc2RiQ0pnMGtLMUVDLVFCQTlMM2Z3OHBkRkMtMmwtSFZKSXZ2RVJsM2dsZGMzSDVOaTdzbkdkZUhsbW9taWFjT1pDMVozZU12V2hiV3Z4bHJpQzVsUUN2dGk1Unh2U3JmUlFxclhPNjJWb3pabkg5cmFQb2djaGxINFNTN1QtQkRUeFNlc0FWbnVoLVI4alB2d21fMkvSAeABQVVfeXFMTzBMOVBjZEFvdGRUVk1MLUJ6ZFF1OGl0VE0zZ2NvNEcxbjl3U3ljUEVkYVZVaEhheXhhSk1lZldyZ1NCQXpqLWRYOG5jb3hpRTN4UVV4N0duQ25ZeWFrWFY1aklwY2VfakFJbmtFdFRiUlBoV0pob1l6aGU5YjVLeTA1N0RyWUdsTWgwYVIzQU5fb2c3X3FEa2lWSUVkWXJZbHliTjAxTzdQT2s2WWZlejFhSGFXczZKUHpLN0cwOVdIZ3pKMTJ4OWVSZ2pkc1lwdUVLY1BhamRSaFhrSzA2MlI?oc=5",
+        "date": "2026-12-16T13:08:10+00:00",
+        "source": "Diario Río Negro"
+      },
+      {
+        "title": "Récord en Vaca Muerta: YPF perforó un pozo de 8.689 metros",
+        "description": "Récord en Vaca Muerta: YPF perforó un pozo de 8.689 metros ADNSUR",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFFQOEhmeVkyZTdyNzZuWkZzRHhlZHFYYmNObHZpUHdoLVZXUmtjMU9VelJKNVJWOFk3QXAwUFFNcTJRem9EQWpUb0l0LTF0c3Bwd0dHMHgzMFFIa1R1VUNQdHpORF9MalJmeEJxVUFRbVhKNXg4eFRPdF9JNU9mUVlQeml3YkJhQWN2Y3IxdmxKTlNaZnhQbDlPZ29rQ1BiQ2ViRWhxVVZoaFdSM1NzckJjcFNuLWlUSEtrWnJRN2R6WEQ4U2c?oc=5",
+        "date": "2026-12-16T11:12:34+00:00",
+        "source": "ADNSUR"
+      },
+      {
+        "title": "Agro, minería y Vaca Muerta sumarán 3.130 camiones por día a las rutas",
+        "description": "Agro, minería y Vaca Muerta sumarán 3.130 camiones por día a las rutas Ambito",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanF1aUJES1RBNEV3OGtDRUpRVXkxeE5mOTQ2b0dRVnBQdWo4LXhsOXNvanFYMjVrVURfRzJUYkZXLWZjS1NpdlNHN29nN0p3N3NoU2x6NVlDdEdGRmtLRTQzME1mNGJzbG9ueUlQc0RBVUJzb1VtZWVPRkh5ZDZtWHFiUnR2QXJwc0FkS19lTnBwVmVvRGxMa3E2SEdTTFNxbjVXbg?oc=5",
+        "date": "2026-12-15T22:34:34+00:00",
+        "source": "Ambito"
+      },
+      {
+        "title": "Vaca Muerta: La Pampa ya recibió consultas de 16 empresas interesadas en invertir",
+        "description": "Vaca Muerta: La Pampa ya recibió consultas de 16 empresas interesadas en invertir El Diario de la Pampa",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnN3MTRRNmdBR1lVNHl6NjlCS0NRSlk4QWtoNC1BWmxLeVVfeU56eEFSaTh3cnBDeUJXbW1PZUVTcEtrTjFWNWppWmxQcHNHRFdXbW5rYUxTM2lWZkFkM0drZllaWkVBbzBkQjZjeEhRbnB1blhKSmJ1S2ZEejhLUXE5bjdrdkV2SVNlQlF3Q3dRM2ZWbWJaQzV3X0E4RFhhQ3V2Uk1UX0JRRm81MXF2enh4Tmp2RHNOVGFQOVYxWnNKbUJFd1ljS2dtR1FTdw?oc=5",
+        "date": "2026-12-15T22:48:00+00:00",
+        "source": "El Diario de la Pampa"
+      },
+      {
+        "title": "Vaca Muerta: Ziliotto encabezó reunión con intendentes",
+        "description": "Vaca Muerta: Ziliotto encabezó reunión con intendentes La Arena",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1Z2bUkxWDlNODRVYXYzbnJqNkc2VWdONTdMUVEzRUpuNlpxdzd4a1Z4ZjhETkE2RUpMZXNwSUlpS2RraGhjYUxMNVpFcFlZalVuVldKa1hPTWNycGhPRWI0MnZMbURPcWk2Mm8zNmNzbnp0LTlwUzBvT0xJZ3FJX1QwZ1htZG1XT1NKSXJZRmM5VlJQTGdNRFI5WFd1UlBIdFhfYUR3?oc=5",
+        "date": "2026-12-15T22:48:12+00:00",
+        "source": "La Arena"
       }
     ]
   }
