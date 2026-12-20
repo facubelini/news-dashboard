@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:22:16Z",
+  "updated_at": "2026-12-20T05:50:14Z",
   "categories": {
     "Microsoft": [
       {
@@ -38,18 +38,18 @@
         "source": "Ambito"
       },
       {
-        "title": "Problemas en Microsoft 365: qué significa el error 503",
-        "description": "Problemas en Microsoft 365: qué significa el error 503 El Destape",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWlFdjBVXzRkTmdqdEhKY2lEenZ1b2tQa0hZYkRMbEEwZlAyTEZPRUl4WTd2d3RILUxhU0hsZWp3S3NDd21NbUNWRy1Eczl3WlRDV2xFT2V2SmRDTS1oc1dJWUxVRUlSSXBxYWFub2swUlA4VERyTTRCbGpuY2N4dk04QXRaVmhhZWRMeUQ2ZWFSZTlRS3hfTUpDX3BpUkXSAbMBQVVfeXFMTTlaWHVaa1NOOTZZa0VEdVdmY0RmaDMzZzhEelJsMkFyd1laMkVnMVh1NXlkRHdLUFRfNWV3czJGSTc2X0txTkhqN0RZYXBDbnNmYldDU3N6Sm16UkMxNEJHS21mV1RoMm1SNWpZcGJ1dE5ReE9YbjlWbDd3d2ZxMTNmUTdDdEk2WVMyVEMwZHFoT1ZHSkRhQkxRcE9oT190d1B3aHJieUtYYXJyNUw2em9HZVU?oc=5",
-        "date": "2026-12-18T17:46:40+00:00",
-        "source": "El Destape"
-      },
-      {
         "title": "Microsoft corrige un fallo de Defender en PC antiguos",
         "description": "Microsoft corrige un fallo de Defender en PC antiguos MuyComputer",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWk9jTmFZVHI5QVNhdjlsRjBudTJ3VXJtNHdYY0ZPYmlMVFVpMkpRcGhkcFF5X05ndDNsM0JqM21sYUROX185N1RWMU5DNHJYU21LR1Uwc1E0dkNSS010elVFR0NyRm5aYkY5VlQyZ1lSZTA3bENiOTMwTm9sanI2aWNnQmFUQlA4d01Va09kMEhCU0RtdzVtU1lLaGpRaTBVOTduOXNZd2pGUmxBZDhEbXhqRQ?oc=5",
         "date": "2026-12-19T10:12:23+00:00",
         "source": "MuyComputer"
+      },
+      {
+        "title": "Microsoft reinventa su app Sysmon en Rust: la solución que supervisa lo que haces en Windows y te protege de ataques",
+        "description": "Microsoft reinventa su app Sysmon en Rust: la solución que supervisa lo que haces en Windows y te protege de ataques SoftZone",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEx2dGtCVW5BZHp5dDRBYVpoZktvbnJGUFZXY2dURk5mWDN2VHIwNU40SWMwV1hWc21PQTRSTnFMRVVFVUEyZGRsZ2VlMHAwX1JCcnYwOWI4N1ExVzVuSzdHYXNXNFdzUGZqR1l3YXJEbmpuVEpfWEpvSDdfZC1YdnpaTDE?oc=5",
+        "date": "2026-12-18T11:12:55+00:00",
+        "source": "SoftZone"
       }
     ],
     "Marketing": [
@@ -68,18 +68,18 @@
         "source": "iProfesional"
       },
       {
+        "title": "Top agencias de Growth Marketing para empresas B2B",
+        "description": "Top agencias de Growth Marketing para empresas B2B Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjFrZkkxNDVHa0RkOFNBVTIzeVNqbmF0OG9lZk1GSXgwaU00UzBnRk9uWGxXYllLaGNmQS0taTNlR3JvcHJyY2ZRZVdiN0hjeERBaEY1ZlRTTUdDN3Zmd1BCTUVlY3hmYi1rZVNGbTZRb2ZDUXRPMUt2M05QSk1BeG5lMG9XWm8tWEktdWpGZXJ6cDNBcGxsV054SnVtSnhCb1owZkdEc1lIb0UzWUxZcGVqR0Vzd9IBxAFBVV95cUxPT0VPbk1wVjRtVm9LZkdDSE1DQXNRcTB2Y3V1S0Q4cmNLUkF4S1dxXzdGMHdIR2cxVjY4MGNBYWdtMkdnOU9wODh4c2JQNUFNcEZEWUxoNTVNN3V4NWNEdG91SW5XNnR5bE1oT25lNFQxOUxBb2hqcUxZZkRiRlNScVlkZTJJWHg0NmFPVGJrLV9sOU1uN2RxMlJjU3RaNXRXTXJNNU56MkJrMllYOUtORkpsSTBMTy1udTRZUUE2b2k5MkpL?oc=5",
+        "date": "2026-12-19T22:44:09+00:00",
+        "source": "Informate Salta"
+      },
+      {
         "title": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial",
         "description": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial Multimedio Genesis",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazZKNndEaGd0RVFsaE15RTJ6WGxFWHZGQmlpYlpfcTcxTVRJallESEFVSUN6S3NrZGVvZmc1MWtBVWFjdXR0NWM5QzdfcDhNV3FnSjZvMW5TNzFYQVNwbENtMEdweEF6UkJmYlNvUDFCMkFEbVd1LTJiOTgtdW5aTkZrbC1YSnc2eVJFakNMTXJZVThna29qSVlTYndfYUV2ZkVKWmIySGhIcGNsR25QRzl1NWlEQVA1bnFXeVN5T0tpTjFhMVpGUTJEeHVvR21C?oc=5",
         "date": "2026-12-14T13:28:00+00:00",
         "source": "Multimedio Genesis"
-      },
-      {
-        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
-        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
-        "date": "2026-12-19T01:47:20+00:00",
-        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
       },
       {
         "title": "La ULP lanza una capacitación en Marketing Digital con puntaje docente",
@@ -89,85 +89,78 @@
         "source": "Agencia de Noticias San Luis"
       },
       {
+        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
+        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
+        "date": "2026-12-19T01:47:20+00:00",
+        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
+      },
+      {
         "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
         "description": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB) municipalidad de Chacabuco",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXhFUUZzS1FCQnpaQXpXZGZHUmNTQ2NPdC1OZmI4Mzc1ZzE1N1RjMzFxbjFpTmVKQlN0aGJWdDJkdXVNVFJKVVFoMXAxOWdtS3ZUbHBsbC1sSVhRU0d1ZkRTN05WMmUzOWQ0T3BmRWdIRlBmTGlfU3F1eFVhdEZLZTVPZ3BSamxBZ3RneEh4cWZETlZMenZibGVkeWJzWEowS1JkMWFPaEdjLTBOMGVXRg?oc=5",
         "date": "2026-09-01T07:00:00+00:00",
         "source": "municipalidad de Chacabuco"
-      },
-      {
-        "title": "Cursos Extender: inscripción abierta para cursos de logística y marketing digital",
-        "description": "Cursos Extender: inscripción abierta para cursos de logística y marketing digital Medios Unne",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0td3AzS292aFdYU3BJa0V4dkRudHNZaWlIa2dNQmFfUk15c2w0Y1JIdmU1bkpCTHNfTmxNS1hKSUZjYXc0SkhFdGxDV2p5M0lNd0g0WWFVUUFVLUVBd0VvXw?oc=5",
-        "date": "2026-09-24T07:00:00+00:00",
-        "source": "Medios Unne"
       }
     ],
     "IA": [
       {
-        "title": "\"Un Chernóbil de la IA\": la advertencia de un jefe de la inteligencia artificial de Google tras dimitir de su cargo",
-        "description": "\"Un Chernóbil de la IA\": la advertencia de un jefe de la inteligencia artificial de Google tras dimitir de su cargo 20 Minutos",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FiWWdSXzFuNlNsVW83WXBuQTk5dmtGTThydjd0SGM3eWZNWWNkTGN1dHRaWERvdVh2REhsU0doX3FBd21SZVJrRl9fRi1RYkRDU1BXb0xVcjRxbk1JX0I4NUJTc3pDUFJQWXRRQ2F0d3UyTWowVll6UVpvWmFYYzhmRXdCYWNUalprWkFnUTdTUmdEeFhOV2RLRGZiQVRwNGktRmhOem55VjdNWTBQY3JWNnY2UlRnQThpZHlMSFZDRnpGTWQydkNPWEJqVFdiVzhWTkZ1OWhUcVR3d2dycWdfVmM?oc=5",
-        "date": "2026-12-19T12:16:12+00:00",
-        "source": "20 Minutos"
-      },
-      {
-        "title": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-        "description": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\" El Mundo",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yMEx3OWVPNXY0cTRZX29TNWVpaWZJWHpwcWtYOWhjb0x3aHJrcndtNWcybXQ2THp5TnlYRzBZOHZOZGdwdWprTElpcUdlTmxMYmc5aHBSeWZDQWM1WGoxVnFlMDNaR3VhS25XdU9LZV9ZOXRfZG9NOGFyNXJvc2fSAX9BVV95cUxQYVN2QzhBd2JjODIweEc4cnhNTndUY2REMEpYRE5zdGZ1eDZHV2FxdWk0aTJjZXNKZTZzXzRKRE1RMWxkTTdVODFnSUNFOTF1dXhpQ3NUMEh3ZGE3SG9nYmFLRFZTcmUzakdCY21yQ3hWTkZDU05DOEVVRkFVVW5j?oc=5",
-        "date": "2026-12-19T10:48:24+00:00",
-        "source": "El Mundo"
-      },
-      {
         "title": "\"Un Chernobyl de la IA\": la dura advertencia de un investigador de Google que renunció a su cargo",
-        "description": "\"Un Chernobyl de la IA\": la dura advertencia de un investigador de Google que renunció a su cargo Clarin.com",
+        "description": "\"Un Chernobyl de la IA\": la dura advertencia de un investigador de Google que renunció a su cargo Clarín",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3VoQmdXT1pmaWFoaGNLRm44NXFna2pKcGpKUTFMdE5tckEzTGdwZmZHV2dFQmZtM3hWU0ZWOGpDYURCTGVubzBBdzU0M3FWSXVYd2tKa2lIT24yX3pPb2JMNTNCM1UteVhmenhWN1lsZkxqa1JKZ0w3S3dUcEl5NFltZU82RUFqU2VRUS1GT2xhc0dSVkpoZjF5OWMxNDRwbFUzLTQ5ODZXVERuSmRnVEZnelR3Q0U?oc=5",
         "date": "2026-12-19T16:18:19+00:00",
-        "source": "Clarin.com"
+        "source": "Clarín"
       },
       {
-        "title": "Un científico chino descubrió una nueva forma de atacar el cifrado de Internet con inteligencia artificial - TN",
-        "description": "Un científico chino descubrió una nueva forma de atacar el cifrado de Internet con inteligencia artificial TN",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV3EyNERVY0J6Vlp6U2VvTnVZN0hqaTBMdkVRVlpjVDZxaXgyZlJickFPQ3dteDQ2aDhWMDBQQkZLZUlPZkFnSnZIVlpYckRIXzRibmZ6dzRUYTFwMm1JWWR6bXdmRWRCZUJtaW9yTEJNbElqdEQtMVU4SGw4bVRjbzBqZU1YdzU2NnU3SndZVldOWlI0OXdXdV9FRUw0VkhTakU3MXNsQ2ItV0Zkc1BzbzdHanNhTGF4SHJ4SXJKdDFpRmRWczRFbjFKNml2Ql9ZSnBYMnVHTXF0UFV6SG1pbXRGbmJtUTTSAfsBQVVfeXFMUHlTRHlqT1VPTl8tSGtUMzllRXAwTmVWeUVRY2JlQVJpNlRDbE1JNmdzNUhtR0ZET09DZm1oV19RbFRYeDhtcHFMNHFSLVhDVlppZk1rclFJaXNBYTVpLVRDU2NTc1FYVGctR0cyMEZrRDg3bmR5dWJVVk1iajNWS2o2bXVaaUw0bDRBeEFCWTFJd0x1RUdkOXFLRzhjdVJ5YjcyNUJHZ1dOYmUycmFUU2g1ZEpUd0pzd2FUMHRKQkhPZFY0ekRyVUU5ZHZLeVNsb2V1SmE1RHBMeXFULWhESDUwXzFPZmlxYTR5ZjZ3RnFueEROMDM0ZDNzSU0?oc=5",
-        "date": "2026-12-20T00:03:00+00:00",
-        "source": "TN"
+        "title": "Google impone nuevas reglas y aranceles para asistentes de inteligencia artificial externos conectados a Gm...",
+        "description": "Google impone nuevas reglas y aranceles para asistentes de inteligencia artificial externos conectados a Gm... Rosario3",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOR0R4SVJRazNsSmFqNC1GU0hiUmxMcldSTU9nOHh1YXFBMC1lT010ckNGU0JWeWozXy12Zm04d0xoeXNpYk4tejl3WDNWLTlKMzFkcTVVZG9STFE0aFlnSUhNQXZ3LXZ4TWE4OTVaR09PaF9LMC13MGZXWGdSU1FGZWl3OUVhZTJ5VVJleERwWHlRbHVKUkdlSUJwRG9iQ3NVdnZTREVJR2lIWFc1R0cyclZLZ29rTFhwRkFEcWxIMkJScFIwZGVPUnNwdUNSUzNvODNHcE4xMFhmQWtJNmpkX0ptVVZRV2xBNlNObVFjQlY3MlptNlp4VlRTc0NlNExCei1UYkM2QkVhODIwaWpj0gGPAkFVX3lxTE5HRHhJUlFrM2xKYWo0LUZTSGJSbExyV1JNT2c4eHVhcUEwLWVPTXRyQ0ZTQlZ5ajNfLXZmbTh3TGh5c2liTi16OXdYM1YtOUozMWRxNVVkb1JMUTRoWWdJSE1BdnctdnhNYTg5NVpHT09oX0swLXcwZldYZ1JTUUZlaXc5RWFlMnlVUmV4RHBYeVFsdUpSR2VJQnBEb2JDc1V2dlNERUlHaUhYVzVHRzJyVktnb2tMWHBGQURxbEgyQlJwUjBkZU9Sc3B1Q1JTM284M0dwTjEwWGZBa0k2amRfSm1VVlFXbEE2U05tUWNCVjcyWm02WnhWVFNzQ2U0TEJ6LVRiQzZCRWE4MjBpamM?oc=5",
+        "date": "2026-12-19T19:23:00+00:00",
+        "source": "Rosario3"
       },
       {
-        "title": "Inteligencia artificial incrementa el riesgo de estafas durante las compras navideñas: 10 recomendaciones que los costarricenses deben saber para evitar caer en fraudes",
-        "description": "Inteligencia artificial incrementa el riesgo de estafas durante las compras navideñas: 10 recomendaciones que los costarricenses deben saber para evitar caer en fraudes Infobae",
-        "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUnZGRzlqTXJaLUU0c0RRbUMwZm1NNVg1eW5IaW41OWd3Q1lnZnlUSzNvd1dTOUZXZmZmaVNPZTRGeGc4TEJXSGI5WkdHLTJtSWg4ampxeDN1QzZZV3NtbTZzZGkxZmFxdy04TGdGUWV2OG9zSW11aFY4NzZibVRhZW5kcnFVdmVILURQTFBRRUdlcnREMnRyLWxRQnhJTHpHUU1aR2pRUE5SQ2hudjhvMUxIZEYzSjhDZTV1ejVpakpSSno1ejNnY2dfYkVsbHdVbHJwTmdSV1h5QmtJaUY2ZDU2d3NSazhSQkxKN0FwZVk5RTQycGhxbndkeXNpeFhJU1RGR0o3WjVjSE83SW1ER2RSaEJDQ0dLVWs1VF9oX0hvbW9BOVlGUWJmZE1Icng4YTEtUlZnVVFFd9IB1AJBVV95cUxNVmdpTHBRZmtUb2JtNXNmNVJhcW5VdVpXX3Z6dnJ2dVNUYklJcjFydUkxQVFPR3Ywbzc5Y0h3UWNNdlhpV2hpTGhfQkEybzJjc01BdC0wXzkzQVo2V04wMmJ5WUJ0c1BKWi1lMGtib0hIakotUW1OZVZIYmlYQTJPOGVDWnBweS0yQXRqSUJickZteTlNYXQ4N3h1UW1OdERvRTVVTVdiYUgtYmh3Mzhfd3pmRzJZQ3Frd2JjX1pIdkY4Wm9pM1M3bzBGeUJYMkl6bjN0MUpra3ZwT2RiSmpEWTFUOTBXMUtVMWE4cWFTLUZQa1pSZGE3U1NXVUt4dHJ4cVFFazVpREdOcHM4VnNfYVpEMm9EcnVSXzJGWUpTQTkyeWprYmpBbHZidlhTRUw4RGI4N01MT2lUcTFNQk0zLXhPbzl3Q3dDSXQxMlEtMDlSSGlT?oc=5",
-        "date": "2026-12-19T17:11:00+00:00",
+        "title": "Por qué un exinvestigador de Google advirtió sobre un posible “Chernóbil de la IA”",
+        "description": "Por qué un exinvestigador de Google advirtió sobre un posible “Chernóbil de la IA” Infobae",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2hLZDhLcnJlSjZqQmxvN05HeXZVVkhLZGZGYV9VOTloM2FhT3NBRUx5WktJWmlsZWljYXFRalNNZlR4bjNiNnFnOXF3YXhYdkIyOGp2WDZ4UlAyZjJqVVo5ZXZiTEZaQ0ZHelhyVEVPeHk4N1lFU3djUHh5dTl2UXhlb3YzaXB2d3ExR0Q0M0hQSnEzUzExaTh4VUdpbWtUWVlhTDFIcHREdkFMZjdzSW9KZERrUUhra2ZfeFJQQdIB2gFBVV95cUxQcDNvU213cWF4V2lEQkRpaTlENTNIVV9GcGxoS1hIZ2pZRkVNZ3BObEs3YWxMbWpRMDc4aWRpXy12WGNQZlFjYS1oMEl2R253VVpLYzNnRXdpdlMxZmlpM1hpSGNJeHhqNWEzdkhKNnA5RVVvbFo0SHA1dE9fUzh6NW5tTHBwcG9ZUW5obDlkMDlVWUtOSlpOdUpnTDV3NkZBby1jYkd4ekpDSmNJMEk2MDB1WGh5U2NVN0tuRUoxRkEyTXl2ck9zTVlUUEdJZ05YVlNlWkNvS1ZqQQ?oc=5",
+        "date": "2026-12-20T01:48:00+00:00",
         "source": "Infobae"
       },
       {
-        "title": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-        "description": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella) BBC",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDX0pTY1dfQ2hQcDVEd2VVeGtjRHFiY21RSUVHYTI0SUQ1eHlPUHlCei1HY2lLck5xM0czMUlDQXZHdWJnUU8yNlRhZU5uLUJ5Smt3UXJvNG5QZDE00gFiQVVfeXFMTTRHTVdhZTNoZDJTQlZoWTdITXVxLWRmRzc4RFNCeFAwa1pDQmFVUGE0SnBZbGI3Zm9SZkhnZEZmNXdsOXMzUm9MeDAwZnlTMENvaFZuckN0aTNtYUZRZ2ZkZnc?oc=5",
-        "date": "2026-12-19T05:09:15+00:00",
-        "source": "BBC"
+        "title": "Comenzó a funcionar la Organización Mundial de Cooperación en Inteligencia Artificial (WAICO) que encabeza China",
+        "description": "Comenzó a funcionar la Organización Mundial de Cooperación en Inteligencia Artificial (WAICO) que encabeza China Perfil",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRU5GaFBOZTFIam1OLUdiNmZBRTNSTU9EUmZVaUdyajduNFRFMkFjZThWVWZhdkJwQVlSZHpZWEsxM1VLSFJ5SE41VjVZVlJrbm5OM2ZzdkpsMWFMVGpnVjVHVWcwT0Q2cmtDTllMd0xmeGF3RmN4ZUREY0hQSmdCald3cWJaV01TY1hybkFGWlA5cDdWcUlySXBxVFFSVG9vNEVwRlJfRjc0RGtwX3lwOWYyQWZ2VEUtSTRJNERJZUxKMDZNZ1VYRmsyRUdhOVNNUVdBM0M4LU9BUVBhMTdiSnZjWHJaUGU1SS1DN2o5Ym9oZw?oc=5",
+        "date": "2026-12-20T05:37:55+00:00",
+        "source": "Perfil"
       },
       {
-        "title": "¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos",
-        "description": "¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEdYZUw4UGVpLWRfeDRZckpEZ1pfNkhvODhaeldFT2lrR2JQSWhqZnU4Ymp3bEE1YXVLcWU1cHk3eHN1bWFwSDUxcG15R3JXNTVhbEt4eExiUHg2VVRlSTdjNk52dXFzamd3dU9NUk5LUHZNUHd0S3MzZ1NDNW9lX0R5bTlHLTdNVTAxNm10eFp4eTBVY0xOMm9EZjBZQkJPWWNCb2dBVWo3S3VH?oc=5",
-        "date": "2026-12-19T21:53:15+00:00",
-        "source": "Clarin.com"
+        "title": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA",
+        "description": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamg5U1B3cDZZdVJBOHVMODZqWFRPZnR4VFRoQWpzREpxWmpNbUk3eEhkYlhnWlEtcUczREZXZDZQVG9aU3E3Zms3R0Z1bTlfVUtXaFFwd1lzOEp6dmQxU3NwNHZfX1VldmM4dHk5UkFJUnBpUXVhU1VncWptZ2poRmdNRXdtNnRPRERObExSSWNiTnliNU1HRVNCYW82YTlCMW9fOExaZHVfd1hjdXJnYU80YnBEcUFMS09TZHlHTUZfTlV3WTJOUEk5WHM2MTBmQjZLbkFKU3cxUG5VSU14UVpVQnVyMU3SAYICQVVfeXFMTjlFWUsxUk1hT3k0NkJPQ3NQYWZJczBVNzF6X3BaZERUYXJ1LVdITUFaeHhPYlZ1NE92Q2pxZ2x6WjJ5OF9aZ1FqeGM2QWFqaW5nWC1NemphcUJiQS1NM3BNMWFSa1BrbUFqbWZGcjdGaVp0Xzhqa21OSzFSUHMyNUJBNnFXd1Faem5PSnN2Vl9XQnNMejBnUUcxdzhIME1CT3BRZ3k2Z0xrWTEzQWJONWl4WmJZQ0ZROUM4c25ObE5MN2hSeUpGQUZCQWNkTDRWZUktQmdaWElvYmpOa3NSRDVqM2MtaHdzZG90a3JKZlExWExsWXR3Uk5kYkVoSF9nanJR?oc=5",
+        "date": "2026-12-20T05:40:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "¿Y si la inteligencia artificial decidiera por nosotros? Una saga de diez libros imagina el futuro de la humanidad",
+        "description": "¿Y si la inteligencia artificial decidiera por nosotros? Una saga de diez libros imagina el futuro de la humanidad Diario El Día de La Plata",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZVFKSnlZSll4QTVBa3VzVGI2Vnk4VmNHZ0ktemZtVVEwX2ZmRUladERMSUxKVldWY3BRTHZGSlBvZC1NMlRaWUdmTkR3TDE3Z2Raa1ItaXlBd3FYc0dPcDRhQWJLVS1xX0x0X3hUZEcyZEkzZTVtblpMRF9vQkdDS2NsdU82aXNENGlOT3NqbFJsTE41U1h1MXkzQ29SZ0dPU3YzZW53cnVzaWdFNHJWZWczOWF1N2s4bWQydWlNWVl6Y05IYTRnRlJ2NVh3OTAwTW9haTBsZlc3cWtXNUpEbVBtYmxnXzNfR3dSV3p3?oc=5",
+        "date": "2026-12-20T03:37:44+00:00",
+        "source": "Diario El Día de La Plata"
+      },
+      {
+        "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
+        "description": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnX1k2RVZpa2wzalUzN3NYOUw4N3QwQndwWXlIa2ozQXRUWTI0SWh5NXBVOVhaOVlhNnhickNzanhsekl2azFCNkxwVmQ1MmVtUHJsZDh0akJJNEVB0gFiQVVfeXFMTlNFVENwRWJFaEd5VG5SWjVDendYbnJnU1VQUHJUYnFhZXllRlh6Q3JlTk5EQU9BUFBpT1hhNEd3UVE0RlFmbVpBU0xDbEI5NnVNRGo5cHhOeGVBV1pfc2JIMkE?oc=5",
+        "date": "2026-12-20T00:49:14+00:00",
+        "source": "BBC"
       }
     ],
     "Vaca Muerta": [
       {
-        "title": "Del tren a Vaca Muerta: el desafío de no perder las tierras productivas en el Alto Valle",
-        "description": "Del tren a Vaca Muerta: el desafío de no perder las tierras productivas en el Alto Valle Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHVUeEhvN01Fc0tORXRjbjV2WFFWM0k4RjNJR1VqZDZUYWJ3VFJiVUkxT2pzVWVBbzVzdXh3SVp6ckR0TjZGZE54X2djRXA0ekJhMUVDUTE2Q3F1UWlrdHVOS09qVW5MNGxIa042aWhlWXNOSllVZXFMNXdCVWlJVVU5WGtTQjZzM0FoVTB1cVk2dmNrQ0lKWHVqOWlSd2RlNmtDME5keXhFNkZUQzJkcS1zeDJySkh1WDFKY0xCaEJQSnpRaTQ00gHMAUFVX3lxTE5GZU9aYXhJVzUtbWlocHBXVHUxUUp2ZGZaVHJqRGhKQmtFMFRWU2JaMlk2Yi1xRUI0bDFad293cVdWR3FPYWpzcDRVM01qQ1pnaGtzSVh2VkdPVS05NF96dXlUWHVud1c2SVdqQkJobmtRUHduaFhoNUhtNnl2aEowNVVEUkVOV0hrZ2JXMzZ4di1xTWdySjFJU3ROQXAzVm4yc3VmUHRnTF9wczRhV295cmNqRkdiYUFoejBUYWpkeGgzYVdVbE9TeU40Uw?oc=5",
-        "date": "2026-12-19T10:39:08+00:00",
+        "title": "Explotó un tanque en un yacimiento petrolero de Vaca Muerta",
+        "description": "Explotó un tanque en un yacimiento petrolero de Vaca Muerta Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2dPZDRmZ1EwOWl1Nmh3eGV0R1ZPb3FfM0ZtXzdJRXRabmpsTVRvNzdWbU1UelhXbXA2WVJuWE5Ra2RNYUVYU3ExLW1tVjR5SVRfTlRIUkxXQU9SaE1Bc21VRXJuck5zVTlRTW5pSnI0M3RucXl0MUpGTHNFc0ZSaVNITjd2Zm5QOTEzVDVJVktGRVBoOTZpaE04aVjSAaIBQVVfeXFMUGZ1bnhDVWNDR3UxbVhvanJIcWhNRXFoYjRVN094X0FLN1otNktCb2c1WU1zU0p3LUpOdkV0RzVwZnowdjQ1TG9zT2hfR0dISUVoUmEyOFdXQ0xUSWQwWk9UM09hQmlIcm12dHpXM1VtNXRKM25fU3hscTFObFkyZUdJMTJrNE8xRFdVaXFmZmJwaUtLd3I4WU1zbmxiVjhIRDF3?oc=5",
+        "date": "2026-12-18T21:17:00+00:00",
         "source": "Lmneuquen.com"
-      },
-      {
-        "title": "Explotó un tanque en Vaca Muerta y salió despedida su parte superior",
-        "description": "Explotó un tanque en Vaca Muerta y salió despedida su parte superior ADNSUR",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOODlBYjJ4YTBqcW1VTUVhN1hHcHBzMm9nbG1TY1NaQ2dwdXJjUnVNRVMzcTNpWDZKcHgzQ0JDekotZlpOaWs2ZjcyS05QSmViVHZ3dzJ1ZGRVVmpfdlc3bG8zQmFyeGpvRDVNMi1VMlc4dVVXMWZ2bF92Rl9IV3FHR3NPM3BNcmxPcFE0SGF2X3hqY3JKSzJQckNZaWczaXcyZ2tmVk5rUVBjVEJjcVJHUUZSTjExdWhscHlCQV9TSmNXNTJXY2FScUpLb0kzdmdaYld1ei1LdzQ4QQ?oc=5",
-        "date": "2026-12-19T15:39:54+00:00",
-        "source": "ADNSUR"
       },
       {
         "title": "El FMI pidió medidas para bajar la desocupación y asegura que Vaca Muerta no \"derramó\" con nuevos empleos",
@@ -184,6 +177,20 @@
         "source": "Infobae"
       },
       {
+        "title": "YPF y PAE contratan casi la mitad de los equipos petroleros del país",
+        "description": "YPF y PAE contratan casi la mitad de los equipos petroleros del país Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1hGcmNvUUxLWTZUcjh0MEtVSnpLUGZxRkZ0NFhKZzZYUlJfSW9LVXdpY1REV2IwN1BYSG5CZ2c0UUdaZmRZcnNRZGQwTDR6Mkg5SjRCRlJuUW5GQkZfcHUtQVJSZ1lQUDY1dGZpZUpROWJJOEN6YnVVbUdEcWxkY1d2T2k3bjFNdDJyZTRsY2JqSUFRejZLU0JnZzM4MURFZ19Pa0FQSlpzdGl3V0RZSXZjUdIBuAFBVV95cUxNclprOTNpb21la0FleGVXZ2dCSkVvbndWc25DOFBCRTlYT2d0VlBidDBMZUktTTkydTA5MzFpbm1aRkxxekliT3VVbnd6ZEFkOWRyanB4TVBHd3V4MEVSdHl2TlpuV1NRcW9tbTdEcmFtdXhjNDRPMXFpNjlQUi03QXhFTVl3WXVOd0dQd2Fjckp6VmlUbkthVUVhR0RKR3A2M1hzYnFxaFkyZ1kzb3hPN0dGOWJVRjA5?oc=5",
+        "date": "2026-12-19T03:50:28+00:00",
+        "source": "Lmneuquen.com"
+      },
+      {
+        "title": "Horacio Marín: Argentina va a exportar el equivalente a tres complejos sojeros con el petróleo y el gas",
+        "description": "Horacio Marín: Argentina va a exportar el equivalente a tres complejos sojeros con el petróleo y el gas Los Andes",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYmFuTmVzd0wxYjZoWnJFZ1E5YWhSSGNYeG5CMHBXb091aXJMNkRQVHIxUU5GN1lTYUVkRzNKcnpJTlp2UXFiU25mLV9HanZfNjdmelE3bE83djhDVFRYNXFHTTlqV01ZbFk4TjNsQW9NYkFOUzg4Q1U0OEZPYnA2YWJUdnhmUzZKdkdPUEtnRFhkLWtwSWd2X0NXSEktQ05KQlZ6OGJWYmhwbTdRT1dOSWlYVzVJOGplR3ZzQTdPdTQ1MzdvQXRsSWRqVVg4WUs5WmxqNzV6cw?oc=5",
+        "date": "2026-12-19T10:05:00+00:00",
+        "source": "Los Andes"
+      },
+      {
         "title": "Quintana Energy-TSB abre un segundo frente en la Vaca Muerta mendocina: dos pozos en los Chihuidos, dentro de un plan de u$s 130 millones",
         "description": "Quintana Energy-TSB abre un segundo frente en la Vaca Muerta mendocina: dos pozos en los Chihuidos, dentro de un plan de u$s 130 millones Shale24",
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd0JjZ2plcU96TGpXUmltVll1RHMtVlJXUF8zZjh1SXQ3QzZmN3lBbWluQWVEUE9jWC1pQXROQkxQMnNEcWdRWVNOLUhfUUg1TG1vb1VDU0RKdVc5Y2x4cENjampBREVPUFdEenNZT1BOSjN5Qi1xV1JDajdTVWJ5aGstQzNTZG1udFZBR0d4empOZzQ0MnRKVndGd1I4Y3lKcWZDZGhOU2ExN3d6OGZ5ajl5d1VwNTZzc0tCdEVfQkpYTHllX29ybFpPN1EtZ3lEYkFkN0xsLXJhMTVVbWRQZtIB5gFBVV95cUxPN0k2eXFQMV9VNmZueFBVS2xNdGNXeWU2Vk9kMkJtVWhIV0VheU1Gd0ZjMnRwaFNkaEpQSmlZaUdmS0tMNFRvaUlFTDhUQWIyTmdLUDFtSEZERE82Nk00TGExVEdxbGIzeVFMakZzejFJYmFta2h1THd1dldiYjlqSi1LYkNncjZxWjd6Nk9fUXJUN3h4OFlnZVVTQk9SSTluZzV6amZHM0wxWFlqY3FaZ2swdndzaXBjMVdncmxwa3BTMGt4TlF1ZmdUcVZ4TEQ1SjE1R3pucUo1YWlTdzNRbUV5WFB3QQ?oc=5",
@@ -191,18 +198,11 @@
         "source": "Shale24"
       },
       {
-        "title": "Mi primer millón: Vaca Muerta logró romper un techo de 30 años y el país superó su producción histórica de petróleo",
-        "description": "Mi primer millón: Vaca Muerta logró romper un techo de 30 años y el país superó su producción histórica de petróleo Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMko3eEtUdWtfYkx6ZVg3NWpDZVYyT1A0V3A5SzkxWF9kZ0pWMVFZaTBlRFdRSHNVdlpjZ09pRkNFRnBOX1FoZXcweVo0U3NzbThsZUxKS3ZqR25VWXd5SmVsQlpCWlc0YXhVaHJuRzIwSV9CUWhySUluN0EwcFg3UjN4VTBka3NZOUQ0UlJydnY4Rk9SWXpMUTZwZEVPQ2RfUzczVldpOXRQbV9UbllabFNvZWJWZG1ydHJ2Wml5Rk41YXdXR0xhNjRjaHc3ZkNsS0dZTzBHM2oxcV9pWnFZSWlUQm1yV1RT0gHuAUFVX3lxTE5NdjR6cVFReGx2VmNrSkY3NFVwdl96dnI5d045ZlltZjlrR1J0YjdIM0p0aG8zZ0N6MmFqR1NZdlFOUHBSMndJM0d2VWc5TVVwaXJaaktmYlBOVDVVaWdEaFZqaEx2clBZU3AzZFRyTkFpWVpKYlBNdTdGRWtXUUdZQ1AxSjVQODVpYVlZbDAycjNidGtPMXduellNTVRRbVdxd3V4Z1ZJYlY2VkpTQTNFLThYSHh3eEhWOU5RUlRFOUxMQ1lzNHV0aEZ6bkpNbjlyVzB0bkVzSWp2bHNLcElyanJpUVJEckpsb2YwMkE?oc=5",
-        "date": "2026-12-19T12:45:01+00:00",
-        "source": "Clarin.com"
-      },
-      {
-        "title": "Los 30 minutos que definen un pozo en Vaca Muerta",
-        "description": "Los 30 minutos que definen un pozo en Vaca Muerta Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGJ1WFV6Sk1XTnZRVFI4OHlwdVlrcEdNSmhreEZqYUtBM3lXc3NFMVA1cW55NlBzd1hjU3VGemdoeXRvNTVqb1prSkZheVNuWkJjUU5XMXVzWFpMcDZMcC1MREpqSVhkNEE2V1JiamloUWx4V0RzNl8zeEg2T1BMTnBQR3l2azVlVHFmSlV3QWwtZ093VzdSV0pn0gGfAUFVX3lxTE9wQ3VqNG4zSmgyVlJQUmpFc2FNS2FkbHFtT29VNHg5RUVGUVU1ZmdQWlFkRXd4ai1fR1h4Tk9XMHBVMGNBVnFPejJzQURIMll1NGFTc005RTBNU0xkR2EtUFBrLUJnODl5ZmFISUdiRFlYNXozaTczdWhTcXFrWmI2UEZONXhfc2NuU0NwSUxtTVVCeUNKYWZDU2pCUUNKQQ?oc=5",
-        "date": "2026-12-19T03:22:58+00:00",
-        "source": "Lmneuquen.com"
+        "title": "Rincón de los Sauces se prepara para una nueva transformación comercial al ritmo de Vaca Muerta",
+        "description": "Rincón de los Sauces se prepara para una nueva transformación comercial al ritmo de Vaca Muerta Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1V0RDBqbVJPYXVncDZONTZ2S09vU2tQRG5yWklqajNUeFU2Qm9Wa2xYTGE0MEFwZkZDNFhOUlgzVUdjUzVrU1JfR0hNMnBfU1ZLZnFPSTVNNlc1anlESlRJWWJPdzI1TGRoODVNTEhlOWxFc2Z0LW1iUFloVmh6bWxiNVl4WF9zNEFQTmJyMU0wSzZRbVBVb3NYU1NMeUc3RjNEZm94MnVRUUtiWEdUM2VPcGczdWhKSlJQYWpmV0xDTG5fbklyR3NjejU?oc=5",
+        "date": "2026-12-20T03:15:00+00:00",
+        "source": "Diario Río Negro"
       }
     ]
   }
