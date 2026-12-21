@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-20T20:23:33Z",
+  "updated_at": "2026-12-21T00:05:00Z",
   "categories": {
     "Microsoft": [
-      {
-        "title": "Microsoft 365 vuelve a estar caído (sí, otra vez)",
-        "description": "Microsoft 365 vuelve a estar caído (sí, otra vez) Xataka",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc1JPTjdsUUxyMjVwdlA2YjJ4RTItZ0VhSldzZWpEY3Z5ajAycjBBeEg0VjNNSUpxRFBXQm1QbmVoeVRMRXY5NGkwMzhNQlhRNGVNZk43dWM0R2hYdmx2TTNwZFRuWjJtVGxNZ1BPbVdJR3BKejQ1LUJ4TkRmUEdTa0h30gGHAUFVX3lxTE9UcjNzalh2ZzdTRHRYZGp4X2dZMW5CWHpJcnNhMDllVWxCVWkzU2dFM2tDd3ZNR25JYlFzMzNBSC1lNWtDZjZWRGRkeVl1ZGZBV3JzY3FDb3g1YTVzVmFoa2xnc1o3TmNHc25xZFV3WDZFQzBDNzhXWFRfNGppV2RveE4tSzlYUQ?oc=5",
-        "date": "2026-12-17T10:02:00+00:00",
-        "source": "Xataka"
-      },
       {
         "title": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas",
         "description": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas Investing.com España",
@@ -50,6 +43,13 @@
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR0kyeXlicm4ya2V6ZGdPb295YmR3d25iQktQeGlDaHh6UllWMHVBTHJzakNJcks3OGxWV0xQMDE1bnpEcGxSeVJRT3RoOU5PUy1PcER6bUxtMWpyR05qR29pVWNJRjJwWFByVk5XTHFVNmpDWTJQU0FHMjVhcm1Lc1JxQmxJOWtVaFhSZ05iMEVBcngtSER2TDJNenk2eXFhTlJyYVZaV1FPYWI3NXB4YS1manIxUWViV1U0NkRPX1d1RlpZeXdJQkRSTkExRjFqcXEybDFvcnRBVmc40gHwAUFVX3lxTFBDSmg4QTVpYTFEU1Jzd0V1cm9jSjlRQ0NFUEo0VnVYZmJOdUw2dndncWZoSXJfc2JrMFY1WW9Ec1JNMEVFTnRBTmpXc1BFakwxeGdtbC0yLXVvM29pVXcxejZadTdOcmMtMkZFUDFaaXdZSjkwTG9MdTBDVkRXbUxDMmE1bzJsX2RPVnYyS1ZrVGIxNDVGYUxyMHNrSFAyOWN1ZWxhSUlGY0JnV09fVGE1Mm1paE41aGhFSjYyT3JkOEM1dXEybXRkYjRKSWZaX3g1bklGbUkwRzlUTU1fY1F5TnVnNTNCVmloX1VXN2tMcA?oc=5",
         "date": "2026-12-19T23:00:00+00:00",
         "source": "El Universo"
+      },
+      {
+        "title": "Microsoft corrige un fallo de Defender en PC antiguos",
+        "description": "Microsoft corrige un fallo de Defender en PC antiguos MuyComputer",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWk9jTmFZVHI5QVNhdjlsRjBudTJ3VXJtNHdYY0ZPYmlMVFVpMkpRcGhkcFF5X05ndDNsM0JqM21sYUROX185N1RWMU5DNHJYU21LR1Uwc1E0dkNSS010elVFR0NyRm5aYkY5VlQyZ1lSZTA3bENiOTMwTm9sanI2aWNnQmFUQlA4d01Va09kMEhCU0RtdzVtU1lLaGpRaTBVOTduOXNZd2pGUmxBZDhEbXhqRQ?oc=5",
+        "date": "2026-12-19T10:12:23+00:00",
+        "source": "MuyComputer"
       }
     ],
     "Marketing": [
@@ -68,25 +68,11 @@
         "source": "iProfesional"
       },
       {
-        "title": "Top agencias de Growth Marketing para empresas B2B",
-        "description": "Top agencias de Growth Marketing para empresas B2B Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjFrZkkxNDVHa0RkOFNBVTIzeVNqbmF0OG9lZk1GSXgwaU00UzBnRk9uWGxXYllLaGNmQS0taTNlR3JvcHJyY2ZRZVdiN0hjeERBaEY1ZlRTTUdDN3Zmd1BCTUVlY3hmYi1rZVNGbTZRb2ZDUXRPMUt2M05QSk1BeG5lMG9XWm8tWEktdWpGZXJ6cDNBcGxsV054SnVtSnhCb1owZkdEc1lIb0UzWUxZcGVqR0Vzd9IBxAFBVV95cUxPT0VPbk1wVjRtVm9LZkdDSE1DQXNRcTB2Y3V1S0Q4cmNLUkF4S1dxXzdGMHdIR2cxVjY4MGNBYWdtMkdnOU9wODh4c2JQNUFNcEZEWUxoNTVNN3V4NWNEdG91SW5XNnR5bE1oT25lNFQxOUxBb2hqcUxZZkRiRlNScVlkZTJJWHg0NmFPVGJrLV9sOU1uN2RxMlJjU3RaNXRXTXJNNU56MkJrMllYOUtORkpsSTBMTy1udTRZUUE2b2k5MkpL?oc=5",
-        "date": "2026-12-19T22:44:09+00:00",
-        "source": "Informate Salta"
-      },
-      {
         "title": "La ULP lanza una capacitación en Marketing Digital con puntaje docente",
         "description": "La ULP lanza una capacitación en Marketing Digital con puntaje docente Agencia de Noticias San Luis",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlNaYm8tU0JKb0NwNGZ3bFRWNThOTkZsWGlZcVpPd0trS2Uxbl80RFd1Z3lnZTE5ZDZoZnJuTlBVR2RUSjBWM1Z2c2tYTnVSWks3MERkZmdGdF9ZNzRtWDZiS1ZPREtheUxnUVpIN0plWTM3VVdCcWxHYlhGQ1hxWlVYb1lVaGRlX1hXeHJYNzlkM1k5LWRxN2FuUk83Y2pfTUNsZkllNThyQ1BLUUpfUGoxbFZ3b252?oc=5",
         "date": "2026-09-28T07:00:00+00:00",
         "source": "Agencia de Noticias San Luis"
-      },
-      {
-        "title": "Google Ads, Meta Ads, SEO o GEO: cómo saber dónde invertir el presupuesto de marketing de tu empresa",
-        "description": "Google Ads, Meta Ads, SEO o GEO: cómo saber dónde invertir el presupuesto de marketing de tu empresa La Vanguardia",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdjNtTE14VkNwS1gxTlNwWE1uYmhkbENrdXRxRzI4cXhCN3h3WGsyUWlhaTV5ZUl1LS1TVVMtRlIta2RXd1BwQzFDb3pnSTFxS0tZVFUyNjFrdHlVX3ROODNpbEJIdnVEMU5GbENxZGVoZ3FTZm8yTU1sSndtSkZCaFZRaDVBZU9HTUFZcE5IUlFKZkJpVDZIcWQ1NHlZbWtJZkhBT0tBVkJDcVBYem9wNXpQZm1ZWFpnVkhGTlhuWnpxZGNmWGY5cTlnR21PeTdKcGprVkF4UWdXampCaHMzRk5uN3ZKekxRQ2tZcGRLR2FxTGky0gH6AUFVX3lxTFBTUXY0WjZ4MXdsUW9IbGx5RW9WTFJuV3puTEVkaDllS21mdjlmTUMxR1MtZXRkcS12UnVmak1sSk82cm9NOXM2S084RE44ZzJzWWxVTTBSV0pkRTlnVm1yOUlGT2JsZkZrSjVDcUdzckw0dDluOTdCeXJaZ1F5bkc2NFk1aWNKTEJ4RFBnU3A1ZjBXN041UWxwT3RiSXk0TTh1SFA2R1ZEeE83c0FOdDRhSVhnbmdvXzdsZGJ3cnh1anZ4WWU5M1BHaEd4WFBJUFBtdU5mcE1aZXB6VF9panctN3B0Z0NkMS14cVljb3hZRzlHdWdjTWQ1V2c?oc=5",
-        "date": "2026-12-20T05:50:00+00:00",
-        "source": "La Vanguardia"
       },
       {
         "title": "Estudia en Chacabuco – Diplomatura de Extensión Universitaria en Marketing Digital (UNAB)",
@@ -96,11 +82,25 @@
         "source": "municipalidad de Chacabuco"
       },
       {
+        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
+        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
+        "date": "2026-12-19T01:47:20+00:00",
+        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
+      },
+      {
         "title": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial",
         "description": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial Multimedio Genesis",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazZKNndEaGd0RVFsaE15RTJ6WGxFWHZGQmlpYlpfcTcxTVRJallESEFVSUN6S3NrZGVvZmc1MWtBVWFjdXR0NWM5QzdfcDhNV3FnSjZvMW5TNzFYQVNwbENtMEdweEF6UkJmYlNvUDFCMkFEbVd1LTJiOTgtdW5aTkZrbC1YSnc2eVJFakNMTXJZVThna29qSVlTYndfYUV2ZkVKWmIySGhIcGNsR25QRzl1NWlEQVA1bnFXeVN5T0tpTjFhMVpGUTJEeHVvR21C?oc=5",
         "date": "2026-12-14T13:28:00+00:00",
         "source": "Multimedio Genesis"
+      },
+      {
+        "title": "Andreani potencia su plataforma digital para acompañar el crecimiento de las pymes y los emprendedores",
+        "description": "Andreani potencia su plataforma digital para acompañar el crecimiento de las pymes y los emprendedores La Voz del Interior",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWFNdkRWQmItcFprbWxqZGUwMlBwV0g4UWlDc0pJTVZ1RlVFcXd1eUI4RXpLWEtYdXdCeF9KdE5zMk03R3NxaWpMVkRMLVprSmtuWFZLTFo3Q2lyMHBSU3U1eHBrMGtEQm9aVjVHNjE3aTFoV0hTMEotMFUxY2dqTTJUN1c3OHVyOHI2U0pUYmo4dm9UZFc5ZW81UTVXLTdxLVg1dkdoRnEwZnlMXzl4WGIySWo3VVFFY1lHQkNiVVZPNENkbUtPc2xiTWhRVkI2UXp4eXdqRQ?oc=5",
+        "date": "2026-12-16T19:15:59+00:00",
+        "source": "La Voz del Interior"
       }
     ],
     "IA": [
@@ -126,11 +126,11 @@
         "source": "Rosario3"
       },
       {
-        "title": "Una inteligencia artificial reveló qué le dijo Materazzi a Zidane antes del histórico cabezazo",
-        "description": "Una inteligencia artificial reveló qué le dijo Materazzi a Zidane antes del histórico cabezazo El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdFc4R2VCZVN3blpMb0l1YXc2bW00eEd3aFRtRE5KTzluLW91NURnNkRoemo2TEhrMWJkVm56dTQxb0gyLWQtQTk1Znh0ZEFTSVdNeXVPY1gwRXFlOV9hZU9YNi1hYjgtWC00TGhMOWFaZHRERHk2YUI4aWlxNTR0dW9lRVRnb1piZE1OeHJnc2pQYkY5SzdZaWRwdWx5Q2NEU0tpTjVsZ3FEejMtQkFvUlZaazdoLW4yRWxZ?oc=5",
-        "date": "2026-12-20T14:54:13+00:00",
-        "source": "El Litoral"
+        "title": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+        "description": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXk1SWpJUGktalhYZm13aGM2S1ZQeUZPcHlVOE16aXBlcEFjTlBJQlNaNXBjU1RyTTZYdjRRNFFQVzdhUl83OE44ZU1vMnNsemVabkZxaVd3SkZ1NGtZY295M002bmJDNG9FVzAtaVJlMVdhcS1nZUxiYjU1dVA0d2ZLbjE2LWVXcWxfQzFJREx5dHRJSDNsTlZtc1NLaDNEeDQwUzNaNXRvNHdoWS1LcmNhQWJWZUFWTUM1WUdOZjhvVU42TGNEemJ1OHdac2tZZUc2YU5rRC1vT2pFU1JjVkpR0gH2AUFVX3lxTE5JZURRTzNkYVQtZnRYWG1nV01XTEh2allER1dMX1ZYWGJuWXdCUlJXVU1BcUlSTTNRRXRVMUpHMGxWSlZ6YjJUT19ZQ1ZCNnNVMjBrN090NFR5OFBXSDBMVElWUEZUdmdiVVBubkp4NTVDTmhwVHlDam5xNzlhdWl1NjNSd1M2WEZQelphRGJxRTVXTXNHbHh2SGQtLU5sNDV0dWZMeW56aU5aZ1dMX2tmbFF5ejZQdXBHYkNjS0tmSnI1MElmN3FtSFdZbksxNGhBOGplYVd1LTg1a01mY1lWWHZSNEs4YXN4VUN0SFpEZFZCXzB4Zw?oc=5",
+        "date": "2026-12-20T17:54:14+00:00",
+        "source": "EL PAÍS"
       },
       {
         "title": "Francia le cierra la puerta a la IA pura: sin un euro de ayuda pública para obras generadas por inteligencia artificial",
@@ -140,18 +140,18 @@
         "source": "Infobae"
       },
       {
-        "title": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
-        "description": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos BBC",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9laEx4cUZ1dHU3THl4QVJYVVpQUUhJWkRIM0dLV21lMU5kTFptY1h4ODEyVjVyWl9ULXN6ckczOVZfZ0NndGs0VExzcWJCaXROTHZrMnJuTDhRZm9f0gFiQVVfeXFMT0s0dGc2R0FlQnp6MndCSjNCUjEtY3dMQVhZVTVKWW1ES0lha3JwQnVLWXFld212Q0txN3dLazJFc3YxdERwZFFDY21IbVk2aGxaWTZiSnZyZmhyaWVlb0U0X2c?oc=5",
-        "date": "2026-12-20T11:15:30+00:00",
-        "source": "BBC"
-      },
-      {
         "title": "Anatomía de un boom",
         "description": "Anatomía de un boom Página|12",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QN1BGTlJteC1VLVJ3NHVOM05qZjJUNV9GYjVPWkI3OGlqdXhfUmotSW1qUmJ0Y1VoWkJldGlWUmlvcXFLVHBlZGtzT21VQU1DWlRyYk5JV0J0bF8tajFjdFJaYkk5M0J6VXdn?oc=5",
         "date": "2026-12-20T10:38:00+00:00",
         "source": "Página|12"
+      },
+      {
+        "title": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+        "description": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9laEx4cUZ1dHU3THl4QVJYVVpQUUhJWkRIM0dLV21lMU5kTFptY1h4ODEyVjVyWl9ULXN6ckczOVZfZ0NndGs0VExzcWJCaXROTHZrMnJuTDhRZm9f0gFiQVVfeXFMT0s0dGc2R0FlQnp6MndCSjNCUjEtY3dMQVhZVTVKWW1ES0lha3JwQnVLWXFld212Q0txN3dLazJFc3YxdERwZFFDY21IbVk2aGxaWTZiSnZyZmhyaWVlb0U0X2c?oc=5",
+        "date": "2026-12-20T11:15:30+00:00",
+        "source": "BBC"
       }
     ],
     "Vaca Muerta": [
@@ -170,6 +170,20 @@
         "source": "ADNSUR"
       },
       {
+        "title": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país",
+        "description": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0NwQ2R2N0t3NUM5WFRzcEplc2pqYm5UbzR3eVQ0MnVzZ0Y3THhkNWdOY3BZZURvbm5TTDIweV9kdTlZekJxYVlvbHpmelN4UWRDeWNfRTFYQ3VwNTNndzFIbWhrRmtyNlpCQ1JDa0lBREhHTTFEeG9vMFJneGpGSktPejlUUEJTMm12czcwb2toR0JMcmNFek5VOG1maERkNjhtUjNnZTNqY1JiUFFZSEdndFBscE0zQ2ZtMWx1d3RvczJRd2ZJd0d0UmhncnhZTTF4WXZIc21iZ1gzbVFv?oc=5",
+        "date": "2026-12-20T21:50:00+00:00",
+        "source": "La Nación"
+      },
+      {
+        "title": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
+        "description": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo Infobae",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNTFsdk5xdUFXdEpjYXllQmZDRG8zcXhKTDdBeU1xc3RMdk8ycU9TUm1rZlE0Y2lTUGkyWEZwUXo4NWMycVJDdHZDX0E3c0NjaUpxOVB5TldDV1dLRmJjRU1kZXpYUTNRWXlXMVRQRjdLdzZMQ0JGTFhUcjRFREZWcXVqWGRBU3FsdEF1QThwczRuM3NYUjRDWm1KXy1oaV9yZEkzc0JWLWJXb3FpbEFWM1U3SmZUWDZqS19FRV9hWGhNRHIya25wbHlFRUNVWFhZTlNGM0Q2Rnp0ekNzcGttYW1FeVFmcl9ZN09YLWxLbGczTm9LcmpoNUtFZDN3bURMaHpOX05n0gGgAkFVX3lxTE5ZcVg5NW9fUVJ6U2xKTEJQLWw1MGJVUVBzMHdqM0JadWZUbTZPUzVOdHJ6cTB3cFlSTGxsa3B1SnJVdllFaHpPZUJONUZUdURqYW1jRGNFVktSQ1hQNG5RRXR0eFpYaDRvbHhpUFdTVzQ2b05yYVpZZjZLM0JCZEJuRDJfZzdKVDc3cC1EaDJVZ19LSHJ3UnRneHhNaEtvek1ISXpFOFdRVERDOTc0eXg0U0ZRandsQmJQc1llcU05NjRQMUVyRXJjZ1Aya2ZOLUJDaVdzR3dPNS15U1J1SXJzak9QVWY3QVpGdXI3QWdfLUNHNlFHTkdNWWpfWS0yeGVEazJqcERqWEU1ZGJxN1ZvMjJkVjR6UGZLMEVFUHJyaw?oc=5",
+        "date": "2026-12-20T21:01:00+00:00",
+        "source": "Infobae"
+      },
+      {
         "title": "Argentina dará otro salto exportador con el petróleo de Vaca Muerta en 2027",
         "description": "Argentina dará otro salto exportador con el petróleo de Vaca Muerta en 2027 Clarin.com",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMC1KWFAzVnRZRS1scEluLXRnOWtPZTFtSUdXazJhLWdnV3RfVnd2M0xXV0RsTDlOV3JoWTZNbnRiQk9wLVN2MU55NmNMYW8tLWFrblBQQkRraVdsNnBIVXJianNjZzg5WWRiVjJwaUlsVmZVcEd2NXVvU3haM1ZRSll4aFlDbHN6ZElYVTBoTzlSTEdwelhzZTVHU0M3cVdZSEpiUTA5SkRiMEpiS2xaOTM4dHJGbVXSAbwBQVVfeXFMTXJYZGpCUVI2U0ZFQ0RBemQ3Tnp1djRWRFpTOXBSZUE3Tl9qVjZuZ3hZUkluRjJzVE5OelZMQlNtME50VmZOWDdtTzduRjV2MEdKTDhNSzFrVTVUaXM0bGVpQmJlM1VHc2pxZWc4NmZIZVFuQy1ZYW9BLXZ0SWpGS3FrYi1HcV81ekk4czlDNHN5TkxqQW5RcWxYNlkzOWh1Q3RDSFAyNzl2MTRWQlM3bWVSYS1lb2hEUHB0NXU?oc=5",
@@ -177,32 +191,18 @@
         "source": "Clarin.com"
       },
       {
-        "title": "Los planes de YPF: de Argentina LNG a nuevos desarrollos en Vaca Muerta, apunta a inversiones por USD 189.000 millones",
-        "description": "Los planes de YPF: de Argentina LNG a nuevos desarrollos en Vaca Muerta, apunta a inversiones por USD 189.000 millones Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSzBaSkt1N21lZmFpaXB2Tm1kUGtKaUhGaUlrUG1Hd19yeEJGT2kyLXZDaWF1SnZYZFdBWWVwTXYzdmtTUnRTb040U19NZjJSWlUzSERZbkRlTlVZbnJfZ0VSSTg1V0NiMDQxRWtIcnlBeVZUcFRmNDRZcTg5Vm1ycHFfUDYzaDB0UnA0eU9vTExwbVBNTlBHdEJia0p1Vkdxcjh5TEI0dUdqZDBfaDJqdjFsS2tOY2l6LWJQNEdEMjZrQUV5cmNLbXFUWWZKbWk1ZngyMzhnLVRtMDZLNE9fdXNOWUpkelhRcjRQUGpkSGszd9IBjAJBVV95cUxNODlsOVp5dGdjVVdITmlhZTU0SjlPVnRJSjFVUVJvVEp2ZHVSWWZYN2NvQVo2S3YycWVjaFkwZ3J5Tk5KRFlyZ0UtcTJ3U3pMbm5aSjMydEQ1WlJiUl9fZjBFRkc3NDVJMW9UelJ1c1JKSzVPUjFJXy1mZzUyOF9OZjdEd1NKaUxQUFpoXzE5bDRXQ1djSFVVN2tLQ2hqWnd0MGtmYWhfZ1BHUHJCdmpvLWVDNFY0SnlCY19MX2xkdE1xVU9qTmNmV283NXg0b2R5aFNxV25sT1RubjlVZEw5LXo1SFJ6ZGN0S1RvU29Cc09MWmhub2phcUFLWVYwSl9oMzh1UnBXb0FINlB2?oc=5",
-        "date": "2026-12-19T21:57:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "La industria metalmecánica local podría captar el 69% de la demanda de Vaca Muerta y la minería si fortalece su integración a las cadenas de valor",
-        "description": "La industria metalmecánica local podría captar el 69% de la demanda de Vaca Muerta y la minería si fortalece su integración a las cadenas de valor econojournal.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGNNX2FJZWwxanJ2dUhNZENiYi00Z25wb3RNQlFmNi1IeHA3SHV5RVh5dFdTektqUFgxSUZoUllGZ2w2YWJTUDdoZlBQV1EwOXYwX25pTFdHZ3JRSUtRcnZheGlNV2JMM0VBVjdxelFpY0ZuLUstM1BOZEM0bnBhLWJmOUN5N25hLUF1WkdrMUZCTFI5eDZyaHBBMTZCMF9pb0pSVEpYZ0ExcVhRbXdiSFZwc3E4RmF3dXc?oc=5",
-        "date": "2026-12-18T15:28:40+00:00",
-        "source": "econojournal.com.ar"
-      },
-      {
-        "title": "La pelea por el recurso “menos renovable” de Vaca Muerta empieza a preocupar a las petroleras",
-        "description": "La pelea por el recurso “menos renovable” de Vaca Muerta empieza a preocupar a las petroleras El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUG5WcE5wTUd2RGg0T054LUNJTFJZenBEN0hPUURNTS05bU5rQ0JlczYxSTFpTEg4ci1zeXM2S1VoTGRMZkhkamVDV3lQS1ZmXzVrZmk3WVp5N0tmTEJyNGxCcUpnZEpBRDRkUXpENHZxWXFrY2t0eTNOck5mcUhkYWd4U2VlQU80OWFDTnkzQUtYS1pQWElRX3hTc0JxaVFESmdsVEpJaExtZmtYWm03dHd6Vk8xamF3b0tCNVBVN19JUkY00gHfAUFVX3lxTE1uNVBsaDg3alY3S2RvR3dqT04zQWNUc09vMGtUN3ZFTVVlT2dLbFZoOG1uY2t1QkpKeVVrdjBDYmJ2ODB4MTNnbTA2QWV5X25iZ3Fha1BFWE1ieTB4U0NhMlR5UkNNenRsTXlKNlNPakRJRWpOVXlMVHZDZlN5X2tEbjFSTkFDTnNuS0hnOFpDMmdpYjhoMjNTZE9Pa0VZMTVGX3JZQmlFNF9waWx3ZmVBYW1jVV9SUlZ5dDlvVFFwLUFxZ242RHUxeGhncVU3Zks3STBRWHFESXVJYklxMmc?oc=5",
-        "date": "2026-12-20T11:44:09+00:00",
-        "source": "El Cronista"
-      },
-      {
-        "title": "Rincón de los Sauces se prepara para una nueva transformación comercial al ritmo de Vaca Muerta",
-        "description": "Rincón de los Sauces se prepara para una nueva transformación comercial al ritmo de Vaca Muerta Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1V0RDBqbVJPYXVncDZONTZ2S09vU2tQRG5yWklqajNUeFU2Qm9Wa2xYTGE0MEFwZkZDNFhOUlgzVUdjUzVrU1JfR0hNMnBfU1ZLZnFPSTVNNlc1anlESlRJWWJPdzI1TGRoODVNTEhlOWxFc2Z0LW1iUFloVmh6bWxiNVl4WF9zNEFQTmJyMU0wSzZRbVBVb3NYU1NMeUc3RjNEZm94MnVRUUtiWEdUM2VPcGczdWhKSlJQYWpmV0xDTG5fbklyR3NjejXSAdQBQVVfeXFMTklBYld4ajdMTUpibHRacUZRLV95NWhwV2ZZbElDdEMzWFc5NG1PVkR4QVFJbmwya0hheW1GR1VBV0NkUjdSbFpaaEFJNFdEZUZ5RDE5Znk3ZXdoeFdWTHM2YkhiQXJUOUJFbTE3Y1VuZ1l6YXRMeFhPWEtQeFJJdVpNanh1WTJsemZMc0gyY2dXeFk2SDZTNnp0OUhQQV9wRlFVQXZNdnNWbFd4MGZ4SElHYy1ydXV4X1pQVUpMRHByOXNYcHlXU0hhQmEzZllfXzlsZ1I?oc=5",
-        "date": "2026-12-20T03:15:00+00:00",
+        "title": "\"Lo quieren hacer rápido\": qué se sabe en Neuquén del proyecto para un data center en Vaca Muerta",
+        "description": "\"Lo quieren hacer rápido\": qué se sabe en Neuquén del proyecto para un data center en Vaca Muerta Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNakR0UWpoNHFoeC16Y2xUSHVnSWY1SmY4eWNEMmdSUnhLLUhYZkNKWk91OFFBMlNsRnlrOGRPWTVyWXpaRnZzenlBbFN3YUtlczBVNnV0Vmo1NFhBdTkybV95cEpZRVBwLXBYa09fUmhKYnZ4SFliUWVCNmdoSi12YzF3TXZ3a09QaEVuWXROcmdvZHozUzc4aG5ncDN2QnVmYnFPU3E0MWxQVDNuT1dEMnBYWHlSbjktSWRJRjB1T1NUNGtEUWdMMjNMWTQ5OFVJWVh0QWxsRdIB3wFBVV95cUxObk1Qa1FHT0Nza0dDVDFHbjNtR2pIaGVCVGpUdEpRS2V5UUl4eGlVUU1NOVdLX1BuYUhBTHFQcWV0ZWMyM1lVblI0NzB1WlhCU3hYVmVGajNYTjQzMFFPaWVnaWVjZS1jcklIeWJjQkdVVTdMWWhDQkVaV240WGQyekNicDZJOU45ZGt4QlloWGlGRGpkdm5NeGhzODRlWHhiQ3dDNlRmVW4tYlZPVDB4UGlDUEVRck9GbDVCemVuMDZXWk1wY3FISVpvdElEZ3hjQVI2b2x6a203V3p2Y3dz?oc=5",
+        "date": "2026-12-20T21:13:14+00:00",
         "source": "Diario Río Negro"
+      },
+      {
+        "title": "Qué dijo el FMI sobre Vaca Muerta, las exportaciones y el empleo tras aprobar los U$S900 millones",
+        "description": "Qué dijo el FMI sobre Vaca Muerta, las exportaciones y el empleo tras aprobar los U$S900 millones El Litoral",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenZTUEVyTjI5d2J4a0o5dXpSS3lPSXFxSTBsTnFxUTNNbWNSbzgwVmhpX3YxeGNFRFV3RkRqUTNJME44VTdzX2tYV3oxckFtME1ZaWpRUldoSDk0eEc4ajk3TnpqbjFIZktjLVVROS1HRjFqYmIxTnBxLVJYLTBfbGVNQUROVFVaTkE0MndEUHhpbzN1WHlVUVFMRnFlWHdPeFNpZWdVYlZlRDlQVDJZdGJ6MklNS01y?oc=5",
+        "date": "2026-12-20T18:50:19+00:00",
+        "source": "El Litoral"
       }
     ]
   }
