@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-21T00:05:00Z",
+  "updated_at": "2026-12-21T06:45:00Z",
   "categories": {
     "Microsoft": [
-      {
-        "title": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas",
-        "description": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas Investing.com España",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3E3TnNMZ1VBTHdxWGdHN1NjeUdMSmJhaXc0dDJ6TjVDZC1kTUpMcFFXaVhEWFNqdkEzUE0zQmpQSnhqZEQzZS1TOHV1OVVaTVVQNHE0a29WOHlmeXlnMlZEWlVzbHNpbk4yTEUyMjZzdUhwX1VnLVNWWmhxQU96ODJaMUNOUVFkQ1ZFbG9YUkNFdlViMlJFeGlHbThHMXR3VDlXOVowdlVUZFZUOGlNUFlBUTltTE1HTmV4UmVPV2t1MndqSGtZQVdkRmJTbjRyTUZoaTdfN1IxdXVBZG05aDFYVU5ia2dTZl81eEZR?oc=5",
-        "date": "2026-12-20T09:00:00+00:00",
-        "source": "Investing.com España"
-      },
       {
         "title": "Microsoft fija fecha para implementar cifrado poscuántico que proteja sistemas de la IA",
         "description": "Microsoft fija fecha para implementar cifrado poscuántico que proteja sistemas de la IA Infobae",
@@ -24,18 +17,11 @@
         "source": "Punto Biz"
       },
       {
-        "title": "Microsoft recomienda reinstalar Windows 11 a algunos usuarios tras detectar un fallo en sus actualizaciones",
-        "description": "Microsoft recomienda reinstalar Windows 11 a algunos usuarios tras detectar un fallo en sus actualizaciones 20 Minutos",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTXpvWjVGZUE2dUxnWDRkRE5tLXZOSkkxbEhGZUR2d2hXV2ZtLWpWNENSZ0U1WkhPa0lESU40Y1kwWnNseXJUNTRRWUpuVldXTzBXVXJZS2toRk4xZG9GSlYtbU1qdzhqMHNLYXUyUklQenU5YjRucDhacnZoTnp4b1dLOWZKUTNxN1hOTHpINFNyX2xQOGQ1Q3k4TDRlZkd3NjVOc2wtQy1YNTUwNnhJTHlSV2J0Y0RhR0QzX09MYXQwTjRXMUdIWFVYcU5zbHhzNFF3?oc=5",
-        "date": "2026-12-18T12:33:07+00:00",
-        "source": "20 Minutos"
-      },
-      {
-        "title": "Reinstala Windows 11 ya: Microsoft detecta un fallo en sus actualizaciones",
-        "description": "Reinstala Windows 11 ya: Microsoft detecta un fallo en sus actualizaciones Infobae",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHFPVkt3ZFJxVXVDMkxsYTkzVGozVDRjUnRDaVVvd2d1R1FoSHBDRU1FVW5aNUNabnBxNzNScTFBZDh0STNBUm55TW00Zzd5RWFFdlZPZGJSU2NKSkdZRzA0Q05Wc2kwMFAtbk96N1B4b3N4MUxLdmEwbjN1T2NMYnNGRnBnVWVOd2czYnFQQ3VUZlZneU9yWnM3N1BSbWhNWFkxMG1mS1JWMmNBTDVDM2lndXpWUdIB0AFBVV95cUxNTFBnczJ6Nm1SY1owRUp3QjNjNVVFWWR2Skw4Wk03b3hyN1B2Y05aV196TXFSNzdLNkJWUi0zYm1DRDVlTU1IN2RyUFRiT2szS2w5ckNacUVJTWZGR0tGUHUwWWFwWkdYMERUY2lsVW5DR2QtTElickRkMzRUeUFCWklYOExESDk2cE54RWJVOW0welBBSlFaUFNzeDNyZWdJNEdXTnFUX0Q3MkI1UWlwcVJGdjNGTkNMTVVFOGtsWXg0cEhWNXZZUHVCSUxadEtl?oc=5",
-        "date": "2026-12-18T20:19:00+00:00",
-        "source": "Infobae"
+        "title": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas",
+        "description": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas Investing.com España",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3E3TnNMZ1VBTHdxWGdHN1NjeUdMSmJhaXc0dDJ6TjVDZC1kTUpMcFFXaVhEWFNqdkEzUE0zQmpQSnhqZEQzZS1TOHV1OVVaTVVQNHE0a29WOHlmeXlnMlZEWlVzbHNpbk4yTEUyMjZzdUhwX1VnLVNWWmhxQU96ODJaMUNOUVFkQ1ZFbG9YUkNFdlViMlJFeGlHbThHMXR3VDlXOVowdlVUZFZUOGlNUFlBUTltTE1HTmV4UmVPV2t1MndqSGtZQVdkRmJTbjRyTUZoaTdfN1IxdXVBZG05aDFYVU5ia2dTZl81eEZR?oc=5",
+        "date": "2026-12-20T09:00:00+00:00",
+        "source": "Investing.com España"
       },
       {
         "title": "Microsoft recomienda reinstalar Windows 11 tras un fallo con la actualización de diciembre",
@@ -45,18 +31,32 @@
         "source": "El Universo"
       },
       {
-        "title": "Microsoft corrige un fallo de Defender en PC antiguos",
-        "description": "Microsoft corrige un fallo de Defender en PC antiguos MuyComputer",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWk9jTmFZVHI5QVNhdjlsRjBudTJ3VXJtNHdYY0ZPYmlMVFVpMkpRcGhkcFF5X05ndDNsM0JqM21sYUROX185N1RWMU5DNHJYU21LR1Uwc1E0dkNSS010elVFR0NyRm5aYkY5VlQyZ1lSZTA3bENiOTMwTm9sanI2aWNnQmFUQlA4d01Va09kMEhCU0RtdzVtU1lLaGpRaTBVOTduOXNZd2pGUmxBZDhEbXhqRQ?oc=5",
-        "date": "2026-12-19T10:12:23+00:00",
-        "source": "MuyComputer"
+        "title": "El desarrollo de aplicaciones nativas WinUI para Windows se complica: esta es la razón y cómo te afecta",
+        "description": "El desarrollo de aplicaciones nativas WinUI para Windows se complica: esta es la razón y cómo te afecta SoftZone",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHQzbFI0WkJtaERVb1hkUk56M3pUOHJQYmVtbjF1NzA4LUp2a012am9VVXd5LTltam5BdTE5NlpLTWppWVNRYnV0WkR0amZ6SWxzSTlqYWtxbE1YSWlEZGFLRkUzcGJPVGR4cXcyTnhJaGNwZFVaVlhOaGV5NFVxempnLWVTQQ?oc=5",
+        "date": "2026-12-18T15:12:34+00:00",
+        "source": "SoftZone"
+      },
+      {
+        "title": "Microsoft recomienda reinstalar Windows 11 a algunos usuarios tras detectar un fallo en sus actualizaciones",
+        "description": "Microsoft recomienda reinstalar Windows 11 a algunos usuarios tras detectar un fallo en sus actualizaciones 20 Minutos",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTXpvWjVGZUE2dUxnWDRkRE5tLXZOSkkxbEhGZUR2d2hXV2ZtLWpWNENSZ0U1WkhPa0lESU40Y1kwWnNseXJUNTRRWUpuVldXTzBXVXJZS2toRk4xZG9GSlYtbU1qdzhqMHNLYXUyUklQenU5YjRucDhacnZoTnp4b1dLOWZKUTNxN1hOTHpINFNyX2xQOGQ1Q3k4TDRlZkd3NjVOc2wtQy1YNTUwNnhJTHlSV2J0Y0RhR0QzX09MYXQwTjRXMUdIWFVYcU5zbHhzNFF3?oc=5",
+        "date": "2026-12-18T12:33:07+00:00",
+        "source": "20 Minutos"
+      },
+      {
+        "title": "La inteligencia artificial ayuda a Microsoft a reescribir código de Windows para reducir fallas de seguridad",
+        "description": "La inteligencia artificial ayuda a Microsoft a reescribir código de Windows para reducir fallas de seguridad Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRV9IczhURVBINjk2VWxKY2FsVTl3T0RINDBxTmZ1S3FwVVFzQmphd2ZBeVoxZUJuNF81OGdOMDVkVGc5VVNRbF9hOFlUbEEtSDl5QVpVRUZtMHdaRmdiWXVOSkdQVnFmZThfbFZmVEd3OHFENUdYVWptVXRVMGtfWUMzSVJjdGlWaWRtcDMxcDh4UEl2RG83NHFjeHVnTHdxWHFWN0lGVnVQaXpWZ1A4RnMwd2M0VVdOcUc0R1NXRVZmaERkR2V2UFdCeHc5VzJJUHZ2Ml9UOEVOWnk0aW5RbGkwbGnSAf8BQVVfeXFMTlVfcFVtcktXa1pMSlQyTHlFT0pKTGk1aUZyZUpxMEVWNEljdlF4S041OW80LWROZ0ZrZ3RONmxpSDdWODVrcmFkaHVtYWZFTzM5bmcxUGJTOTN0TkVVT21XSTFiaHFxUGZtaHFpdy1sZi1wVGZUNG1YdG9SdHo1WVVHdHlpOHJXTWpwejJmTllDVTRNLXB4Qm5IaUx0ZmVBaUdWUzBIV0EwSFNwNTRrTl8xTzczVHgxUnIwUEF1UzJJSTBldjkwVkZkb2FPVEd1RXQ4WTFfZzVSQlVVZ241RXBmY29xenNlSHJOZ295NWJJek1tN3doOWpXdm83c0NB?oc=5",
+        "date": "2026-12-19T12:38:00+00:00",
+        "source": "Infobae"
       }
     ],
     "Marketing": [
       {
         "title": "Apertura de inscripción al Lápiz de Oro Marketing Digital / Influencer Marketing",
         "description": "Apertura de inscripción al Lápiz de Oro Marketing Digital / Influencer Marketing DossierNet",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTg2T21TWHdISHlSTmdBUjlMcUxDcVNObGoxbGdPdVJWWUVOSElZNS10LXY4cHFUZ0d5OW0ycmwtNG8yblZIQ1Nucl82WHltcjh0RUxuX2dodUlwM2NyWHNjUDM1dmdMblVPLWo3eFlyX0NmVlZBbzJYTTRTTG4yeDA3cXIyQVNINGhRTkZlWVZwd243WEtnbEhUT2YycWEwVC1FZXk2Q1lTOXZiZlpKc1lNSHZlRG8?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUFFbDhlbk9YZWJ3dU5Ia205VDBtMUZVb3BETHdHWXZRbmtHZkNIaGVBZWN4NmpkaFh2YWNtTVZSb3FRZHd1cWVVNXBocXp5a2ppQmxoYk94cklIYmtsY0ZObGtURTFFNkhqdnU2WUNOcU8zcDUyWkZadVdwNzBiUTMtelJCM1Y1TjJIM1RZdnpTVkVPYWVISXdNM1UtMjNneUlrcmxobFZsemdoRGVz?oc=5",
         "date": "2026-12-17T08:00:00+00:00",
         "source": "DossierNet"
       },
@@ -89,54 +89,26 @@
         "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
       },
       {
-        "title": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial",
-        "description": "Hoy comienza el taller gratuito de Marketing Digital con Inteligencia Artificial Multimedio Genesis",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazZKNndEaGd0RVFsaE15RTJ6WGxFWHZGQmlpYlpfcTcxTVRJallESEFVSUN6S3NrZGVvZmc1MWtBVWFjdXR0NWM5QzdfcDhNV3FnSjZvMW5TNzFYQVNwbENtMEdweEF6UkJmYlNvUDFCMkFEbVd1LTJiOTgtdW5aTkZrbC1YSnc2eVJFakNMTXJZVThna29qSVlTYndfYUV2ZkVKWmIySGhIcGNsR25QRzl1NWlEQVA1bnFXeVN5T0tpTjFhMVpGUTJEeHVvR21C?oc=5",
-        "date": "2026-12-14T13:28:00+00:00",
-        "source": "Multimedio Genesis"
-      },
-      {
         "title": "Andreani potencia su plataforma digital para acompañar el crecimiento de las pymes y los emprendedores",
         "description": "Andreani potencia su plataforma digital para acompañar el crecimiento de las pymes y los emprendedores La Voz del Interior",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWFNdkRWQmItcFprbWxqZGUwMlBwV0g4UWlDc0pJTVZ1RlVFcXd1eUI4RXpLWEtYdXdCeF9KdE5zMk03R3NxaWpMVkRMLVprSmtuWFZLTFo3Q2lyMHBSU3U1eHBrMGtEQm9aVjVHNjE3aTFoV0hTMEotMFUxY2dqTTJUN1c3OHVyOHI2U0pUYmo4dm9UZFc5ZW81UTVXLTdxLVg1dkdoRnEwZnlMXzl4WGIySWo3VVFFY1lHQkNiVVZPNENkbUtPc2xiTWhRVkI2UXp4eXdqRQ?oc=5",
         "date": "2026-12-16T19:15:59+00:00",
         "source": "La Voz del Interior"
+      },
+      {
+        "title": "Cursos Extender: inscripción abierta para cursos de logística y marketing digital",
+        "description": "Cursos Extender: inscripción abierta para cursos de logística y marketing digital Medios Unne",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0td3AzS292aFdYU3BJa0V4dkRudHNZaWlIa2dNQmFfUk15c2w0Y1JIdmU1bkpCTHNfTmxNS1hKSUZjYXc0SkhFdGxDV2p5M0lNd0g0WWFVUUFVLUVBd0VvXw?oc=5",
+        "date": "2026-09-24T07:00:00+00:00",
+        "source": "Medios Unne"
       }
     ],
     "IA": [
       {
-        "title": "La mejor noticia que podríamos recibir sobre la IA es una mala noticia",
-        "description": "La mejor noticia que podríamos recibir sobre la IA es una mala noticia Infobae",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUGg1QTd6VTBoRUszM3FnLVFaZkNaOHFiU2RLa2lNOXhhMmlLbUxlQ05PQWNva0g0YklublozV3Q2MG9MQTlUMUw1OUhQOTBIV0Yyd1NTOFFmckdwdU04Vms2REhQcWs3Y0J6d2JHSXp4RGdxS3hUX1FSZFA4SU4tRWFQYW5YcHRnSVc5ekV5Yi0yMlIwMHkxSVBpSnhqaUx6anFQNjltUmFsZUx3WHM2aVZDUG_SAc8BQVVfeXFMUHkya3BnaHZieUVQejlNcnJ5M3YtVXJIX3E2cmVqcWp0dHl0NktXLVpBTnRNZVlLTWl5RVYtSWliVmFLQlZaaG9MRDJYUzBEMmY0MUlheWgwLTVYMnBJYy16WTZrajA2MW9oQXZQSUNoU1c4OXM5dWVrNkdJb1FLM0tZSlVPckkxU3VWdlNOa2puc3VVcWxvSGZ3VFFXaE9PQUNGMXNoT3Boc3dvaXpFZjI0OF8tUzZxdHNNX1JJcmNqcG50dW9QeENrQm1FZzM4?oc=5",
-        "date": "2026-12-20T05:12:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "Renuncia un jefe de la IA de Google entre advertencias sobre el riesgo de un “Chernóbil” de la inteligencia artificial",
-        "description": "Renuncia un jefe de la IA de Google entre advertencias sobre el riesgo de un “Chernóbil” de la inteligencia artificial elDiarioAR.com",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3pRYjlJbUZUNXlYcjZmclRXRkFHemVuMWhDelF1WnBwYWw3QW5kb0FoMHQwOVNhVV92bVRpemx5MzFMeWRTQXBUdjRhUlY1V0RHYWVvVDlKRHpKcGtOUWpXdXpIU1BsbXdQbzdUajVlb0RmQXI2NG9hS21tMEhHMlhyMlFJMDBPRE11OWtjLWdtank1OTQyb01EaFBDcFpJMC1wVlFVT1k0SjZFV045bmFGbFIyaVV4Z3JrN1hGTmtId9IBxwFBVV95cUxQWGxUVndTY0ZVQUdBY2RTYmhpeDR5X25OQks1NVVTUC11ZEJTaEI1UE4zNFlqcnhESTRTZWhYOU1SUmR2UENoX2lNTEI2Ymhob0puMlJzN0VIdEc3QU9nSU52OUl3dEgxNDQ4UlpOa2F3NjlBME9uZ0lTSm0wX2JoUlNCbUM5bnpVVDBTTVlkUnVyaEJfMGs0Sl9FSXFfU2t0UjlmV0lacV9yWC1sUDN6ZmlmUm52eGhpMlVFYkMwQTNGeC1Fb0pN?oc=5",
-        "date": "2026-12-20T03:02:09+00:00",
-        "source": "elDiarioAR.com"
-      },
-      {
-        "title": "Renunció un investigador de Google y lanzó una dura advertencia: teme un “Chernóbil de la inteligencia arti...",
-        "description": "Renunció un investigador de Google y lanzó una dura advertencia: teme un “Chernóbil de la inteligencia arti... Rosario3",
-        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNX0stOTBiN1RDanM3cHRUNW01eW1Cbl9yNXktaVRsYmp3cU44b0dBYlgtazBXRWktaV9QRUFTRzlxOHVWLWNpY3lOVDM4cDZmOHhjbGZNQW1Jak1rR3Rxdl9Sa0pJN1lfVGNZb29SbGFCWmhNSlVUS3U5UnkzcVAwdDBrZjZ4QlVqamk0X0Q0U3dNU2JwMEFNOUxGR3JCc3lDVC1vY19TUXBXMEpnWDFOdmMwSDV3UGNQQXpRbG1meDdNTkU4V0ZFMTNnd1E3T0tNakZrYXVCUTRaUG5wYlk2ZWRmc3JEMjlucWZqbHd4MnZOQ0Z1NTk2MkhNdjRqbEdtYVp4ZdIBhAJBVV95cUxNX0stOTBiN1RDanM3cHRUNW01eW1Cbl9yNXktaVRsYmp3cU44b0dBYlgtazBXRWktaV9QRUFTRzlxOHVWLWNpY3lOVDM4cDZmOHhjbGZNQW1Jak1rR3Rxdl9Sa0pJN1lfVGNZb29SbGFCWmhNSlVUS3U5UnkzcVAwdDBrZjZ4QlVqamk0X0Q0U3dNU2JwMEFNOUxGR3JCc3lDVC1vY19TUXBXMEpnWDFOdmMwSDV3UGNQQXpRbG1meDdNTkU4V0ZFMTNnd1E3T0tNakZrYXVCUTRaUG5wYlk2ZWRmc3JEMjlucWZqbHd4MnZOQ0Z1NTk2MkhNdjRqbEdtYVp4ZQ?oc=5",
-        "date": "2026-12-19T21:01:00+00:00",
-        "source": "Rosario3"
-      },
-      {
-        "title": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
-        "description": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses EL PAÍS",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXk1SWpJUGktalhYZm13aGM2S1ZQeUZPcHlVOE16aXBlcEFjTlBJQlNaNXBjU1RyTTZYdjRRNFFQVzdhUl83OE44ZU1vMnNsemVabkZxaVd3SkZ1NGtZY295M002bmJDNG9FVzAtaVJlMVdhcS1nZUxiYjU1dVA0d2ZLbjE2LWVXcWxfQzFJREx5dHRJSDNsTlZtc1NLaDNEeDQwUzNaNXRvNHdoWS1LcmNhQWJWZUFWTUM1WUdOZjhvVU42TGNEemJ1OHdac2tZZUc2YU5rRC1vT2pFU1JjVkpR0gH2AUFVX3lxTE5JZURRTzNkYVQtZnRYWG1nV01XTEh2allER1dMX1ZYWGJuWXdCUlJXVU1BcUlSTTNRRXRVMUpHMGxWSlZ6YjJUT19ZQ1ZCNnNVMjBrN090NFR5OFBXSDBMVElWUEZUdmdiVVBubkp4NTVDTmhwVHlDam5xNzlhdWl1NjNSd1M2WEZQelphRGJxRTVXTXNHbHh2SGQtLU5sNDV0dWZMeW56aU5aZ1dMX2tmbFF5ejZQdXBHYkNjS0tmSnI1MElmN3FtSFdZbksxNGhBOGplYVd1LTg1a01mY1lWWHZSNEs4YXN4VUN0SFpEZFZCXzB4Zw?oc=5",
-        "date": "2026-12-20T17:54:14+00:00",
-        "source": "EL PAÍS"
-      },
-      {
-        "title": "Francia le cierra la puerta a la IA pura: sin un euro de ayuda pública para obras generadas por inteligencia artificial",
-        "description": "Francia le cierra la puerta a la IA pura: sin un euro de ayuda pública para obras generadas por inteligencia artificial Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR01wXzVtR3AyTUY0Y2x1OFFCd2UxVi1uLUVXMGhXYmhZejVUa0xtbEFoRDJMWDIxcHlvRktKTUxSRUpINTB4dm54RmQ2b01DVWVpeWlYblFlcEVLd2hQWjVvS3NMN0ZrLUJDZzBTMzFEcG9DQzFZQTFLYy1sUlZ2LUIwUGQ2MVlRMk9EOFZ3N1I2YWdWeUZ4R1J0THIzSllmd2F0NzgyRmtRQnFLNkQ3Mk5EUGNPdFpCa3hUbVJLeDdxdVhBRm1DdXZSaHlJczFCb3NGdkdkcWhCaXdjbHZNWlRpWndzOUVUbXVoMGdxbXAwUWV20gGPAkFVX3lxTFB1eG90cWZBNFZCeEgyUjBRcThRcVJuUlJfaFZtMFMyQi04cW1FWThDUUpJblZva3lNeDhVaUI4bDlIbW9tMHBQWWNpYmZxTUN0NnFDRFFtd0Z3a1ZUQzNKS1hlV01nNlM4b3phWkp2WWN1SW1waEU1YTdJZDBVUUY0ZFItTzZienIycXNBZjd6cDA2QkFpM05qUUdtNjNUcHZWSWszOHpOMU9ZRjJkbFc0ZG9zbEF4TWR2a0Rid2cyTUJtZGFlWC1TYXdrNUdXclVGVzVrMDNsNjFUUExzX181Yy1IZ1MxNEN5UGYxeWJVOVIyWlNuckVTQVpVVHJMeVcyUlcwM3h0OWRmc3Vfbmc?oc=5",
-        "date": "2026-12-20T17:21:00+00:00",
+        "title": "OpenAI suspendió un experimento de IA después de que sus agentes desarrollaran objetivos propios y organizaran una boda virtual",
+        "description": "OpenAI suspendió un experimento de IA después de que sus agentes desarrollaran objetivos propios y organizaran una boda virtual Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVjdwRTN2SzgwbU9xVVJVV3o4X21OemtCY1lQMmYwaW1FbUkzNVQ0NHJpMkNhRDFoTGF5WjVFenJEeU9ZbXM1Q2hwckZBaEZzenFhTGFSY1AzcU53N1VWZ2FVVFlzU1UwRW5iS1JVcE5fbC1OVTVEZFJ4ZjJJa21wdllIMjBvcUFtV0VlUkdnRlA1XzFIdERJLUp4Q0FIc0lpTm9rTGhIZDJCQWNyNmdNdDlWeHRXdDJNeXE4cXRUYWRiWjlZNTVNWGlWRjBsam9yVzBYNWpudzh3RnI5czVmRVpJeW40SEE3RjNsYWNFbEFUdkduNjN1d2lkWkVuUdIBmAJBVV95cUxNYzVTTGdQX2ZfQm9VMFdsSmRLbW9JYjVjMkUtNFJhMW9vNE5uZnVPbmRTREtiUmcwcHhINDA5ZktvUUlZamtvZFhZWHdsZXZSejQyYkdFZmJRWjJFU3kzTWtoVkdYT09CNlNhRWgyRlMzSWNJSUpKQmVPU0IwYWZlWW53eV9rZXl6NlVnN0Z4REVMVS04UXdZVXJ4SHpiVHNKZExnUTlYWFpxcFBqLWFnRTVUUGNmZElBTnhvV0hmaE1ZWWhCaXFEa2NLVmNJXzRCcWl2X3dGbHY0eW5ObDRwLTF4RnhXUnktcHFTbU9Dc1Q5a21GZ3lyQzNSbjJuV0ZqLVlpZm9qN2QzTzJlckoxMmRYQ1ozUEw5?oc=5",
+        "date": "2026-12-21T04:53:00+00:00",
         "source": "Infobae"
       },
       {
@@ -147,63 +119,41 @@
         "source": "Página|12"
       },
       {
+        "title": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+        "description": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXk1SWpJUGktalhYZm13aGM2S1ZQeUZPcHlVOE16aXBlcEFjTlBJQlNaNXBjU1RyTTZYdjRRNFFQVzdhUl83OE44ZU1vMnNsemVabkZxaVd3SkZ1NGtZY295M002bmJDNG9FVzAtaVJlMVdhcS1nZUxiYjU1dVA0d2ZLbjE2LWVXcWxfQzFJREx5dHRJSDNsTlZtc1NLaDNEeDQwUzNaNXRvNHdoWS1LcmNhQWJWZUFWTUM1WUdOZjhvVU42TGNEemJ1OHdac2tZZUc2YU5rRC1vT2pFU1JjVkpR0gH2AUFVX3lxTE5JZURRTzNkYVQtZnRYWG1nV01XTEh2allER1dMX1ZYWGJuWXdCUlJXVU1BcUlSTTNRRXRVMUpHMGxWSlZ6YjJUT19ZQ1ZCNnNVMjBrN090NFR5OFBXSDBMVElWUEZUdmdiVVBubkp4NTVDTmhwVHlDam5xNzlhdWl1NjNSd1M2WEZQelphRGJxRTVXTXNHbHh2SGQtLU5sNDV0dWZMeW56aU5aZ1dMX2tmbFF5ejZQdXBHYkNjS0tmSnI1MElmN3FtSFdZbksxNGhBOGplYVd1LTg1a01mY1lWWHZSNEs4YXN4VUN0SFpEZFZCXzB4Zw?oc=5",
+        "date": "2026-12-20T17:54:14+00:00",
+        "source": "EL PAÍS"
+      },
+      {
         "title": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
         "description": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos BBC",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9laEx4cUZ1dHU3THl4QVJYVVpQUUhJWkRIM0dLV21lMU5kTFptY1h4ODEyVjVyWl9ULXN6ckczOVZfZ0NndGs0VExzcWJCaXROTHZrMnJuTDhRZm9f0gFiQVVfeXFMT0s0dGc2R0FlQnp6MndCSjNCUjEtY3dMQVhZVTVKWW1ES0lha3JwQnVLWXFld212Q0txN3dLazJFc3YxdERwZFFDY21IbVk2aGxaWTZiSnZyZmhyaWVlb0U0X2c?oc=5",
         "date": "2026-12-20T11:15:30+00:00",
         "source": "BBC"
-      }
-    ],
-    "Vaca Muerta": [
-      {
-        "title": "Los 30 minutos que definen un pozo en Vaca Muerta",
-        "description": "Los 30 minutos que definen un pozo en Vaca Muerta Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGJ1WFV6Sk1XTnZRVFI4OHlwdVlrcEdNSmhreEZqYUtBM3lXc3NFMVA1cW55NlBzd1hjU3VGemdoeXRvNTVqb1prSkZheVNuWkJjUU5XMXVzWFpMcDZMcC1MREpqSVhkNEE2V1JiamloUWx4V0RzNl8zeEg2T1BMTnBQR3l2azVlVHFmSlV3QWwtZ093VzdSV0pn0gGfAUFVX3lxTE9wQ3VqNG4zSmgyVlJQUmpFc2FNS2FkbHFtT29VNHg5RUVGUVU1ZmdQWlFkRXd4ai1fR1h4Tk9XMHBVMGNBVnFPejJzQURIMll1NGFTc005RTBNU0xkR2EtUFBrLUJnODl5ZmFISUdiRFlYNXozaTczdWhTcXFrWmI2UEZONXhfc2NuU0NwSUxtTVVCeUNKYWZDU2pCUUNKQQ?oc=5",
-        "date": "2026-12-19T03:22:58+00:00",
-        "source": "Lmneuquen.com"
       },
       {
-        "title": "Explotó un tanque en Vaca Muerta y salió despedida su parte superior",
-        "description": "Explotó un tanque en Vaca Muerta y salió despedida su parte superior ADNSUR",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOODlBYjJ4YTBqcW1VTUVhN1hHcHBzMm9nbG1TY1NaQ2dwdXJjUnVNRVMzcTNpWDZKcHgzQ0JDekotZlpOaWs2ZjcyS05QSmViVHZ3dzJ1ZGRVVmpfdlc3bG8zQmFyeGpvRDVNMi1VMlc4dVVXMWZ2bF92Rl9IV3FHR3NPM3BNcmxPcFE0SGF2X3hqY3JKSzJQckNZaWczaXcyZ2tmVk5rUVBjVEJjcVJHUUZSTjExdWhscHlCQV9TSmNXNTJXY2FScUpLb0kzdmdaYld1ei1LdzQ4QQ?oc=5",
-        "date": "2026-12-19T15:39:54+00:00",
-        "source": "ADNSUR"
-      },
-      {
-        "title": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país",
-        "description": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0NwQ2R2N0t3NUM5WFRzcEplc2pqYm5UbzR3eVQ0MnVzZ0Y3THhkNWdOY3BZZURvbm5TTDIweV9kdTlZekJxYVlvbHpmelN4UWRDeWNfRTFYQ3VwNTNndzFIbWhrRmtyNlpCQ1JDa0lBREhHTTFEeG9vMFJneGpGSktPejlUUEJTMm12czcwb2toR0JMcmNFek5VOG1maERkNjhtUjNnZTNqY1JiUFFZSEdndFBscE0zQ2ZtMWx1d3RvczJRd2ZJd0d0UmhncnhZTTF4WXZIc21iZ1gzbVFv?oc=5",
-        "date": "2026-12-20T21:50:00+00:00",
-        "source": "La Nación"
-      },
-      {
-        "title": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
-        "description": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo Infobae",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNTFsdk5xdUFXdEpjYXllQmZDRG8zcXhKTDdBeU1xc3RMdk8ycU9TUm1rZlE0Y2lTUGkyWEZwUXo4NWMycVJDdHZDX0E3c0NjaUpxOVB5TldDV1dLRmJjRU1kZXpYUTNRWXlXMVRQRjdLdzZMQ0JGTFhUcjRFREZWcXVqWGRBU3FsdEF1QThwczRuM3NYUjRDWm1KXy1oaV9yZEkzc0JWLWJXb3FpbEFWM1U3SmZUWDZqS19FRV9hWGhNRHIya25wbHlFRUNVWFhZTlNGM0Q2Rnp0ekNzcGttYW1FeVFmcl9ZN09YLWxLbGczTm9LcmpoNUtFZDN3bURMaHpOX05n0gGgAkFVX3lxTE5ZcVg5NW9fUVJ6U2xKTEJQLWw1MGJVUVBzMHdqM0JadWZUbTZPUzVOdHJ6cTB3cFlSTGxsa3B1SnJVdllFaHpPZUJONUZUdURqYW1jRGNFVktSQ1hQNG5RRXR0eFpYaDRvbHhpUFdTVzQ2b05yYVpZZjZLM0JCZEJuRDJfZzdKVDc3cC1EaDJVZ19LSHJ3UnRneHhNaEtvek1ISXpFOFdRVERDOTc0eXg0U0ZRandsQmJQc1llcU05NjRQMUVyRXJjZ1Aya2ZOLUJDaVdzR3dPNS15U1J1SXJzak9QVWY3QVpGdXI3QWdfLUNHNlFHTkdNWWpfWS0yeGVEazJqcERqWEU1ZGJxN1ZvMjJkVjR6UGZLMEVFUHJyaw?oc=5",
-        "date": "2026-12-20T21:01:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "Argentina dará otro salto exportador con el petróleo de Vaca Muerta en 2027",
-        "description": "Argentina dará otro salto exportador con el petróleo de Vaca Muerta en 2027 Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMC1KWFAzVnRZRS1scEluLXRnOWtPZTFtSUdXazJhLWdnV3RfVnd2M0xXV0RsTDlOV3JoWTZNbnRiQk9wLVN2MU55NmNMYW8tLWFrblBQQkRraVdsNnBIVXJianNjZzg5WWRiVjJwaUlsVmZVcEd2NXVvU3haM1ZRSll4aFlDbHN6ZElYVTBoTzlSTEdwelhzZTVHU0M3cVdZSEpiUTA5SkRiMEpiS2xaOTM4dHJGbVXSAbwBQVVfeXFMTXJYZGpCUVI2U0ZFQ0RBemQ3Tnp1djRWRFpTOXBSZUE3Tl9qVjZuZ3hZUkluRjJzVE5OelZMQlNtME50VmZOWDdtTzduRjV2MEdKTDhNSzFrVTVUaXM0bGVpQmJlM1VHc2pxZWc4NmZIZVFuQy1ZYW9BLXZ0SWpGS3FrYi1HcV81ekk4czlDNHN5TkxqQW5RcWxYNlkzOWh1Q3RDSFAyNzl2MTRWQlM3bWVSYS1lb2hEUHB0NXU?oc=5",
-        "date": "2026-12-20T16:47:04+00:00",
+        "title": "Cómo la campaña secreta de influencia y alta presión de Nvidia cambió las normas sobre IA",
+        "description": "Cómo la campaña secreta de influencia y alta presión de Nvidia cambió las normas sobre IA Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnlWQU9lczNlaVMwaTNqSmR3MENVQndwM1lLdFZTS0NDTVQzVTJuR2djUEVEWVpBS2U0bWdQWjJ4dGJsWi1vUEJOQzV6cF9pbmdJNjVEMUxHcEF4VEROX3dBb2M0OVZqYzlLcE1LQW1RczZTY0VZN1I0SFBKWnk3MURLY2MtV0ttMFhmUHIzYmRmUklHSk9oS0hac3gxeFBoV19Vb3hqazdwOF9XT2lz?oc=5",
+        "date": "2026-12-20T16:06:38+00:00",
         "source": "Clarin.com"
       },
       {
-        "title": "\"Lo quieren hacer rápido\": qué se sabe en Neuquén del proyecto para un data center en Vaca Muerta",
-        "description": "\"Lo quieren hacer rápido\": qué se sabe en Neuquén del proyecto para un data center en Vaca Muerta Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNakR0UWpoNHFoeC16Y2xUSHVnSWY1SmY4eWNEMmdSUnhLLUhYZkNKWk91OFFBMlNsRnlrOGRPWTVyWXpaRnZzenlBbFN3YUtlczBVNnV0Vmo1NFhBdTkybV95cEpZRVBwLXBYa09fUmhKYnZ4SFliUWVCNmdoSi12YzF3TXZ3a09QaEVuWXROcmdvZHozUzc4aG5ncDN2QnVmYnFPU3E0MWxQVDNuT1dEMnBYWHlSbjktSWRJRjB1T1NUNGtEUWdMMjNMWTQ5OFVJWVh0QWxsRdIB3wFBVV95cUxObk1Qa1FHT0Nza0dDVDFHbjNtR2pIaGVCVGpUdEpRS2V5UUl4eGlVUU1NOVdLX1BuYUhBTHFQcWV0ZWMyM1lVblI0NzB1WlhCU3hYVmVGajNYTjQzMFFPaWVnaWVjZS1jcklIeWJjQkdVVTdMWWhDQkVaV240WGQyekNicDZJOU45ZGt4QlloWGlGRGpkdm5NeGhzODRlWHhiQ3dDNlRmVW4tYlZPVDB4UGlDUEVRck9GbDVCemVuMDZXWk1wY3FISVpvdElEZ3hjQVI2b2x6a203V3p2Y3dz?oc=5",
-        "date": "2026-12-20T21:13:14+00:00",
-        "source": "Diario Río Negro"
+        "title": "Nvidia: el gigante de la inteligencia artificial que tiene en vilo a Wall Street",
+        "description": "Nvidia: el gigante de la inteligencia artificial que tiene en vilo a Wall Street Diario Democracia",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkRRbmtMZnNJVC14dG5JYmY3V053NktFWDdTQUxTUnNlcE1ZV1dWSmd6TGl2OF8zbmg5N2g5eGk0MVZmZVNPc01xcEFBRXhMOXBLTEVvSTVZLUtXbFR1V3FtQ2ZuOV96d2V3ZlJubXByeFRWRDBjNEx0eWdlVUlveHNEU3hFakwwZ2dCSE9jRE5HNFRTZmNDNW5FQ0VFdFowNUVfZkZhRGJGUHM?oc=5",
+        "date": "2026-12-20T19:25:04+00:00",
+        "source": "Diario Democracia"
       },
       {
-        "title": "Qué dijo el FMI sobre Vaca Muerta, las exportaciones y el empleo tras aprobar los U$S900 millones",
-        "description": "Qué dijo el FMI sobre Vaca Muerta, las exportaciones y el empleo tras aprobar los U$S900 millones El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenZTUEVyTjI5d2J4a0o5dXpSS3lPSXFxSTBsTnFxUTNNbWNSbzgwVmhpX3YxeGNFRFV3RkRqUTNJME44VTdzX2tYV3oxckFtME1ZaWpRUldoSDk0eEc4ajk3TnpqbjFIZktjLVVROS1HRjFqYmIxTnBxLVJYLTBfbGVNQUROVFVaTkE0MndEUHhpbzN1WHlVUVFMRnFlWHdPeFNpZWdVYlZlRDlQVDJZdGJ6MklNS01y?oc=5",
-        "date": "2026-12-20T18:50:19+00:00",
-        "source": "El Litoral"
+        "title": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+        "description": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHFreVItMGRta0NBX0ZHaVhhUTBSMmE3b09JeWtSVmVxMEp2ek1uV29Ob1hNNlZaNmRET2dJV0h6MjRSM1g4QXlBQlEzUzgyYXdjZkI0ajFqLVNlUkpCY0Y4dmtzZzVWMXZmRkk1Mi1qbjc2c25tSG5QS1JLbVg5RklkNTVBNS1TN0EtRkxXSDRiS3lEY1dwYVljekd6OU9oS0VvNnBoMXhmSmJNMi1FTk10R3lPMG1Jc2txM1ltT0g3TEZqU3drVUo2OTNEaWFL0gHkAUFVX3lxTE00RU1qNGsxZUk2NmRGaFlnNzRMeGhaa3NVZVZRNU5NdHY1cUJvM2lCdDZoVHd5TnVNUG9JSkdvaTdENDR1ckZfZ2R2YnJqMTBpUGVEa0hYWDBvMUJTY1hLR1FXV2ZnaGR3Y2dpTE04SWY1ZGRzMmg4Vm9seVBGb3NRTGkyRVh4NFZfaXBkTU5HQ2gzS3JHakxIUEN6WUdHZlhrZHRPSHo3VG5nNF9mVFdwOW04XzAtRlltYUxtMDFBbUMzRlp6NFRpUkN6VVZENUFOamtWTjBHX2gwRTZTNEZLcy14ZQ?oc=5",
+        "date": "2026-12-20T21:07:53+00:00",
+        "source": "EL PAÍS"
       }
-    ]
+    ],
+    "Vaca Muerta": []
   }
 }
