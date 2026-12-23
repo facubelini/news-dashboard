@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-23T14:35:30Z",
+  "updated_at": "2026-12-23T20:22:58Z",
   "categories": {
     "Microsoft": [
-      {
-        "title": "Xbox Live se cae hoy y en pleno pico de jugadores de GTA 6: qué dice Microsoft",
-        "description": "Xbox Live se cae hoy y en pleno pico de jugadores de GTA 6: qué dice Microsoft Infobae",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0ZZVTVWYTdfcjZJYUhpT3RDZzM1WXdyU2Z4YnRvWnh1TlNGODZPMURRdlhKMGU2bGJYVHFCdTV0M18tRU51M0JqWUtTVFMxUEZYcDQ5Q29XUjhiSHB5UHNUUmZvS2JYT0FpU21Ha0JsYlppMDRHcEFoSXJpQl9yQld4VjF1ZjFHZ0lzM09nQjZMRGNKZm1yalFvLV83d3FQZ2U1QVVhNElCeEVwTUZVXzE3NXJZdDQtWFdR0gHWAUFVX3lxTE5KOGcxVHllVlNpWFhEQlB2TGxOT0lpaGFPWURxM2VwdUZYVnpqa0tpNDRpdEFzdE5XUmRPdDA5VUR6blZtZzE2bWk4MVBvX1J4NUEzS3dyMTZDbjEwMjRuckx2RDlBQjJocGVnVUJVS2luSE4xZlUyc3lwbTg3YjRROVg4cWhoRkNuWDJYaDRzaVR2TzNLTFBaUnZ5RmZvV2dSV3ZtOGI0NFUxaWtSTHhqeFY1NFNHWTNkODd4ajU5YWNUVWtxNHhfcFNLZGNEV1BSREw3V2c?oc=5",
-        "date": "2026-12-22T15:55:00+00:00",
-        "source": "Infobae"
-      },
       {
         "title": "¿Se cayó Xbox hoy, 22 de diciembre? Qué falla en Xbox Network, plataformas afectadas y qué hacer",
         "description": "¿Se cayó Xbox hoy, 22 de diciembre? Qué falla en Xbox Network, plataformas afectadas y qué hacer Clarin.com",
@@ -17,18 +10,18 @@
         "source": "Clarin.com"
       },
       {
+        "title": "\"Dejadme jugar a GTA 6, por favor\". Los servicios de XBOX han caído en medio mundo y hasta los juegos sin online lo están pasando mal",
+        "description": "\"Dejadme jugar a GTA 6, por favor\". Los servicios de XBOX han caído en medio mundo y hasta los juegos sin online lo están pasando mal 3DJuegos",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGJaZnVKWjNyREhhc0RqZzZ3cVJtQkpkNS0xc21ma0hiMWJVRHl1RUdzOEo3clBjclhPZUF6RmZVVHZOVTlkWFlnSG5iMWNvS3JUbmN6THRCaWlObGNSVkhYeC1jWDZfdHNfTGhHR1hWYTdlWU54Ym5XMnAtWWJ4QkxlUGJ3Yi1yblAtbnVHWUs4LTFBYmpPdmdSZGQ0Vm9xdlRIRGpudmFPb0JGQXQxU3MzajdiaVE5OHd5RUV4MHhHV1luU21YX3BEaDU1MWhmcE9ZVmZpbzBobDVIVTFDVXBDWVPSAeoBQVVfeXFMUHI2NDFnb0VkaVhmWXJhNVFhcFhRbnlfZjBKLWpjRWpOTGZYNnRYUjN2NUEyUm9sRFhsZE5idklrNW42RXZQQVN4RUk5T0ZUS3VJdlRQdGtPT1dfQVZKNGdWcWlDSFE2TVl4Mmt2WjZxWjZqcGlTYnV1TmFhZXVEelJmZWxjalpIWUZWeXNxejFwbkl1Z1NnVnNPS0FqYkZrdmU2QmtXRHUtSHV4QW9fY2paby1fVDRlMjlDOVFvRTMxMEljeVdvWGdTMzl1a2M4RjJzZmFLX3R2RjAteUktZW1Fbk1FbW5XWmpn?oc=5",
+        "date": "2026-12-22T12:41:00+00:00",
+        "source": "3DJuegos"
+      },
+      {
         "title": "No fuiste tu, fue XBOX: Microsoft confirmó la caída de XBOX Live, que vuelve a estar disponible para la mayoría de jugadores",
         "description": "No fuiste tu, fue XBOX: Microsoft confirmó la caída de XBOX Live, que vuelve a estar disponible para la mayoría de jugadores Vandal",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY3pLc0Z6ZHZxWjl3MDVzYzhzalpNUFFXc01lMnRJNlNpcThyY01hWlQ5cEFjN2p2U2Y0RThoNHFqSm9VQ1QxbGFTLWEzd1B3SmpxeUpGUlZPYzJnUnk1RXFlV0dFOE1PX2V5QnNucDA5MzFUUG1uZVNxRE0wellWUXdZOWlISmxYSjJicm5tVWo5RnRvbHNQdUxrOHlXZUtvRk82MEpPdEFoY0FNZV9PZEZDbVVpX0sxNlVZY0FQQWRUM3c2OEhPTmhoeXBzbmJiRWZNQ3NiNmNzTjc3MzZ5SGxaZDJqd9IB6wFBVV95cUxNTGNaSFZfM2VJLVctSGpqZUlyZGRseVVab0Mwdlg1c1RhX0NtOWd4bE9jNzkyM0loTGoyTlBuNlZ5SkxnMkdFQm9mMVRkdzgyNnRldkEyRWZMZFZZU21DTGJMUnhaVXFPNDNNZ1RSb1AxUldzN0ZmQ3oxV0ZJWkg0d2JKblZMQmhYSGN1TW00LTg2MHR6OEljNE9SV0hxOHYxckw0Q3ZRQ1ZTTzFyNHQ0SHNKbmpfUWc2WDVrbXhmSDhHbEc5OUxlaTZhTXVJM1hlNGpWdW1DNnkyWnE4Y1lUSV93MnZrNTN2YUpJ?oc=5",
         "date": "2026-12-22T16:30:14+00:00",
         "source": "Vandal"
-      },
-      {
-        "title": "El CEO de Microsoft, Satya Nadella, dijo que los ciberataques con inteligencia artificial agregaron un “impuesto permanente” a la economía - TN",
-        "description": "El CEO de Microsoft, Satya Nadella, dijo que los ciberataques con inteligencia artificial agregaron un “impuesto permanente” a la economía TN",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORFZCekRvejRmSklramtmOW9Nc3JaMHlrZnZxTC13c3paNUNoVklYOEtFQkJ0aU1mTmZtTVZEbEJXU0o0X3ZDTWcyZU5CNFdGNEllUFFGaWdhUUxJMDJoMGlmZzJwOXNydlNqQ0M4NTczaS16OTgyQmNRaTk5SEc4UWtzaVR3bDdtRnBLVDFLMDRweEltMk9wZFdadlNITjBxeEl4cFh4QTZvTS00LXN0TmZGTFBjWUg5NmJkbmNpamJhcVdvMk9pZzlzYlZtUWpFM2RxV0VjYXNySTRVRFdtYXh5Z2M1WTl0REgwXzIxZWhwT2dvZ3p1MkJn0gGOAkFVX3lxTFAyQkd6czVER194VDA3NGItRmpnbmpyMUVra2dlMDYwYUtGS3JILUxsQTQzWC04ZUJ0S1BWc0pETHRTalJHZ2F1MnRkcnMzT2VqbGhFRE1Jb0NCMm91cTIzMnFFSWFpZU1uLXZBNkhCTF8xMzR2bGp0NXhTWlBESF9LWjFwR21Wbkp0amcxMUtrRk56N3YzaGdFYTljSzN3RXFsS09fbDVZZXpZaFM0YzN3Y0xRVFJIVGJBYmdlcWJfVTVFRjdjNUliZWU4Vlo2aDZGSzM4VW1LWURHUjBPbzVRTTFTNU5VZ05GTVVnaVUzR25CdHRLbWhaRWpydjEteV94emEtTUlobVRvZklVdw?oc=5",
-        "date": "2026-12-22T13:16:04+00:00",
-        "source": "TN"
       },
       {
         "title": "Cómo no perder tus chats de Copilot: tienes hasta el 31 de diciembre para entrar a la nueva app",
@@ -45,6 +38,13 @@
         "source": "3DJuegos"
       },
       {
+        "title": "Memoria RAM en Windows 11, el recorte que llega en enero",
+        "description": "Memoria RAM en Windows 11, el recorte que llega en enero HD Tecnología",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhamRQNW9PSUkwS2ZZdnV3NUE4VEFmZ2pYSGJfSDBFT0dBVHpEcjBybGpQeWVJOEtTeDRBbnFxTFZKVy1jR29kblQ5TEVpOS1kb05MM2F6azYtSFZwSHlla0pMenlESDhtMWhiREhIUVFybDktSVHSAXtBVV95cUxPcGZ0ZEUwOEY2VEpVeHJURkdDX3pFYms2R3hNWVM3RDVWX3dOWVA5U1lTTjJCYVg2SDFxbzNGV2tqcVp5WU1VUUxydmxyRVp0Uk5XRXRINE9NajRNOV9OdElzSEJkM1RILXJiN000SWhoMXUxWF84M2luSms?oc=5",
+        "date": "2026-12-23T17:30:58+00:00",
+        "source": "HD Tecnología"
+      },
+      {
         "title": "Especial Microsoft: ¿Viene el rally de Navidad?",
         "description": "Especial Microsoft: ¿Viene el rally de Navidad? Investing.com España",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYndFQUN2VnVuOEhCQ01URnJ3UGZuUFgxX2QtX3h6dEFrU0VNbjR2OWRfWTZiME9xMjVHeFdXaU8zSnBNMDIwcHh0YmRMR0t4WlhrckpSQ3dWbmtKRWNyRklKYmdzcHBqUmVFNzBLeU9CSjVCY21qSFE3Ym5Ldl9XcUlxT25GbHpPVHR0c19XeklVUQ?oc=5",
@@ -54,13 +54,6 @@
     ],
     "Marketing": [
       {
-        "title": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\"",
-        "description": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\" MDZ Online",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUtuVm9peV94OGl1My1uT0x5cXZWaFNyejFTMi1mWExsa0JMSmhVRDFtb01DZXRfbzA1cmZQejZFTlJhemdVSVYyU2dQLTZ4Z0dlT2pzN1VPUXl5QS1FNGVjWjhNckpmeVI4OWxrQmdTM29FVTZQNGJaT3NudWNwWGhMMFRXbFB2QlB5OC1STWJUUThHclU5WGhHUU9OdVhDS2NDNHhOQWJmajFpQWZuZ1dQREhmNnItdlFuZ3pjZ1kzcUU5Wi1LazZIdXFJWGZhTF8tU0N2NDJLaGk3NzhtWA?oc=5",
-        "date": "2026-12-23T09:50:46+00:00",
-        "source": "MDZ Online"
-      },
-      {
         "title": "Jägermeister y Tombras ganan el Lápiz de Oro de Marketing Digital",
         "description": "Jägermeister y Tombras ganan el Lápiz de Oro de Marketing Digital DossierNet",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanJsTDZiVWw1Z1R6RU1oVXJVNjZhaDB3QUpnNkl6Y0ZpMVc1S0JlMS1YZXZMUDY5dmJiUHFmMFBiWTRhNkNHNWVqMkRycjVSMXp5SDNRNXpCTk9DclJkZ3AyXzZzY2ZrOWFibkVMN0k3T190amJiaFRyaVd5Mk5MSnVPekVMN2FsWFN2MjdtNUd6cEttb3Y3NGZCa3BXQW9XSWlQZWJCY05JbENLeGhFWmtHSlV1S1E?oc=5",
@@ -68,18 +61,18 @@
         "source": "DossierNet"
       },
       {
-        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
-        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
-        "date": "2026-12-22T23:36:42+00:00",
-        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
+        "title": "¿Querés hacer crecer tu emprendimiento? Hay una capacitación gratuita para este verano",
+        "description": "¿Querés hacer crecer tu emprendimiento? Hay una capacitación gratuita para este verano La Gaceta",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblV2S3FPdXJ0VmR0cHBGZmppN1ZuZ003X1Y3VkxfWUVOV0M3dFJxNlJkeFVrb2F1UjI2YzdYUmNwQ2xJUFJSV3JjUDcydFY3MDBRQXhSZmM2VXc4dWlGN0ZqaldZbFliU1JuRVhRbnQ3TEhnY3ZBYjJ0QXQ1LUZrblhRNTJnOGtMZXFhb2dpcTNjbFJ1dXhPMFpxLTNucTRFajF5WHRiODF3cFFzdi1kb0N5ZnM5Zk45OEl6SjVvWldCZlVIMkxpbXlvNVlwbXNR0gHWAUFVX3lxTE1XSjh0cVozWldNcUYtWEI4azRLa2VQZE1ZaGw0N2VJcW9UcDZfOGx1Z1Z0TThFMk1vWVNXZG5lTkRDcWtPMTBvMmpvZU8zVzhGeWJNZ3d3QnBGTzNVbGoxd1NPTUZZLUExN0NSd00xWGJpa3FNcTVWYVZDeUd4VFBtQ292aDBJd0NFbS1ocFNZWm41S3FPXzVhSXItNHhnUlFpT2g0UGJDNDdWYnRrbjBkcHhJLTNRQkdBc09hbXppeDFGZWZiMENtY2xkc1Awamx6d2tHemc?oc=5",
+        "date": "2026-12-23T17:24:22+00:00",
+        "source": "La Gaceta"
       },
       {
-        "title": "Google Cloud y NowVertical apuntan al fraude invisible de la banca latinoamericana con IA",
-        "description": "Google Cloud y NowVertical apuntan al fraude invisible de la banca latinoamericana con IA News America Digital",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbWgyVHpEdTN3M2ZWb0F1WmJkSTBld2xzamstbWI5TVpvQmdBN0NPdHMwTlRpZVlWU3hXS1lYUktrekpmTHEtQXpuY0d2c2xtM2QzNl9Vam9rT0M0MTMwbGdKMm4zNnZLbVVIcHg1cjNXcC1tSmRDdXhzczA2QlZoM0FJMVJab1kxbTZMMUNMRnBsUnpaeFM3enlZa21zM2JLUHJXOTVkai1IbWJyUnlfTk02ZFgyQ1hlZ2p6RHpvLVFNRDFUSEVvbjJ3SkNkM2tVblJ2bTRodWVsb3M?oc=5",
-        "date": "2026-12-23T12:47:28+00:00",
-        "source": "News America Digital"
+        "title": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\"",
+        "description": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\" MDZ Online",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUtuVm9peV94OGl1My1uT0x5cXZWaFNyejFTMi1mWExsa0JMSmhVRDFtb01DZXRfbzA1cmZQejZFTlJhemdVSVYyU2dQLTZ4Z0dlT2pzN1VPUXl5QS1FNGVjWjhNckpmeVI4OWxrQmdTM29FVTZQNGJaT3NudWNwWGhMMFRXbFB2QlB5OC1STWJUUThHclU5WGhHUU9OdVhDS2NDNHhOQWJmajFpQWZuZ1dQREhmNnItdlFuZ3pjZ1kzcUU5Wi1LazZIdXFJWGZhTF8tU0N2NDJLaGk3NzhtWA?oc=5",
+        "date": "2026-12-23T09:50:46+00:00",
+        "source": "MDZ Online"
       },
       {
         "title": "Cómo la inteligencia artificial está cambiando las reglas del marketing digital en Colombia",
@@ -87,6 +80,13 @@
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRlFDWDg0dnNqTGhjWEtlX3Y2R0ZkREl0RXJHb0lnLWljOXV0aEN4OEJURWFDZjRBalZqOXdtTklLN0RjdjZnZFVrTGgyS1hjR1V3ZnVYc0x5eE1VSklMM3hVaDh2aG5MbkZZS21hYnlJRlRYbEdXb2FxVzh6THk0SHh1eEdmbVh2X2VtRUpWSmdMbGtnWlYtdGdscUtJby1sYkgxVS1vVlZRanVXYXVNbXEwSUtQdWhnODQweHVoMHVRNnZVTHlNTmYtS2lWLWJZMDZTVzdPbFVDanc?oc=5",
         "date": "2026-12-21T15:53:52+00:00",
         "source": "ITSitio"
+      },
+      {
+        "title": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027",
+        "description": "Las marcas ya no quieren solo clics: así cambiará la publicidad digital en 2027 Emprendedor | El medio líder de Emprendimiento y Negocios",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QVNjbWlpQm92OEgtN1dYN3RSN2tlaHFmTGVOOGhoeWVINFU3MkMxeHVLNUlaNHc1OGFFSjd1QTFHZldjdFNoQnhNYTFvcW9kWVhOeDM4UlpBSERMRU1YTTJJMnFDckctNlYtYVZWMnkwV0U0bFNFaUxOVlbSAYIBQVVfeXFMUC1STXlCSTNqU1hUUGF0bTF2WUJPaTNTMWJpT3NQcFYzOHV5aTJNb1JRVWRaQWttV1RBcUFkeFV5MzJNMzRGeXdJSmpyUEVrMmpES2poRjVvZTFMWGRpaG9SbEFCR2M5ZndlUWRscXdUXzBwQmIwTW81Z1ZXWGZDR3EyZw?oc=5",
+        "date": "2026-12-22T23:36:42+00:00",
+        "source": "Emprendedor | El medio líder de Emprendimiento y Negocios"
       },
       {
         "title": "Cómo son los cursos online gratis en IA Generativa y Marketing Digital del Gobierno",
@@ -105,18 +105,18 @@
     ],
     "IA": [
       {
-        "title": "Una mujer denunció a Google porque la Inteligencia Artificial le aconsejó a su hija menor irse de la casa",
-        "description": "Una mujer denunció a Google porque la Inteligencia Artificial le aconsejó a su hija menor irse de la casa Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeFo0U3VYZ25CcktrSkVxY3pCeEJLWWZGR3VEbHNhblR2blZZZmotS0loYWxzUnBydHJzeW5TbEdGQzItM3ZsdUstNEdLTnI4UWJqR3pGT1JNcGxXeURoX3ZjS2IwN2JiM0dEeFlGeC0yalZJUnlPSVdIdE5aemtpMnRvd1M3MGdJcnlYSU1YaDVqbGJVNmFlNFBlRmdCX0RhN0RROEUyWWpYNWZ6bEJNU3lIVzFmbXMzVGRyYTcwUjdhTy1Gb1B6clh0ajEwNFAyVkxzWDFKWDdweHJCc3E4ZHNR0gHnAUFVX3lxTE9hbzQ5bTQzWmpZRi1VMTBBN0g5dlRhR0ItZ3VBVk4yMTJTNVI1cUZYM2RKUXpRLTJkdlBoOENWWUtEVXJmX0dTeC1qY2RjbllTV2dqNjNaSUlnUGNtT0V2RVo3a1BGVHlaS3NQWWRRdGlsUXh0U2U0b2VtTksxczB6WU1uOE1BUmptbUIwd21OZzFRRDR5VFdOWHd3eFRCUm5TVzJFRnlqRm10UjJmS3dLWWEzaWdiblE2QlNqYWN5NEVjWEg0TTdaZXZCVUE0MFkzNWx0WkdWTnhkdEdBWkhmY2VhZmxtZw?oc=5",
-        "date": "2026-12-21T19:45:00+00:00",
-        "source": "Lmneuquen.com"
-      },
-      {
         "title": "Se revela que la biopic de Michael utilizó Inteligencia Artificial",
         "description": "Se revela que la biopic de Michael utilizó Inteligencia Artificial QueVer",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUdzWFh3UGFIRUo2dENaeVBwVUtlUnZMZ3NtY1BRdVdfZmRVLWRJNU5SQWE3aFp3OXNkS2QwTVppNnpMWUJzaXN0UzlaOEdzMmZBUENWbVBBN2hBY0k5RzdvOHZvYVdJaTRDQkRGTnpTa3luN0lkWWEwR011YTZQRHdfTXY1ekNiQ2NueGc3NE1kYUozTUZaT3dnM0ZwVFhYLWo4c0EzOUhNTjJYUWhmZzJMRjdkQU5TNVE?oc=5",
         "date": "2026-12-23T01:22:00+00:00",
         "source": "QueVer"
+      },
+      {
+        "title": "Ingeniería. Cómo integrar inteligencia artificial en proyectos reales sin gastar de más",
+        "description": "Ingeniería. Cómo integrar inteligencia artificial en proyectos reales sin gastar de más La Voz del Interior",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcU42OGQ3ZHFHRjQ5WDlabS1pSUhfdEpJZV9WUS14STEtbW1zUEMwT3BIdnY3ZXRLc2p4Tk9razlRLWNkX3ZxbGlISkVXV205MnNaR0ZXTlNMdE12bjZPaUVTSHhRTHFIcEhIUFV6NzdvYWYzY0VtOGlRcHBWY2lKdl9YcmwtZnZseUJ3a1hhNHFzYl9RUG1LRW5vS2FkX1Z3aEhrM0haaTRaZXRWbG5MclJ0WUNCbmVlWEdaeDNn?oc=5",
+        "date": "2026-12-23T18:59:55+00:00",
+        "source": "La Voz del Interior"
       },
       {
         "title": "“¿Dónde queda mi trabajo?”: Fredi Vivas advirtió sobre el impacto de la IA en el mundo laboral y las habilidades que serán necesarias",
@@ -126,18 +126,18 @@
         "source": "Infobae"
       },
       {
-        "title": "Inteligencia Artificial, el personaje del año",
-        "description": "Inteligencia Artificial, el personaje del año Revista Noticias",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1BueGdpaDJPd2E4NjRvem02Rzh1QnJ1RzhmZjdISU5yUkNsZEEyd3ZLMFIzaGFuRHNHZ3k1ZjlwNmhNY3hhMVFOOHIxNmlSaWlKRnAtOUFnQU1jTWUyTFo5a2prRzlCMWRydTNORkVDSzhOWFcwMHdjaWZnRC1xc2FJMkthN3FsS0VzekNIZ2sxZlZUZDFKRTB6ang?oc=5",
-        "date": "2026-12-23T12:49:00+00:00",
-        "source": "Revista Noticias"
+        "title": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
+        "description": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkFmcFFtSjhTdW55T1h1Q09KMVY2dnVLQTVHQkViV3dTV0VrMTR0Zzh5ZlZ3Vlppcm82bWV1MFV1UGFLTmRBVTloY3ZWZFg1TjBvY2tDR2RXY1JpUGdFN1pjdDFubnNQMFg1WTc1RWVlR3RCU1lnMWZuY2FMWFFBeWwta2ZCb21DbC1qYTNuZGliMWE0Y1VXRlc3YXB3LUt2OW1ZdXItUjZmbzA1VUZFc0FsSzQtSVFZZUwwcFB1M2hwbW5wVUHSAdoBQVVfeXFMTm9RVUFQeWlPOVJTM0xzU0w2UmdhOFZ1MzljX25EZ01iY1dTU0gyYjQxaWlTNDFpN3VWME9pT05CSE43UkozN0V0blFRRi1GbUVpaWNpTFdNOEpvdzBHUXktOWNYMk1CNC1GMDZmYTIzeUFJS0hMamZ2bno4ZWZDVXFiTXEzSWVDWVdsZHl0S1Vwa3N4dVMtVjk3VW9xTFZJUmNwUjBoeUpkZzRKOFRNay1Wblc5Y0N0T2g1SUpGdFVRbDA1RXRCNmRhN0JOUzBKZzltWWphN2YwNGc?oc=5",
+        "date": "2026-12-23T04:30:01+00:00",
+        "source": "EL PAÍS"
       },
       {
-        "title": "Expertos explican cómo proteger los dispositivos de ciberataques y hackeos en la era de la inteligencia artificial",
-        "description": "Expertos explican cómo proteger los dispositivos de ciberataques y hackeos en la era de la inteligencia artificial La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0lFSlhSdGRJb1JWbWl2WXliVEgwekVSRHN6eVZ4OE1ZejVaQUpQdmpJSG4zT2VNOWJuRmtHeURaNEdIVExxOG5Lc3dGQkNCWU9YVjQzY1V2TDBNVF9XVnU2MHlSY21LN3F5bUJNbWd6MGx2VUxUNW9YdGk0SFBlZ2NnT2RMSzhia3VacHd5cE1nWVZ6SmhEX2s2aHJKNERlQ1BRY0o5QThJUHFKTXA2dG1TV3lRYjlpbG05N3BoekQ0cmRIWEdHbWRCM2tsdEtFRFRpTEVUTzRBUQ?oc=5",
-        "date": "2026-12-22T16:11:00+00:00",
-        "source": "La Nación"
+        "title": "Inteligencia Artificial, el personaje del año",
+        "description": "Inteligencia Artificial, el personaje del año Revista Noticias",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEM1QThFNDNiNmJTeG1qaWdEeDNZeGpCUC1lTjNtNGlHdUktYUNhQ3hXRnh2elUycjBlRFNhTmNqVUtoVWJpdXRhRnN0STNFZ3psTnN4RW9EVEdaVEk3MWJLSjdDUXpnaEo4eDhmVkdPNGJfMmFMVk1UeVgxZmtldno1YWpwR1JPSHo1cFB6TkRFYzNrcnFJZA?oc=5",
+        "date": "2026-12-23T12:49:00+00:00",
+        "source": "Revista Noticias"
       },
       {
         "title": "Minería entregó certificados de formación en Inteligencia Artificial",
@@ -156,25 +156,46 @@
     ],
     "Vaca Muerta": [
       {
-        "title": "Vaca Muerta: YPF se muda en julio a la nueva Torre Aura de Neuquén y pone en venta los edificios históricos",
-        "description": "Vaca Muerta: YPF se muda en julio a la nueva Torre Aura de Neuquén y pone en venta los edificios históricos Diario Río Negro YPF y sus socios pidieron ingresar al RIGI con una inversión de US$23.068 millones en Vaca Muerta TN YPF proyecta desarrollar otros 600 pozos para ampliar…",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmk0WUN5M3NmQkNvTURuUEN1aFNsOWNYbTlzTURTT3IzX3ZNSUVfZVN2Mnl0YVRXakRwTTZzQzB1X2Q4ZjBDMkk5LVdvWWtEZXZMUXdBcjhwbmhBUTZpcVFkbGRKWWJ1RHptZFo2RzVxbUJ6OWNTQ2paS191dTBUR1RUSThQM252d2NZeUdjdkh6WER5c2ttcjhlVy12c3lhaFhRdmlPVUxOdkZ3MjBmNjl4VzhNMllkd3RPRXpHc0lqeFVOWVVNSnFzWnVlY2hLOEZfaW96eDdBOEHSAeMBQVVfeXFMTUJRWWE2WEZ4d2g1dUcxNFVzM3hNQWFHTzFLZkZjY3pRd0NEbnhKdTM1Z3RfX01sekpVQWRZYUJmNHJpWk54YWZuMzZqbWJWS2RBR3I1VDJUc3EzbWhFcmd2TUpQb0tuamVvUl9NcTN4eHh2ckZYSk1OSGJWS1JEdTVydkNpRjJwOUtma3BnSzVDQ0ZkcEZEZlVRZnplZVRSaVc2ZU83VVMtdGlZQWZtY0QwODRPWjExQkl6RHZxUjZxZDRFU3BiOXl4YWF4S2lMaG9qTUNLSEpqTHFQbkp6N09CTzA?oc=5",
-        "date": "2026-12-23T13:00:00+00:00",
+        "title": "BigSur Energy construye un data center de 20 MW en Vaca Muerta",
+        "description": "BigSur Energy construye un data center de 20 MW en Vaca Muerta econojournal.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMG5vU2tNOFNSY2h5X2pwUnczUHh4NkdjaHZVdzBrWjJMVjZSOXE3OGRBU0Qzdmg4OERVaFZyS0NNQm9TdmdBczdXMDB5UHRLekt2RFpJOFhMQU9qYm1WdnVJWms3MFNwaURicXk0VDBsWS15Q2FJRnNTT2k3dlRadWg5ckFBd280NXIyR01na08xTy11eTRfRnZCSWVtWmg1?oc=5",
+        "date": "2026-12-23T13:13:00+00:00",
+        "source": "econojournal.com.ar"
+      },
+      {
+        "title": "YPF conectó el oleoducto Vaca Muerta Centro con VMOS y ya prepara el llenado para exportar",
+        "description": "YPF conectó el oleoducto Vaca Muerta Centro con VMOS y ya prepara el llenado para exportar Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSjhCUDNsY19KWHc5M0VsYVFTQTBEejNteE40QVRlZktDdTVXaE1hM2E5enhxclYtRXZUdHFZX084aVE1OHlYeHVQNEpOZkpqd0NwcHBXMVk2cTlQU1JBMklSbnNDZjZDaUNnY1BEVVpwYUVJTWx6RHd0TDVZem1taUJGcE1HOVFHQUg4U3FPbTlOTGpQRUlldFJnMUNKRjdnWmRrTUhfTnVtejZLRWtnU2E5VEpwNUp0NnhnYVgyNFFNWlIx0gHKAUFVX3lxTE1PeXJzU1VIWjRtVnNsVEM1Mlh5S0tpMGF2VFFsQ2h0UmxfeHRQOVZwS2dONVZTSzBWNzlfZFN1QUMxdnBEMUpEV1VxXzBUQndRSWxOVGluXzV3TjBWWmJOclY3eDIzNmVJcXk0SUx6VHVRd2VNVmlXRG16T0F3V25tNERkNkRHbEgxMUhYZE5OMDdQS2dIaEltVURkdjBkaXY3bUtYVHo1ZUFOZzZjQ2FCOHRVZkpVbnpJZ0swM0NzSXpxQVprU3RWb1E?oc=5",
+        "date": "2026-12-22T18:06:16+00:00",
+        "source": "Lmneuquen.com"
+      },
+      {
+        "title": "Un mes para llenarlo y 1,2 millones de barriles: empieza la cuenta regresiva para el oleoducto más esperado de Vaca Muerta",
+        "description": "Un mes para llenarlo y 1,2 millones de barriles: empieza la cuenta regresiva para el oleoducto más esperado de Vaca Muerta La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSjVGUHkxRXduOWdKck1JNjdzVG9zcVhYa0ItTkU2UTl1ZXp3R1FkR1M4NVJWelc2TkcySE9sUkRYcE1aMHRmY0NWeVhfTkJTeHI3eFQzUDJvWEtSdkdidTZCSTJnLWhrOVVJbXJpZmZMMjdEZlJqR0k1VFBPbTlGb1VHUlh4Ym4wb3BuMVJ0TUk2Z1p4RlFYX3A1cW55QWQ0bnVnZURBNzhwdnZYekVBbWZURFhNX1ROWW1WeXVVQUdGZHdkZWdGX09FeWdBMnZCay1Na2ZEQ1hIS1NjbG9B?oc=5",
+        "date": "2026-12-22T18:42:00+00:00",
+        "source": "La Nación"
+      },
+      {
+        "title": "YPF conectó el oleoducto Vaca Muerta Centro al VMOS y prepara el llenado para 2027",
+        "description": "YPF conectó el oleoducto Vaca Muerta Centro al VMOS y prepara el llenado para 2027 Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHFDb2ZJTndkYUhEOExCUmRxLXUtdGtUaWVmSko0S0tINDRCa3RJOElsS0NPQTlNdnktQnlRaXBPY2IxQS1vMmxxZFBVY3ZTYkd0TDVXdVhELUpuNXlQX0dsdzdEZS1wWXU5VF95ZmxQOGlLRkRDRk9RUlM0SnhNLUJKUU5TT1JqTEdGdGh1T0QwdkVNSVZRWU1Oc296ZlJfR1lPQjR1U2RSRFVTRVZxc3JpWTVBRkJUZG5seXRiUXBZWnJ5N3fSAc4BQVVfeXFMT2dBcWdvWHVHSFJia2tpZFpBRGVlU3g2cFNDcU85VU5pVVlMLTRQUWtxalNzMzVIeTJEZzloTWs1U092ZllSbWY5MUdvYXpBUDZnSWxIZGIzV05MeWpfdE5mNjAzMGR2WWtmc2pYRC01N1J4Z2lpVktSckdIUGZXVmFQeGRjU1Rhd3BiaGZOR1I4RTNfS1NUODIyaXZuV0NGdVRVOXBvQUJLb21ZQTM1QWlpNkVWQ1FPSzRvSEpsX2EwbElzeUptYWdESDdnYVE?oc=5",
+        "date": "2026-12-22T15:22:27+00:00",
         "source": "Diario Río Negro"
       },
       {
-        "title": "El Gobierno aprobó otro RIGI en Vaca Muerta por USD 1.068 millones",
-        "description": "El Gobierno aprobó otro RIGI en Vaca Muerta por USD 1.068 millones Perfil",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3lpaTR1cnk4djBoekZBV2hSbWwyTjJMUXMzWXNPaVYtZWFzOFRndlVmSXl2d1dsQ2YwTjlKdk9GQ0VidVJpWWxhQlJvQlROYmhXRXE4WkR2b1VDeU93Mm1RQmZLUVV1cEdjdW9vVWFYZWVDd1lOalFvVk1IdjVVSFhUdHVQSXd0YUQyQ0lmSlpyMGNxOE1rY2JpMW5BN0tGRXJRTXlXMTQ1blRyck5rVw?oc=5",
-        "date": "2026-12-23T12:52:11+00:00",
-        "source": "Perfil"
+        "title": "Los números de Sturzenegger: el Gobierno calcula que la nueva ley de cabotaje ahorrará u$s 190 millones en el transporte de arena a Vaca Muerta",
+        "description": "Los números de Sturzenegger: el Gobierno calcula que la nueva ley de cabotaje ahorrará u$s 190 millones en el transporte de arena a Vaca Muerta Shale24",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSkMzWTYybUVlUWtFR1BrODNad2o2Z0d4MnBCOTlRTlpRTTVfZHd0Q19FbUNtc01TZnRDMF9IWGhhdnA0MWFpZDNtVkt6cVhPaWd0YjRKYmtDRmpLUjFOa1ljZ1FyenhORVVyZE9qLXYwQkFuRnFUR2NMT3B3WXJPbWFfX1ppY0VmYnBISWpJZDB4R3h1My1VWGNHbVdDam1oUHM2MG0yaXc3XzFZTEl3eVZMRTRpYk9ndy1JemFnUUhEMVlZWklrZ1RjVmxmRGxwT2hOOHM4MVBGREZiN0ZFRkxZZDJVVTjSAewBQVVfeXFMT1kyWmRaTThCVFVvZ25ZanZtRVMxT2kyMUJ6Vi04Vms2cmJvcDg5X25RUkhWRFhES1VhT1VSRlhMTUR4RTBNSEpRMTdzR2JzTDZDQ0NvdHAzNkNjSm1Kd3BOMFJldWpSOXNZYy1GS0hTbTNSOW1oQUhaWEF6UkJVNlduMEpQNWhxbjlwUFh4ajV0bHB6UHdVdVRNMXRtdnZ1cnFVVVhIN2VGektxaG1DVGRoSm1lSmtQR3pQaUNCZjk0MWVfaTNhVk9ibGhkX0RpeW9ldUJkdVZVdGt6NXhwUlRlZ0tDeUlOdi02dE0?oc=5",
+        "date": "2026-12-23T19:32:00+00:00",
+        "source": "Shale24"
       },
       {
-        "title": "GeoPark entra al RIGI con 52 pozos en Vaca Muerta, una planta central y salida a cuatro ductos troncales",
-        "description": "GeoPark entra al RIGI con 52 pozos en Vaca Muerta, una planta central y salida a cuatro ductos troncales Shale24",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLU9mRFh1OU9DcFVYNG8zby1WdjJtak1NRlZHMUtCemxIenhZWGpGcHp1NjQ4SnRYbUtSZ3hTcEE1Zjd2WXdMbUNMdEpHckgtQzdBRDBoOTRqRlZVd0dYY1hDYzBpN1V3cXJpMmtPcEN4NTlaOVFVd19MMnNSRTQ0NFRyWHBnZzZjOEVFV2pqNllTaEFRTEY2VlhDbU1kM25ob2FWYWhqNXh2OVVxRkRYeXVPTVJIQXRlUXJJenZGcmxsT0hxdGfSAcsBQVVfeXFMUEd1TUtpWmMyZTFyZUcyMTVMelVIaDJBaFdTd3o4YmhNVzJ1cy10ODdodDRJM2JxZlJaUTlmZDMwNElLR3Y0Y19Rc3FlanVPUjhmaEFnOFB0a09pOWFLbnB1X0xBbFRienU0T0h3RW5wTXRaMjdJWTA5UlZlNmtkZDBsWURNZWUxRHpzaTQ4bm11dENBODVLZTlTbjZLUlF3SEJRcjNVQldtQVVCZzlacWwtQ3lTOEdxRGg4STRhLUU2VXVTd2pKNF9FS1U?oc=5",
-        "date": "2026-12-23T12:29:00+00:00",
-        "source": "Shale24"
+        "title": "GeoPark ingresa al RIGI y destinará a Vaca Muerta más de la mitad de sus inversiones en 2027",
+        "description": "GeoPark ingresa al RIGI y destinará a Vaca Muerta más de la mitad de sus inversiones en 2027 Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWNEOXhONzNuNVpJWURMWHNyTGhKbWo4ak0wUjJ0VGc5NU4yUmNOdi0xaWVnUVhPdjRiZW1ZamFqeTJUN0JrSW9hckRRY3I4N2tVZXhoNlgxRzJWMkZ1aHoyM1lWN2ZFeUJja3M2azQ4aEpVeEYxVjdUb01ZN01OYnlMQms5c2ZsY0lYaFdEX28wbUxoeEhsNDRqTDlkRTAxNmhicWg4U2VKdHBNbm11Zm9ZWkw1OUVJYjVzbUtYamlqQdIBxwFBVV95cUxPQ3hvU1d6VFUzNkRuajByLVJaZkU3NkNNRDhEYklhNTJHLWVCbGs0Z20xZ1V6emJyUUc0U0paN3JncmNZV2NNR3RzZFl2c3R2MUtXU1lhRTlWZndSQ20yM3g4NnBOeUFYTnVlTFQ0MjJYMjFBMmFGSW9RVTg4MEE5bFBxUHlxRW04Z0tzSUNXUWNUSThJSGZOT05zbEg2UElXR0VnRDNHcVdESkR6cnhyS3ljSG1lUm1qRldZMUl6cElPeHIyZGhN?oc=5",
+        "date": "2026-12-23T14:35:20+00:00",
+        "source": "Clarin.com"
       },
       {
         "title": "El Gobierno formalizó el RIGI de GeoPark: los detalles del proyecto de u$s1.068 millones en Vaca Muerta",
@@ -182,27 +203,6 @@
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZW1EcmJoMWJEYS1YNHhBSGRqNGpRTnJFaVRNbVRka1h0UEJmdE02NVZVTjhuejQtQnZpUHFkdmdOQnR4bjBpYmFoWVZySGhDZ3FwOFhpMkpFd0FIVG5UdEZnS192UDJ2dDY3VzNwRlFKV0VMVlBJSWNkVFQ4NVZ0UlJqZkU3QjlEd2loQ2Y4QS13ZkQ0Znp4X09BMnpnRmtlMFA2VF90UlE0akNlM0dJX256VUkwekRKM205eDBXSzdBY010aXBqQXZHdlDSAdIBQVVfeXFMT0tnWTNMWG1JT2lPVWEtWVNHNHdkdXlLT0NEc3BreHlTbS1fdm93bXVjU2xQVmtyT0pVVjFoSnpwLVlHcVdaXzZKS0Z0SC02UnNoYmxQbUlmMENtTF9yX0x3UmdNZHVaMG4zMXJIbE1qbjFTb0RBTXlmcnZSZG9OQWxCUGpkNm8tRHZUT1pob195dHF5ZkZHbzBmakppaWNFeUtkaHB3S0FhMFJ5WS1WWldsMTJCb3pzbDhYcWs2RzMxanZpMDJxN1Y5YUdZaTVGWTZB?oc=5",
         "date": "2026-12-23T13:06:00+00:00",
         "source": "Ambito"
-      },
-      {
-        "title": "Los \"hoteles\" en Vaca Muerta y la Cordillera: cómo es la alimentación y limpieza para los trabajadores de los proyectos",
-        "description": "Los \"hoteles\" en Vaca Muerta y la Cordillera: cómo es la alimentación y limpieza para los trabajadores de los proyectos Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYjRBMVFqWXlCTUgtaE1KZHkyd1FzOXdCbjgwaVZKYXN6dFpyeEhoREJDaUNXUUJZSFhFaTBjdGpMbF9iT3ZUNEU1LWZhYXB2YmROTUlPcFRrc2hrWkdOTmNXRE5QbVQzMEEwOTBFUU0ydENfYXpOSUo0TldUOXlQZDJUMmVEVlNraWlfc1V2NEt1UlV2N2pUTGZ0Qm1Zb1N5R2ZTZ19BRzJvelpacTY4SFpCSUU4bEVSVzJVU2lJdXBCcWNhd3gyT3pjc0NGc1XSAdQBQVVfeXFMTXN5Y0llRTBTczZhSnZzbGlyQy1tWWVmWTZNeUVxR0dKZTk2amItdmN2ZGdOWGNmRk5fZTNCdE5KNWhzQjl5N2tOVGRkTHpmNkhfcER4bkdGclc0RW0wa3h5MDdZMTlxbGpNdTFCWEJBOWhYSnRraXVKTHFVWEkzQnlnTkg3NktKSFdocVFJbjhoUWlzczFaeDlobWluRUVjdV91RzNxWDNKQWRkbEFJWGN0UUx3UGtPTC1GamtMYmhpU1ZsZ3g1ZklHRk8yNF9vb3I1c1g?oc=5",
-        "date": "2026-12-22T12:12:22+00:00",
-        "source": "Clarin.com"
-      },
-      {
-        "title": "Qué lugar ocupa la Argentina en el ranking petrolero global tras alcanzar el millón de barriles diarios de producción",
-        "description": "Qué lugar ocupa la Argentina en el ranking petrolero global tras alcanzar el millón de barriles diarios de producción Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWThUTXB5NTJJMVpBekxOQU5ydjFsZm1EX3cySDZiQW1FWWFlSGhmdldnbFdZYmY1bmdrcGFLQ0dDTWJSMzM2LUlTNlNRNFpQVS1nZnQ2dTVGbkFTLWZqVjlZS1VLc0hnc0FmeklIa0xabGJFMm1lN2NkNmV6T283d1R1MW9qX1h6MkE4M2ZNblhrbEVTei1KaUZ2R2JZdXplX1AzR1JtMVAtUG13c1FKR0dIdFJid1FKWjlLUzgwVG11T01JaFJxdnpUU1drOUhUOEZDbXZqY2h3SmhRUUtiVVBaS1dpc19IM1J6LVFBUE8zZldk0gGPAkFVX3lxTE03U3VlVW0yZGFmb0tQWEtzNC1zb1BOSlYwZTZiWUlkTHd4X0Qya2lvVzdmV3Y1UzZ2UUpjREx4MjRmQXJzN19BYl81UnFPMWYyQjBsb1Z2WFpYYUo0ZEIxUkZKWG5BbEtQY0J4anhjbDdfSkkyQ2wzTXQyV2VFbGxLbXE5V0xBU1hjSU9DaVVGT0lpZmdWR2dGTUVZZ3F6cktJYmkyZ0tVamlUQWp0c1RUMHVRRTZSMFlwcXdRRVZaeG9UX0JOeVdlR05VdV9ETHB5R25FLU10anFBWjY2YWV5VUQwRXVvNzdLQVlLelJNcXotbHhBSVI4eHNRV1Y2WWxkUUM1Vy1YZzZLbWwyZDA?oc=5",
-        "date": "2026-12-21T12:37:00+00:00",
-        "source": "Infobae"
-      },
-      {
-        "title": "Vaca muerta: Aprobaron un nuevo RIGI por US$1.068 millones",
-        "description": "Vaca muerta: Aprobaron un nuevo RIGI por US$1.068 millones Radio Nacional Rock",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGVGV0o1OGFOMFJZU1U0NUN2cDc0b3l2a3k4dmd0Nm1vUGM0OHZmT1piV2pVbGo5LW1ka2VuRHo5bzRMbG91Vk1NZUEwVjhPREVtdzVOYTN1UzFSYXNTc3UwTVR4c1FPdVFwZWEyZDNOLXVpbWx5LUNRV2NkLUpJUnV5ZVVUWE1TaHlmOEMxRUJDSzBi?oc=5",
-        "date": "2026-12-23T13:39:56+00:00",
-        "source": "Radio Nacional Rock"
       }
     ]
   }
