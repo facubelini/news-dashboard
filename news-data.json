@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-24T08:10:00Z",
+  "updated_at": "2026-12-24T16:02:56Z",
   "categories": {
     "Microsoft": [
+      {
+        "title": "Microsoft publicó las mediciones de su qubit topológico y varios físicos dudan de que funcione como dice",
+        "description": "Microsoft publicó las mediciones de su qubit topológico y varios físicos dudan de que funcione como dice Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY050WkpnUnJQblNoaU83d3VWSnU4MFZCTFUtN1pkSFYwZ1dzV0w0UTdOSGlrMjRTQ2hPSlVpT3AzcjJsSVZDX21vQU1Jc3JlMWVBQTFLeTNGQVBXT3E3WWVHTzJUd1RNbWJ4aWdtZDdyLTdFQXNqWUowX2dUdUp0WUFHM1JIeTVsSzg3cmZlSWZvcjVLOW5EekF2amlMWmk4NklmQ3hQcGFKNmdkZExDRXdIODFBc2lXT3dCWEx6UTJlMHhCWmdETC1LN2lHSlNJb0NTR1l6MnpnZ3d4ak5B0gH6AUFVX3lxTE9uR01QVkNYZE5wMFdsNTNyS3hua3R1Z3pGY08xal85aWdBMHpzRlpKWk5qUWQyRGRoYmozeW5IRHBfRVZBeU9YT0FaU04yRndzTzNrcjhLb3BFM1NJS2dNekdXVGFsY1oxUEV4cE5IU3FHZl9nSVF6TXdOTTR1WFNBNGRGUlRrM05pdDhtVWRWU2J0alg2VElPamxkemI4MkkyaDFVUEZPNHlTTXFfaFo1UV9fcmFUSVh2MFVRckZhMFBPNWVFbzlWN0VzNEVPYzlLbEFzUUpBZ1VoZ0FvSzJaU2R2RERHOE93X1FBRFF1ZmNjTFo5SDM5Y3c?oc=5",
+        "date": "2026-12-24T11:14:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "¿Se cayó Xbox hoy, 22 de diciembre? Qué falla en Xbox Network, plataformas afectadas y qué hacer",
+        "description": "¿Se cayó Xbox hoy, 22 de diciembre? Qué falla en Xbox Network, plataformas afectadas y qué hacer Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjNzUWJRWUFxUHI5bExGQnJPMzBTTzBZd2lWdV9ZaUFRaHU3RlExa3gzTm5qNTUwVV9MZ0RORVJoOWZETlVYaUw4NS0wZXFyRWc5ZlQtOHJkU0tLaUppQWpNQUFrVnV1ckY3MUVtQ1hwdW8wQWJfU2R4VzFpUnZLczg1bHJXbXhyNjRzWDlJZVUxUGg3S2kwdmEyZTlWc1Vxb25IYjQ5bjRyalZCcjBUTGgwYm1XV1d4WmpncWkxcHdld2lXZm9lbdIBzgFBVV95cUxNakpzb05IdjF3Z3NLdmV5bVA1dVhsWXh0MEtNVTF1aUt6WXRGN0FmLXp2TUlPR2dra2g5bUtaMHc5ODI5Z09FWThEMmJ5UldRYndOdklCQjVJT2NTRmRDTWNIZGhWS2l6R1hyYUY1bHN0Z21PeU9kZTZqZjhmSVJRUXg0VE9YT3FpeFBpNklCc0hVbXVWNGdYM3NadjJEX1BTLTlQNnZqZThJdTk5NDZERG4wWFcwejZjU2lfRmtSejBOSHVtWWRUTVktaEFWUQ?oc=5",
+        "date": "2026-12-22T10:30:00+00:00",
+        "source": "Clarin.com"
+      },
       {
         "title": "Xbox Live se cae hoy y en pleno pico de jugadores de GTA 6: qué dice Microsoft",
         "description": "Xbox Live se cae hoy y en pleno pico de jugadores de GTA 6: qué dice Microsoft Infobae",
@@ -10,18 +24,11 @@
         "source": "Infobae"
       },
       {
-        "title": "¿Se cayó Xbox hoy, 22 de diciembre? Qué falla en Xbox Network, plataformas afectadas y qué hacer",
-        "description": "¿Se cayó Xbox hoy, 22 de diciembre? Qué falla en Xbox Network, plataformas afectadas y qué hacer Clarín",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjNzUWJRWUFxUHI5bExGQnJPMzBTTzBZd2lWdV9ZaUFRaHU3RlExa3gzTm5qNTUwVV9MZ0RORVJoOWZETlVYaUw4NS0wZXFyRWc5ZlQtOHJkU0tLaUppQWpNQUFrVnV1ckY3MUVtQ1hwdW8wQWJfU2R4VzFpUnZLczg1bHJXbXhyNjRzWDlJZVUxUGg3S2kwdmEyZTlWc1Vxb25IYjQ5bjRyalZCcjBUTGgwYm1XV1d4WmpncWkxcHdld2lXZm9lbdIBzgFBVV95cUxNakpzb05IdjF3Z3NLdmV5bVA1dVhsWXh0MEtNVTF1aUt6WXRGN0FmLXp2TUlPR2dra2g5bUtaMHc5ODI5Z09FWThEMmJ5UldRYndOdklCQjVJT2NTRmRDTWNIZGhWS2l6R1hyYUY1bHN0Z21PeU9kZTZqZjhmSVJRUXg0VE9YT3FpeFBpNklCc0hVbXVWNGdYM3NadjJEX1BTLTlQNnZqZThJdTk5NDZERG4wWFcwejZjU2lfRmtSejBOSHVtWWRUTVktaEFWUQ?oc=5",
-        "date": "2026-12-22T10:30:00+00:00",
-        "source": "Clarín"
-      },
-      {
-        "title": "\"Dejadme jugar a GTA 6, por favor\". Los servicios de XBOX han caído en medio mundo y hasta los juegos sin online lo están pasando mal",
-        "description": "\"Dejadme jugar a GTA 6, por favor\". Los servicios de XBOX han caído en medio mundo y hasta los juegos sin online lo están pasando mal 3DJuegos",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGJaZnVKWjNyREhhc0RqZzZ3cVJtQkpkNS0xc21ma0hiMWJVRHl1RUdzOEo3clBjclhPZUF6RmZVVHZOVTlkWFlnSG5iMWNvS3JUbmN6THRCaWlObGNSVkhYeC1jWDZfdHNfTGhHR1hWYTdlWU54Ym5XMnAtWWJ4QkxlUGJ3Yi1yblAtbnVHWUs4LTFBYmpPdmdSZGQ0Vm9xdlRIRGpudmFPb0JGQXQxU3MzajdiaVE5OHd5RUV4MHhHV1luU21YX3BEaDU1MWhmcE9ZVmZpbzBobDVIVTFDVXBDWVPSAeoBQVVfeXFMUHI2NDFnb0VkaVhmWXJhNVFhcFhRbnlfZjBKLWpjRWpOTGZYNnRYUjN2NUEyUm9sRFhsZE5idklrNW42RXZQQVN4RUk5T0ZUS3VJdlRQdGtPT1dfQVZKNGdWcWlDSFE2TVl4Mmt2WjZxWjZqcGlTYnV1TmFhZXVEelJmZWxjalpIWUZWeXNxejFwbkl1Z1NnVnNPS0FqYkZrdmU2QmtXRHUtSHV4QW9fY2paby1fVDRlMjlDOVFvRTMxMEljeVdvWGdTMzl1a2M4RjJzZmFLX3R2RjAteUktZW1Fbk1FbW5XWmpn?oc=5",
-        "date": "2026-12-22T12:41:00+00:00",
-        "source": "3DJuegos"
+        "title": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
+        "description": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDVyRVJlZkNzTS1iNkdxZ1RZTWNfc0Y2RmFvODB4MHc1NjVHZWdJdUx1ZDV4WU11aXlxTG1mSk1zVzU0YS1lekduaUxTUWIxeDBITlViNkViNkhfamZ4ZERhR3RiMDZpX3pkUW5xMHE5M2JDclV6RWE4U1lHUXJHSjg3ekVLa0VBekpaeVRfSElhMjdncmVDT2puRGVtNmN1dWhlYy1nTm5xQXZKa1ZLZ2pzaHVoczM1Ukcw0gHPAUFVX3lxTE9pMkZMZ01NcHVwQ09oekt6WkR1a0l1YkhZSlJ4VVh1ZEdCTFNMWjRCTlByNHBpWHB5ZzI0eHNwTlRZM0VDR2lrcFBNdnZXdk5tTy1zUEM2a1Z4SG80TTk4bzZnSVp1WWZQbFFFOFhIV0hjOWU4X3ZDRmpjLVQ4bkdacGRvLUd6SUlwblhrMHk1YnRLX1pEd3I1M1ctNElNdXZiOEpMTUlSa1FieEdEMUgzdUpDNTRMTm5rOGVzOVg4VWtlV1VPSktTVF9McWdpTQ?oc=5",
+        "date": "2026-12-22T16:12:32+00:00",
+        "source": "EL PAÍS"
       },
       {
         "title": "El CEO de Microsoft, Satya Nadella, dijo que los ciberataques con inteligencia artificial agregaron un “impuesto permanente” a la economía - TN",
@@ -31,35 +38,21 @@
         "source": "TN"
       },
       {
-        "title": "Cómo no perder tus chats de Copilot: tienes hasta el 31 de diciembre para entrar a la nueva app",
-        "description": "Cómo no perder tus chats de Copilot: tienes hasta el 31 de diciembre para entrar a la nueva app Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlB0REJrOTc5U0ljQnlQUHBZWmRQNEJ0Ym1sWUR6RXE1eHBsczZldmoyZG5kSlJUYk5yeWxSUGNOX2RKVGdlcDhkSjJRdXdzQ3Vkd2M3M2ZLbWhHVV9nQ3NSWnN0bTJGMUNqdndmVVE4QUMzZUM0NUJyanFidWV5WjRQT2ZDeTRXLU1RNzlqeUdGdXlocHJpQWxLa01haEx2WmlGSlZIN1dzbjRINm5heGtoN0pEcVlCR2ozbUxaTk92Y3hkZWQtWTNScEJpNHJTNEHSAewBQVVfeXFMTk5HU2VLM1lkU2RGdWpCR3ltdmtYTWJHZlNrWlpKQ0lWR2F1UGtsS2RSVDBnVHVuejFGalQzTmdyaTNSczBUY29ER3BuYk8tWDd4RzM2dlhMeXZ2c0k4dmoxSV9keHdkdlBsNEpPV29OajViX2oyUDJoN2FQcHJPWG9qa2ZqSEhlUlVkVFBlUlNyYy1tbHUyLXY1UlJLclppQ3BWN1A4emFmYTB2VzhWNko1SHY1ZFAyNlRkYmpuMEJMNXRvOUZvMnRnajRWT1RwdnZKZjQ5SUFhd0RuQmJDaHR2S1dpWUZ5d05aYVU?oc=5",
-        "date": "2026-12-22T20:32:00+00:00",
-        "source": "Infobae"
+        "title": "Memoria RAM en Windows 11, el recorte que llega en enero",
+        "description": "Memoria RAM en Windows 11, el recorte que llega en enero HD Tecnología",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhamRQNW9PSUkwS2ZZdnV3NUE4VEFmZ2pYSGJfSDBFT0dBVHpEcjBybGpQeWVJOEtTeDRBbnFxTFZKVy1jR29kblQ5TEVpOS1kb05MM2F6azYtSFZwSHlla0pMenlESDhtMWhiREhIUVFybDktSVHSAXtBVV95cUxPcGZ0ZEUwOEY2VEpVeHJURkdDX3pFYms2R3hNWVM3RDVWX3dOWVA5U1lTTjJCYVg2SDFxbzNGV2tqcVp5WU1VUUxydmxyRVp0Uk5XRXRINE9NajRNOV9OdElzSEJkM1RILXJiN000SWhoMXUxWF84M2luSms?oc=5",
+        "date": "2026-12-23T17:30:58+00:00",
+        "source": "HD Tecnología"
       },
       {
-        "title": "Especial Microsoft: ¿Viene el rally de Navidad?",
-        "description": "Especial Microsoft: ¿Viene el rally de Navidad? Investing.com España",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYndFQUN2VnVuOEhCQ01URnJ3UGZuUFgxX2QtX3h6dEFrU0VNbjR2OWRfWTZiME9xMjVHeFdXaU8zSnBNMDIwcHh0YmRMR0t4WlhrckpSQ3dWbmtKRWNyRklKYmdzcHBqUmVFNzBLeU9CSjVCY21qSFE3Ym5Ldl9XcUlxT25GbHpPVHR0c19XeklVUQ?oc=5",
-        "date": "2026-12-23T00:43:00+00:00",
-        "source": "Investing.com España"
-      },
-      {
-        "title": "Los españoles hemos ganado una competición inesperada. Microsoft demuestra que le hemos pasado la mano por la cara en IA a EEUU y media Europa",
-        "description": "Los españoles hemos ganado una competición inesperada. Microsoft demuestra que le hemos pasado la mano por la cara en IA a EEUU y media Europa 3DJuegos",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWlV5bVQ2cFlaUjBXd1phU1Zmc2JEdTlRUnh1VFE5MDdOY2x3bUN1R2prMk8walQwVGRkZThrZ0FRS2x2WjhyQWdUbDNKaGFqTDVmUThOaGRGRDFnWTk4R2Qxd01NSnlYeTE3NXRGbFc4OTJDaG5vVFZrcmpVU3lreVpHUVVyZktfcHNEOVBvRUMtQlF1VG9SZ3V5TDZHQkw0YWVxT3lzZ3Rta2p4QU9SYjBHZnp4LU9BSzNrQ3VVeDM1U09hakEyeW9RbWR2YVN5VmlxWUttYnlubWQ5SjRvYlYwZUhQaGNFU09MbjM2MUdPVVYyQ1V5V9IB_gFBVV95cUxPSWJlTW14R1JhTkx2anlXNUptZHYtV3pQcXkxWTRaNGI0ZFhneHFRandGTjlXSGlseFhFV2RZbHlmZ3BXVTFHckYwd0RnOFRRUFpqdDAwNExWQnZsTEZ6XzNkei1BMHpCclFKM1ZOMTl0ZDhtOTBoMkVwQzFrZkJ3NU4tYjFLUTc4ekJrYmo4c1J0RmFXckI0dGJQX1dhWUVmOHotbU11MDl1M3d1ZmZOREFwdzhVOU1CZWR5bjN1Q18wZVh4QUhoNHY3aWpROFpKZ3p6MW43ZVFmekllQ2NfWTdJd3c0N3FOVG5oUUpBeHh3QXlxdExSdFdqNE5Ldw?oc=5",
-        "date": "2026-12-21T13:15:11+00:00",
-        "source": "3DJuegos"
+        "title": "Windows 11: Microsoft admitió el uso de Claude y GitHub Copilot para su app de fotos",
+        "description": "Windows 11: Microsoft admitió el uso de Claude y GitHub Copilot para su app de fotos Profesional Review",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ2tnLUVibF9fT0tIeWNUUDlJaFVTaVRLRTBNUTAta2xsWnlFLXpSOW5zNFJFOHg5NUtOaW01c3VzS2FGYTJ3QkFBbHF1cUpDLWszQWNKRXpQSzBsTlVsdGE1MEM1a0xlbXBsZUNEdVNncHNSZUxMSWpvcTA0STlNWtIBhgFBVV95cUxONUxBU2g2ZTBZZFNkRk5oYkZCOENXWlhPcDdGUWtjRUJlNzZneHVlbWZJdTJCU2lTUEZUaWFNanRPcWtiX3FQTVFVbDMyYnNXRHJmcFVKdmd5ZmY5M0JBX1Q4SUEyNHpmbkdBOGxYSVVoV01fUmxFY2pjZFVBaWt1MHpvMUlWdw?oc=5",
+        "date": "2026-12-24T06:18:50+00:00",
+        "source": "Profesional Review"
       }
     ],
     "Marketing": [
-      {
-        "title": "Qué cursos puedo estudiar en Navidad, online, con certificado y gratis",
-        "description": "Qué cursos puedo estudiar en Navidad, online, con certificado y gratis Infobae",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHdZc2hfOXBDLXlfUEJlYWNXNXRaNmt6VGNuODh2SVBwVHZtblBIY3JmdERiYlBpZUZ2dzk0bjBHc2dycUxCYUptcEQxajZnRGw4QzVEbkJOcDdnczREcmMzVG9uQTVWQzlNZld4TS0zN0poWTNxUEhSNF9tQWg5dU9ha2ZuY3d3bVVRU0pjY0tVWmZJaE9lTENpeVFSLXdIbXd1Wk1uTmpSX2lVcWZR0gHKAUFVX3lxTE1DZU9pLWpENUJXUVBUbWJhcW1wdlFqY2tEbWJiSW1jSm9UaVRyYTZUUGpiREE3Zy0wbXk3MlFYRE9kMnhlZ291MEJmX1ZBLUxGUlVEOFhQTFhmeC1mMkpzcXlXZk1LeDlvbFBqQ3YxbVN5OEdkMEpBdUlZaVZpMEJieEgtTlQwWGFZSndiV0tvNktuRlpKZWRUaUFkLUtkenNjcTlNRy1RcWVlMGRfWnlrbW91d0pYNGtNTERWOGx1OUhZbzJ3V0tZRkE?oc=5",
-        "date": "2026-12-24T00:51:00+00:00",
-        "source": "Infobae"
-      },
       {
         "title": "Jägermeister y Tombras ganan el Lápiz de Oro de Marketing Digital",
         "description": "Jägermeister y Tombras ganan el Lápiz de Oro de Marketing Digital DossierNet",
@@ -68,18 +61,11 @@
         "source": "DossierNet"
       },
       {
-        "title": "¿Querés hacer crecer tu emprendimiento? Hay una capacitación gratuita para este verano",
-        "description": "¿Querés hacer crecer tu emprendimiento? Hay una capacitación gratuita para este verano La Gaceta",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblV2S3FPdXJ0VmR0cHBGZmppN1ZuZ003X1Y3VkxfWUVOV0M3dFJxNlJkeFVrb2F1UjI2YzdYUmNwQ2xJUFJSV3JjUDcydFY3MDBRQXhSZmM2VXc4dWlGN0ZqaldZbFliU1JuRVhRbnQ3TEhnY3ZBYjJ0QXQ1LUZrblhRNTJnOGtMZXFhb2dpcTNjbFJ1dXhPMFpxLTNucTRFajF5WHRiODF3cFFzdi1kb0N5ZnM5Zk45OEl6SjVvWldCZlVIMkxpbXlvNVlwbXNR0gHWAUFVX3lxTE1XSjh0cVozWldNcUYtWEI4azRLa2VQZE1ZaGw0N2VJcW9UcDZfOGx1Z1Z0TThFMk1vWVNXZG5lTkRDcWtPMTBvMmpvZU8zVzhGeWJNZ3d3QnBGTzNVbGoxd1NPTUZZLUExN0NSd00xWGJpa3FNcTVWYVZDeUd4VFBtQ292aDBJd0NFbS1ocFNZWm41S3FPXzVhSXItNHhnUlFpT2g0UGJDNDdWYnRrbjBkcHhJLTNRQkdBc09hbXppeDFGZWZiMENtY2xkc1Awamx6d2tHemc?oc=5",
-        "date": "2026-12-23T17:24:22+00:00",
-        "source": "La Gaceta"
-      },
-      {
-        "title": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\"",
-        "description": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\" MDZ Online",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUtuVm9peV94OGl1My1uT0x5cXZWaFNyejFTMi1mWExsa0JMSmhVRDFtb01DZXRfbzA1cmZQejZFTlJhemdVSVYyU2dQLTZ4Z0dlT2pzN1VPUXl5QS1FNGVjWjhNckpmeVI4OWxrQmdTM29FVTZQNGJaT3NudWNwWGhMMFRXbFB2QlB5OC1STWJUUThHclU5WGhHUU9OdVhDS2NDNHhOQWJmajFpQWZuZ1dQREhmNnItdlFuZ3pjZ1kzcUU5Wi1LazZIdXFJWGZhTF8tU0N2NDJLaGk3NzhtWA?oc=5",
-        "date": "2026-12-23T09:50:46+00:00",
-        "source": "MDZ Online"
+        "title": "Qué cursos puedo estudiar en Navidad, online, con certificado y gratis",
+        "description": "Qué cursos puedo estudiar en Navidad, online, con certificado y gratis Infobae",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHdZc2hfOXBDLXlfUEJlYWNXNXRaNmt6VGNuODh2SVBwVHZtblBIY3JmdERiYlBpZUZ2dzk0bjBHc2dycUxCYUptcEQxajZnRGw4QzVEbkJOcDdnczREcmMzVG9uQTVWQzlNZld4TS0zN0poWTNxUEhSNF9tQWg5dU9ha2ZuY3d3bVVRU0pjY0tVWmZJaE9lTENpeVFSLXdIbXd1Wk1uTmpSX2lVcWZR0gHKAUFVX3lxTE1DZU9pLWpENUJXUVBUbWJhcW1wdlFqY2tEbWJiSW1jSm9UaVRyYTZUUGpiREE3Zy0wbXk3MlFYRE9kMnhlZ291MEJmX1ZBLUxGUlVEOFhQTFhmeC1mMkpzcXlXZk1LeDlvbFBqQ3YxbVN5OEdkMEpBdUlZaVZpMEJieEgtTlQwWGFZSndiV0tvNktuRlpKZWRUaUFkLUtkenNjcTlNRy1RcWVlMGRfWnlrbW91d0pYNGtNTERWOGx1OUhZbzJ3V0tZRkE?oc=5",
+        "date": "2026-12-24T00:51:00+00:00",
+        "source": "Infobae"
       },
       {
         "title": "Cómo la inteligencia artificial está cambiando las reglas del marketing digital en Colombia",
@@ -89,6 +75,20 @@
         "source": "ITSitio"
       },
       {
+        "title": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\"",
+        "description": "Magalí Pessah: \"Si a tu negocio le va mal, no tenés que recortar marketing, tenés que duplicarlo\" MDZ Online",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUtuVm9peV94OGl1My1uT0x5cXZWaFNyejFTMi1mWExsa0JMSmhVRDFtb01DZXRfbzA1cmZQejZFTlJhemdVSVYyU2dQLTZ4Z0dlT2pzN1VPUXl5QS1FNGVjWjhNckpmeVI4OWxrQmdTM29FVTZQNGJaT3NudWNwWGhMMFRXbFB2QlB5OC1STWJUUThHclU5WGhHUU9OdVhDS2NDNHhOQWJmajFpQWZuZ1dQREhmNnItdlFuZ3pjZ1kzcUU5Wi1LazZIdXFJWGZhTF8tU0N2NDJLaGk3NzhtWA?oc=5",
+        "date": "2026-12-23T09:50:46+00:00",
+        "source": "MDZ Online"
+      },
+      {
+        "title": "¿Querés hacer crecer tu emprendimiento? Hay una capacitación gratuita para este verano",
+        "description": "¿Querés hacer crecer tu emprendimiento? Hay una capacitación gratuita para este verano La Gaceta",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblV2S3FPdXJ0VmR0cHBGZmppN1ZuZ003X1Y3VkxfWUVOV0M3dFJxNlJkeFVrb2F1UjI2YzdYUmNwQ2xJUFJSV3JjUDcydFY3MDBRQXhSZmM2VXc4dWlGN0ZqaldZbFliU1JuRVhRbnQ3TEhnY3ZBYjJ0QXQ1LUZrblhRNTJnOGtMZXFhb2dpcTNjbFJ1dXhPMFpxLTNucTRFajF5WHRiODF3cFFzdi1kb0N5ZnM5Zk45OEl6SjVvWldCZlVIMkxpbXlvNVlwbXNR0gHWAUFVX3lxTE1XSjh0cVozWldNcUYtWEI4azRLa2VQZE1ZaGw0N2VJcW9UcDZfOGx1Z1Z0TThFMk1vWVNXZG5lTkRDcWtPMTBvMmpvZU8zVzhGeWJNZ3d3QnBGTzNVbGoxd1NPTUZZLUExN0NSd00xWGJpa3FNcTVWYVZDeUd4VFBtQ292aDBJd0NFbS1ocFNZWm41S3FPXzVhSXItNHhnUlFpT2g0UGJDNDdWYnRrbjBkcHhJLTNRQkdBc09hbXppeDFGZWZiMENtY2xkc1Awamx6d2tHemc?oc=5",
+        "date": "2026-12-23T17:24:22+00:00",
+        "source": "La Gaceta"
+      },
+      {
         "title": "Marketing digital 2027: por qué lo humano se vuelve premium y ganan las empresas que orquestan personas, datos e IA",
         "description": "Marketing digital 2027: por qué lo humano se vuelve premium y ganan las empresas que orquestan personas, datos e IA Mendoza 24",
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV3ItWXpLbkEtYm1vd3lQdEhxcmQyVFpsRExGbE1KZ3dFeFRaZHRoNUdWa1NOTU01al9ZX3NJSnRNRGdSRTVaWTRsVnpmMWdNc1U1OUozcjJZSjJWWlgtMkxyNlJPNDlSM3hvVTM2dTBadkNadnRkRnZZSzJOTml4T0NkRXNlNl9EblAxa1NXQlpraV9SVXg2N3ZRaVM2V09UY242dkdxT1dxa2x6cFM4dk8zeFF5Q1doOUcza3EtVFhocW9va01yVURETWZBSFJ6N0FfeDVqUGpqbGh1SFo3aU5MNTYwOUZ0?oc=5",
@@ -96,34 +96,34 @@
         "source": "Mendoza 24"
       },
       {
-        "title": "Cómo son los cursos online gratis en IA Generativa y Marketing Digital del Gobierno",
-        "description": "Cómo son los cursos online gratis en IA Generativa y Marketing Digital del Gobierno iProfesional",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPME1nU2VENHFfTmZHTGg2TmhqSklDRWxkdXg2aHhrME9PYURnVTZXdmpLMWpBSjNDUl9xVVd1Q2V0TDA2c3NqSjBvSm5lQktPdlpvUXptOWxTOG10dGFlSVZMejhWTEQwWjVlNHBTeDlNWWxrUUNCS0FLZzVmYWxhZWxxenBQNEdpVV9qX3p3UjVVTFVzLS1NU1dvZnpCSUpDQmU5MG1oOUF5NFNMMHlHTWkzUmVWX0hCa0ZPRS1tamdFWEI1NS1WRUJB0gHPAUFVX3lxTE00VzdiWUdJMUs0b2VZRmJZdU9sNUc4ZXNqSzVYX2ZCcTE5emVUVnI1MVMwUHJNelFqNUQxMFZhWXJEcjZleU1Fa3VVeEpoQmpFVURlZk5ZTU50cFV4aEFHVmwtZU94bE9QUEJpNkVRbWtvVk1MbjhwM0xXQ0l5WmVtMnF3ZWVnWm9mdEJEMU9XMzYyVk81NVJQOGtfUC1ZcE90cll4Smk0UTYxSi1KTmRiTXRyb3pMUTR0WVdxUXBqUmNPekdWb0pWRGNMS1loOA?oc=5",
-        "date": "2026-12-17T12:06:00+00:00",
-        "source": "iProfesional"
+        "title": "9 estrategias de marketing digital inmobiliario eficaces para 2026 - fotocasa",
+        "description": "9 estrategias de marketing digital inmobiliario eficaces para 2026 fotocasa - blog profesional",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdW1sYy02dzJtTWJ5Y01yS0NBX2VsOFRPZkNPenhkYjY5WXc3WGxiamZWdDVVdzl5VS1KOV9EWGE4OUxTc2xzYUExX2hwY2QwSjkxNTB3MGZMRmxoQnNZR1loeXl4bUdNQlNPQ3gteTUySWV4QU9fNEg5MThHMlB5eWtwVUc?oc=5",
+        "date": "2026-12-24T04:46:01+00:00",
+        "source": "fotocasa - blog profesional"
       }
     ],
     "IA": [
       {
-        "title": "“Los modelos ya son más inteligentes que las personas”: OpenAI pide una agencia federal para regular la IA",
-        "description": "“Los modelos ya son más inteligentes que las personas”: OpenAI pide una agencia federal para regular la IA Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR01sQ2FfSVlONW1xVGpWYkhWeEF0TmpMNDhBcy1US1R5MGlWQVlSeUczX1VHSmV2dEZuaTF4NGJNSllQOFBHaHZHZUNwYmVIR0ZxckZaQ3VXb0xLMnJCMHZOM196SnBOallDMkpqbHU3T0JmX1pwS2g1bFpLWUNkekN3Wmh4c0dHWXh1TVB5bEZHM05jWmU2aEUzbWFvU3BCN0NrUG00aHhyWlNONThVQlhBaGNNdUYxekJJLVFWSW1pRF9pelk0YVlXWXBoSU9kWnJoZ01Za291RDl5QXfSAfgBQVVfeXFMT0U1d2VROVZCeFVHZmVpdjlkUE0yYTBDSnY3VGRheFc1eW9hNGs5d1lPejhRU1VOLV94dHpDVF91NXZldG9fRklNOVVqSDZ6MDByclhOa3VkMThUX093OHk0SmZwUV90X1NaTjFNUjNXb0ppYzhLT01GRElsRDlrcmliWFFHdHNtaHpvQ2NsRW80a3dram9qNHNQY1pod0txQy04RmZwLWM1bTIyTEYxT2NKOFFLOWJraS03SnlncHpaeHZ4eTRLclBVcVhqQzRlYkQ5bWhjNTFkMFdhR1pRb1VZeXZyeVlZa3JDOXZINDRCNFQ1WTZnMFg?oc=5",
-        "date": "2026-12-23T22:19:00+00:00",
+        "title": "¿Y si los agentes de inteligencia artificial empiezan a hablar entre sí en un lenguaje que no entendemos?",
+        "description": "¿Y si los agentes de inteligencia artificial empiezan a hablar entre sí en un lenguaje que no entendemos? Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdWt3VzlyZ29ZYXhXNWNRNDNjUG9OX2VZVC1meDhMRU1MeW4wTG5HUUxKbWpKYWJpWk1TamRNZTB5ZEpOYlBvMDNCejFfR3lQVGJVYk1laWVFQ0VGSlhTREt4bUdqdkVYZWFXWGhDT3VnNW9BdHVIa1RWbVZfdXdCQndOVk5sOGdDZUIxNkJJeWxfcTJ2Z0FHZTJDWmJDNmpkek5kOWpTTDNZTXpuYU45Tm1lTkNIVy1jRTlPNFRUTHdrY09sVFNwbEhjX09PVGVZLXFaOUhDWld1bUJnbWfSAfgBQVVfeXFMTWx1TnpFcHlDN0xxcl92VjFMLXhYZVdadUl6NTFQR1paLUw3Mi16bEkyclNGU0xnbHJlcFdteTRwOG1Ec3VPZDhiSUxBVWdEZ1hrMnE1WnZqUGZhMWxhNjdCbU5uRG9QTFRtYWIwY0JGdmtXTlc0VGhqWGlxbU9PMGo2T3FMTmM4cmM3dzctdEMwRGYxZVNkcEwzc1padFNMQUI1U09GSlpZNUdfU0gwbUtzZzdJQUZGNHo5MkRXSjhTd1Jrbjg2N19iajZkX0V5aWpEUWEyNDNoTkRxZDg0WGJwQ1ZyNGxYODNsZV9wVUlaY0wzLURxNlg?oc=5",
+        "date": "2026-12-24T04:46:00+00:00",
         "source": "Infobae"
       },
       {
-        "title": "Inteligencia Artificial, el personaje del año",
-        "description": "Inteligencia Artificial, el personaje del año Revista Noticias",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEM1QThFNDNiNmJTeG1qaWdEeDNZeGpCUC1lTjNtNGlHdUktYUNhQ3hXRnh2elUycjBlRFNhTmNqVUtoVWJpdXRhRnN0STNFZ3psTnN4RW9EVEdaVEk3MWJLSjdDUXpnaEo4eDhmVkdPNGJfMmFMVk1UeVgxZmtldno1YWpwR1JPSHo1cFB6TkRFYzNrcnFJZA?oc=5",
-        "date": "2026-12-23T04:24:28+00:00",
-        "source": "Revista Noticias"
+        "title": "EE.UU. y China extienden su tregua comercial hasta julio pese a las tensiones por los chips de inteligencia artificial",
+        "description": "EE.UU. y China extienden su tregua comercial hasta julio pese a las tensiones por los chips de inteligencia artificial La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX3hBWngxSUdEenVGSUFsUXBfY0FJWl9uNFA5ZTlLck1ZTG1iNnBVR2hKRkFSVzFHVmR6Y0p3eWpPMjhnZ21XZ0pNeUQzLWtFYnR6eDVVQWFZYUd3WkRqT0xTMkRaY241UkhFUmY0UFJJZjZYRFE4b3ZscGVqRU9YRUNyMnNneTBYaERiM3JVY3JwTTFwTVduRWF4cTNNZjZJVzBxU0NMeU52aW9LN1gtdE1YX0taU2FCVjNadElJQ2FOR00ydHBDYW4xVWVpTHJUMFFub2ljck9oZw?oc=5",
+        "date": "2026-12-24T13:52:00+00:00",
+        "source": "La Nación"
       },
       {
-        "title": "Cómo Estados Unidos endurece los controles para limitar el acceso de China a los chips avanzados de IA",
-        "description": "Cómo Estados Unidos endurece los controles para limitar el acceso de China a los chips avanzados de IA La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXZFU1Y5SE5WNjZOVmdzSHNZbmhmdDRYUW9aQWxabG5SLTg5ME13aFpxdGxOTS1EWWQ4V1JiSHk3VEYyN2ZXWTBmQnZKRjc3ekw4QWs1U0FQbHpsZ29meEpGYzJmRWRIa2V3aHppcnJGV3ZTb0tzZVA0REdKV3Vjc1F3ZmFsRnJaZ1hzeGtWVDNPVkt0SGFTYTgzWXZTcjBqbXlFRlNOZ1lBeTVXWHFlWlBCREJRd3BFM3F4emUxUy00UjBhSHBHRzdDVTJ0Z09Gbk44ZDM1WF9jUGthU0JkRW93WWNubEtBZG5F?oc=5",
-        "date": "2026-12-23T17:58:00+00:00",
-        "source": "La Nación"
+        "title": "La inteligencia artificial pronosticó dos títulos para Estudiantes en 2027: cuáles serían las consagraciones del Pincha",
+        "description": "La inteligencia artificial pronosticó dos títulos para Estudiantes en 2027: cuáles serían las consagraciones del Pincha Infocielo",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdG5vZlhQYUEwSHlBbWt1a0FrWjl3NFE5MlFxcUp5bHE4WUhhMENLRVlmN2cyVEZydWNnR1JnUzlsamJxdWh4TmFDa0pfUE01RGJnSzRnaC1JNFQ2eW5acTEydDg2WE5EczZ1Wlh3SHkwYnNrWHJLUXpkbF9jY0RUUXpoN09mN2FvWXowZlN4YjRNa0JtZm9DaTNuOWp0MmQ4VGFBbHpoRlpXczQwZ0h3cHVRdFZqZmRDWFJHcHdxQlR4Vkw2TkI2dVQ2cUVwRUY2a2o2TG1ZZDBTN1Bvb0t4OTBMWWVUeGN4?oc=5",
+        "date": "2026-12-24T12:33:19+00:00",
+        "source": "Infocielo"
       },
       {
         "title": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
@@ -133,11 +133,18 @@
         "source": "EL PAÍS"
       },
       {
-        "title": "Jamil Zaki, profesor de Psicología de la Universidad de Stanford, sobre las relaciones en tiempos de IA: \"La conexión humana es más valiosa que nunca\"",
-        "description": "Jamil Zaki, profesor de Psicología de la Universidad de Stanford, sobre las relaciones en tiempos de IA: \"La conexión humana es más valiosa que nunca\" Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbTZwYkN2OTJNYmRWYXNDa1FiT056blhuRFctTW0tZWlrNlA5UEJubDVhWi0tNkVIX2dkdjN1bjdkMHJiMG0wZEstdkZfSjdkcWNUYktIWi1nYTR3WHZKRUFiRGtHTTllMXI2ZjhQV3otVldxNDJyejE3T3NUX0NDbE1nNFp4Y2N2WFpTSWRQbmxNcnMxMkZUV2ZybTVNOFlOLWF1cHVzcE1YVF94Z0F1MmFBSm9NSktIQW43MXFRMWdyOUdQZUk0WjV5azdsYUZOenRwMWhLTS1CcEJodDNhQVgyOFg5czh20gHuAUFVX3lxTE1XLUdPSkZnc0d0MmRERlpKdVh0S2xEY1hDcTQydEU3REZIbzZpUlduYnV2V0h5X0I0ZUp5MDZIUGpWMkdZQ01yTEllMGs0MDlkMGV2QjktN0JVVktxS1BxbnllUXFNWGN6dE1jY1dfWGg1XzFTaWxPcndHc2hONXdsMmhDMC1JZ3JuNkp2bzZFVDM2ODhpXzhlMnNyUEQ1RG92VFJhTHc2cjEzdG9KOGExaFhaQ0NsX2NnNnB6TkhKbkR4WHJlVDIybDczbFNHdmlRU3Y5eFdVTFpnd2Vvc3ZTUUJmRzZPLWpid2J2Ync?oc=5",
-        "date": "2026-12-24T02:51:58+00:00",
-        "source": "Clarin.com"
+        "title": "Inteligencia Artificial, el personaje del año",
+        "description": "Inteligencia Artificial, el personaje del año Revista Noticias",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEM1QThFNDNiNmJTeG1qaWdEeDNZeGpCUC1lTjNtNGlHdUktYUNhQ3hXRnh2elUycjBlRFNhTmNqVUtoVWJpdXRhRnN0STNFZ3psTnN4RW9EVEdaVEk3MWJLSjdDUXpnaEo4eDhmVkdPNGJfMmFMVk1UeVgxZmtldno1YWpwR1JPSHo1cFB6TkRFYzNrcnFJZA?oc=5",
+        "date": "2026-12-23T04:24:28+00:00",
+        "source": "Revista Noticias"
+      },
+      {
+        "title": "Río Negro capacitó a agentes de Minería en inteligencia artificial para mejorar la gestión del organismo",
+        "description": "Río Negro capacitó a agentes de Minería en inteligencia artificial para mejorar la gestión del organismo Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUURCWGNwVzFxNlE5STlZSElfLU0tczMyR0hna25yTVlSSERFeklwMU5KWm0yWmpZSFplQlo1UTNNTFlUNll2VE9DVW9RTlJ2Y2RkRFQwa0JpcXpDV1VuenhaOW1qTk9yd1lKR0xqamRUa2VYWmEyZ0Z1VFNEMF8tR01mNXZHRHdXbTM5a0xzY2NyR2ZfaUxyb2ZVZjNpZHFwRUlNNlByMmp4aWt5bjV6cDNpcGFLSUxJS0RBNlA2YWxQTnNtelExRTlOUmpDeEJRR2R5NjdHUG7SAeABQVVfeXFMTVpSNmw3V2JLLXNZNzZ4emM3YWIwYlNrWGVnWWU2dVZ2NGtubzNDcHVxdmpIcUh3VmNTamRRRkR0N2JJZDR5cDZLNUMzUnhJQjJXNzZzMUQyeUtrdUU4UE1pSllrUHdmNy15el9XTW85MGhIV1BTd1dVZWRHM0NUOEZScTFodkI4Tzl5c09rUXJhMjNEQVhVc2F3aWlwRGdVak1rdEFfT3VoZ0VEbEthd2xWbF8xandSNlE5bERiRjVKNWdaWnBYTlN0NWQyOVViWE54TTRSM2xwdnhqb1dKX1U?oc=5",
+        "date": "2026-12-24T11:15:00+00:00",
+        "source": "Diario Río Negro"
       },
       {
         "title": "Ingeniería. Cómo integrar inteligencia artificial en proyectos reales sin gastar de más",
@@ -145,13 +152,6 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcU42OGQ3ZHFHRjQ5WDlabS1pSUhfdEpJZV9WUS14STEtbW1zUEMwT3BIdnY3ZXRLc2p4Tk9razlRLWNkX3ZxbGlISkVXV205MnNaR0ZXTlNMdE12bjZPaUVTSHhRTHFIcEhIUFV6NzdvYWYzY0VtOGlRcHBWY2lKdl9YcmwtZnZseUJ3a1hhNHFzYl9RUG1LRW5vS2FkX1Z3aEhrM0haaTRaZXRWbG5MclJ0WUNCbmVlWEdaeDNn?oc=5",
         "date": "2026-12-23T18:59:55+00:00",
         "source": "La Voz del Interior"
-      },
-      {
-        "title": "La nueva guerra del cifrado: el impacto de la inteligencia artificial en la criptografía",
-        "description": "La nueva guerra del cifrado: el impacto de la inteligencia artificial en la criptografía Cadena 3 Argentina",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblhoTmNfakZTNTdOelZGdFdRUjQ0TWtWOXd3QmtzbzVTNjVxZFoxdWlMdEltQVl4MGtwVnRuRDhaU3RpV2RyRUx0eTF5XzgzNHZYNmdOaGRjcDI2OThya0l1MVQybV9KczI3akx6d1V6ejk3YzA0cmZqc0FuSEs1ek9FS0x2NHVJdllMZUF3RGh0d2d6MkdxWENiTnNnV3hzVVVMTnAwRHRxNTlLdnRkRE8zdVlfZnU1c2MyVVotZ2lOSlpSVnlXR0ZaaFF4ZHktMGxr0gHYAUFVX3lxTE1yUmZ0TzRrMWtvWUpXcS1ocU9jSjZCeUl6SHFIcnlvcmQ3eUZCX3VocjBfdEx2ZURtbThjSXV6Z1hQRU5vbTd2NEdyMDU5R0JnUnNnX0szTXBMNWZLLWllVmxJeTY2S1NQNFBKUmtzcmhqV0FRUWxjNzFubEJhWFdHcGRlRG5SaGJBellzVlRiNTJHVzJYb2pKOTZSNzNwRVB4aVJSOC0weU04SWZDbGNJem9fWDJ0WUdQTFQ5UlFpQ1RtNEsxaDN5ZlU0NS0xSXNySk9SSzhYVw?oc=5",
-        "date": "2026-12-23T09:18:49+00:00",
-        "source": "Cadena 3 Argentina"
       }
     ],
     "Vaca Muerta": [
@@ -163,25 +163,25 @@
         "source": "econojournal.com.ar"
       },
       {
-        "title": "YPF conectó el oleoducto Vaca Muerta Centro con VMOS y ya prepara el llenado para exportar",
-        "description": "YPF conectó el oleoducto Vaca Muerta Centro con VMOS y ya prepara el llenado para exportar Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSjhCUDNsY19KWHc5M0VsYVFTQTBEejNteE40QVRlZktDdTVXaE1hM2E5enhxclYtRXZUdHFZX084aVE1OHlYeHVQNEpOZkpqd0NwcHBXMVk2cTlQU1JBMklSbnNDZjZDaUNnY1BEVVpwYUVJTWx6RHd0TDVZem1taUJGcE1HOVFHQUg4U3FPbTlOTGpQRUlldFJnMUNKRjdnWmRrTUhfTnVtejZLRWtnU2E5VEpwNUp0NnhnYVgyNFFNWlIx0gHKAUFVX3lxTE1PeXJzU1VIWjRtVnNsVEM1Mlh5S0tpMGF2VFFsQ2h0UmxfeHRQOVZwS2dONVZTSzBWNzlfZFN1QUMxdnBEMUpEV1VxXzBUQndRSWxOVGluXzV3TjBWWmJOclY3eDIzNmVJcXk0SUx6VHVRd2VNVmlXRG16T0F3V25tNERkNkRHbEgxMUhYZE5OMDdQS2dIaEltVURkdjBkaXY3bUtYVHo1ZUFOZzZjQ2FCOHRVZkpVbnpJZ0swM0NzSXpxQVprU3RWb1E?oc=5",
-        "date": "2026-12-22T18:06:16+00:00",
-        "source": "Lmneuquen.com"
-      },
-      {
-        "title": "Un mes para llenarlo y 1,2 millones de barriles: empieza la cuenta regresiva para el oleoducto más esperado de Vaca Muerta",
-        "description": "Un mes para llenarlo y 1,2 millones de barriles: empieza la cuenta regresiva para el oleoducto más esperado de Vaca Muerta La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSjVGUHkxRXduOWdKck1JNjdzVG9zcVhYa0ItTkU2UTl1ZXp3R1FkR1M4NVJWelc2TkcySE9sUkRYcE1aMHRmY0NWeVhfTkJTeHI3eFQzUDJvWEtSdkdidTZCSTJnLWhrOVVJbXJpZmZMMjdEZlJqR0k1VFBPbTlGb1VHUlh4Ym4wb3BuMVJ0TUk2Z1p4RlFYX3A1cW55QWQ0bnVnZURBNzhwdnZYekVBbWZURFhNX1ROWW1WeXVVQUdGZHdkZWdGX09FeWdBMnZCay1Na2ZEQ1hIS1NjbG9B?oc=5",
-        "date": "2026-12-22T18:42:00+00:00",
+        "title": "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que desató la IA",
+        "description": "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que desató la IA La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEVlUVp0VEdIVERwQXEwSW1CcXFzajJtbGs1UmJfeG53V3ZrcS1XS2RJWUxLbjFkNmh6QldyLXlBSGpwekZVRFhLUGFwUW03dERleTAySEMtWm9WR21kNm5yZkhBbGhJYU5HZW93cG1BdXBvU1hMZ25kTjVqLUxHaVVzZFREaEFqaDNxSDdXSEU3Q0tFLXkzVERoWHZpemJmbGQyUTctUGJJcjJFV3pMTm10U3RjTXVZc29QcDZmTC1vNlJDT3JuRlM0RDM0TWE4YjhZOVZsbUJoVDdia2RHRTdnd2s?oc=5",
+        "date": "2026-12-24T15:09:00+00:00",
         "source": "La Nación"
       },
       {
-        "title": "YPF conectó el oleoducto Vaca Muerta Centro al VMOS y prepara el llenado para 2027",
-        "description": "YPF conectó el oleoducto Vaca Muerta Centro al VMOS y prepara el llenado para 2027 Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHFDb2ZJTndkYUhEOExCUmRxLXUtdGtUaWVmSko0S0tINDRCa3RJOElsS0NPQTlNdnktQnlRaXBPY2IxQS1vMmxxZFBVY3ZTYkd0TDVXdVhELUpuNXlQX0dsdzdEZS1wWXU5VF95ZmxQOGlLRkRDRk9RUlM0SnhNLUJKUU5TT1JqTEdGdGh1T0QwdkVNSVZRWU1Oc296ZlJfR1lPQjR1U2RSRFVTRVZxc3JpWTVBRkJUZG5seXRiUXBZWnJ5N3fSAc4BQVVfeXFMT2dBcWdvWHVHSFJia2tpZFpBRGVlU3g2cFNDcU85VU5pVVlMLTRQUWtxalNzMzVIeTJEZzloTWs1U092ZllSbWY5MUdvYXpBUDZnSWxIZGIzV05MeWpfdE5mNjAzMGR2WWtmc2pYRC01N1J4Z2lpVktSckdIUGZXVmFQeGRjU1Rhd3BiaGZOR1I4RTNfS1NUODIyaXZuV0NGdVRVOXBvQUJLb21ZQTM1QWlpNkVWQ1FPSzRvSEpsX2EwbElzeUptYWdESDdnYVE?oc=5",
-        "date": "2026-12-22T15:22:27+00:00",
-        "source": "Diario Río Negro"
+        "title": "YPF proyecta desarrollar otros 600 pozos para ampliar Argentina LNG",
+        "description": "YPF proyecta desarrollar otros 600 pozos para ampliar Argentina LNG Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGZRN3gxVnp2YW5SMFRZV3JPc0drVTBycE0wNEJjeUhrMS1BMFBBWXczdlowZWZCY3lFSGR4VDJDY1Ewa3FGcExOS1FJcnE2LTJueFZva2h6T3gwcEpKd3luTVdwdW5CdDktSXFCT3h1RmpoaHNpamtJNEhRQVB3UHdRbU9WbTZTZ3FyR0xLazdpMzJ3QjlVa0tiWk9rNlHSAaQBQVVfeXFMUDZHZjA3dHlmZ29GT1Q5X05YWGJKTlRaYmJiSGhadm9hb3BjcHFiTFlPOTdiWURadU13eDd1ekgwemRsTnVjRGlnT2pyb3g3RldydC1FdG1sODlxc3AzYllWSmNuNWZmdktGM1hIbERRZTRhaTBQQzFKeUk0UGN6ZTA3dUVIWFRsMzczcUV1U2QzWWd2NW5ZVnRNOGZITEt1NC1nRGM?oc=5",
+        "date": "2026-12-23T13:00:00+00:00",
+        "source": "Lmneuquen.com"
+      },
+      {
+        "title": "Vaca Muerta se está “comiendo” toda la arena del país y crece la preocupación",
+        "description": "Vaca Muerta se está “comiendo” toda la arena del país y crece la preocupación Economía Sustentable",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTliUHQxUmFqaGFsX0dEbURJRWxLaF8xWUthVFplUlNvUnFXbVMySFdWX21KX2I2bG5JVlkteVI2ZzUzN1FObVFuV1Z3Q0gxaDVqM0V2T2tVd0lKWGtPbnlzdjI2NmxrM3h0NUNndzZ1anRwQXN1UTBkRFdIZ0pZMnlZS1RIUDk4czFYd3NFUWdxYWRINzdScXludWp3ME1vTVg3Sk5iQ184U2E5OFF4T2VxSXNhdGll0gG-AUFVX3lxTFB3MnYtM1lvTWxaU2pGN0k5Tm9GdHJ6ODlYLUFCa2k3bUVVQmZrRFFoUnFfcFdZTnpQN3NRa2tYeUpuNzJiU0tvVko5TEhRNkQ1NTVHWnFmc2NmdnR4SXZlUHVnS3hJMm1pZjVHVVR3WHBpbWVkUEIwU0NOaG5CQUlRb1BDSXBOQzBJSlg0Mnc3aV9yMk5QX3hDWlQ2eE5mbm92dVNpc2JpZW5lZm8zZGRJX0FvMWNSS0RJMXZvQ2c?oc=5",
+        "date": "2026-12-23T09:53:24+00:00",
+        "source": "Economía Sustentable"
       },
       {
         "title": "La otra “Vaca Muerta” que liquidó Milei",
@@ -191,18 +191,18 @@
         "source": "Página|12"
       },
       {
-        "title": "GeoPark ingresa al RIGI y destinará a Vaca Muerta más de la mitad de sus inversiones en 2027",
-        "description": "GeoPark ingresa al RIGI y destinará a Vaca Muerta más de la mitad de sus inversiones en 2027 Clarin.com YPF y sus socios pidieron ingresar al RIGI con una inversión de US$23.068 millones en Vaca Muerta TN RIGI: aprobaron un proyecto por US$1068 millones para el desarrollo de dos…",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWNEOXhONzNuNVpJWURMWHNyTGhKbWo4ak0wUjJ0VGc5NU4yUmNOdi0xaWVnUVhPdjRiZW1ZamFqeTJUN0JrSW9hckRRY3I4N2tVZXhoNlgxRzJWMkZ1aHoyM1lWN2ZFeUJja3M2azQ4aEpVeEYxVjdUb01ZN01OYnlMQms5c2ZsY0lYaFdEX28wbUxoeEhsNDRqTDlkRTAxNmhicWg4U2VKdHBNbm11Zm9ZWkw1OUVJYjVzbUtYamlqQdIBxwFBVV95cUxPQ3hvU1d6VFUzNkRuajByLVJaZkU3NkNNRDhEYklhNTJHLWVCbGs0Z20xZ1V6emJyUUc0U0paN3JncmNZV2NNR3RzZFl2c3R2MUtXU1lhRTlWZndSQ20yM3g4NnBOeUFYTnVlTFQ0MjJYMjFBMmFGSW9RVTg4MEE5bFBxUHlxRW04Z0tzSUNXUWNUSThJSGZOT05zbEg2UElXR0VnRDNHcVdESkR6cnhyS3ljSG1lUm1qRldZMUl6cElPeHIyZGhN?oc=5",
-        "date": "2026-12-23T14:35:20+00:00",
-        "source": "Clarin.com"
+        "title": "La Argentina se prepara para otro salto energético: inversiones millonarias, récords de producción y un nuevo escenario mundial",
+        "description": "La Argentina se prepara para otro salto energético: inversiones millonarias, récords de producción y un nuevo escenario mundial Ambito",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNei1KQW5XYjA4ZFprdUZlcmJydHN3VEtfaU1DRzBSVnhoVndIcjRZXy1YcGtkUTFmaHNTZkxUTnFzUlY3bnFYOXNnUUtJV0VSUVpiX1g0a3hFZEhxb29Kd09YZnZtVlJvUVdpV25PRnRwX2ZKQ2VVSEZuak45bzBWSm5OeC1yVjZ0YzlnZFVKUHNKcm1OMjB4TWk3WVRCSV9DOVd4WUVOcS14OGdRelRNaVpkSGRKeWlwdUFQeThnNkdpMjhieUtPdG13ZHIxSDVyUGozeHBXZ3VVLVpZaVlGcDZpTHZtM2tncnR0dzVR?oc=5",
+        "date": "2026-12-24T11:00:00+00:00",
+        "source": "Ambito"
       },
       {
-        "title": "Metalúrgica pasó de 1.000 a 5.000 m2 por el envión de Vaca Muerta",
-        "description": "Metalúrgica pasó de 1.000 a 5.000 m2 por el envión de Vaca Muerta Punto Biz",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjJoTWVIZFdNWlhMOHFnX3RLUEVhZ2czQTlsLS13SVE5SXNKbmpDOExSY3V5OUUtbTh6MVJhZ2ZzTTAzS0pTZGJwMVJoVW1TeE0xQ0hZTFRKRWZ4OWVZWXBWT1doT3hmZUUwZmRZeldnUWNOZzRYeUlPU2s3LXk5RGlST0d6ak55enBEX25jdmJmdFJ2SFNZQTVxNHNxMndMYndsdGhmSmtYa0ZoWlZremhB?oc=5",
-        "date": "2026-12-23T09:00:25+00:00",
-        "source": "Punto Biz"
+        "title": "Vaca Muerta frenó su racha en noviembre: las causas de la leve baja en el petróleo de Neuquén",
+        "description": "Vaca Muerta frenó su racha en noviembre: las causas de la leve baja en el petróleo de Neuquén Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY0ptaHVMcWttQWFvU2tSdHZzZWRlTXdIVEFjaU5MdVZIZTFWQWhndTI4R2FSZjhUbzhqb2xBUVZHellSbl81UkJuT3ZpcGRmRjh4bm9DNDR2ZXJQVWFkU3NtUDc1T3RiUWlHM09VdFNSWkx5c0VhbzBqaEJDZURrN1QtQjB6OHR4X3BORndwUm9XejZNT0dIYnhKUm5sLTNWNlVuR3lYVzBPaXpodnNMMWtEU1Y4NlBkNTlaanp4bHdQcW9WQnQ40gHMAUFVX3lxTE9BVjU0XzQzbjFpaDhxMEp5U2M5VWVUbWhjZjYwQXZFWVhGcFZGY1dlLWhvVU0xVExSazFnRHJSZEdPMDE5ekZnenNSYWI5MVhkNnJlSW1RYkZFb3pMTGdocGg1ZURSSEFLX044ejNHSGhlQ3lfVk5PY3hDRndBX243NEtFTmlzSVVualBGWGNzalJQNXVKbmMyblRYZ19sUjhrRU85dFlPcG5KOUV0SFYxNS1aUFhPM2pSNUhTbG85Z3VnQUFRR2RPbWhodA?oc=5",
+        "date": "2026-12-24T14:18:21+00:00",
+        "source": "Lmneuquen.com"
       }
     ]
   }
