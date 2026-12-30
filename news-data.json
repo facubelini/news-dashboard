@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-29T19:36:32Z",
+  "updated_at": "2026-12-30T01:06:52Z",
   "categories": {
     "Microsoft": [
-      {
-        "title": "AmcaStealer, el nuevo malware que se hace pasar por Microsoft para robar tus contraseñas en Windows",
-        "description": "AmcaStealer, el nuevo malware que se hace pasar por Microsoft para robar tus contraseñas en Windows SoftZone",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX216RnF0YV9XVHZqUHJYUDJzclNfMXVjYTNrN1dyMVZtcDd5OWhkWmFDRXU0ZjFXcUNZaF9RMi1BYUtuZXl2aVBJWDI1dHB4TDBkWHJUOV9YeVBFWi16cTRfLXNOVjljM2hrNXM2UDFJTWhCX0RpOEx3NEhLZlVud0MzTm1PVldXYWVoa2hCb3FVZw?oc=5",
-        "date": "2026-12-29T15:15:33+00:00",
-        "source": "SoftZone"
-      },
       {
         "title": "Satya Nadella (Microsoft) reflexiona sobre la \"edad de oro\" de la IA: debe centrarse en empoderar a las personas",
         "description": "Satya Nadella (Microsoft) reflexiona sobre la \"edad de oro\" de la IA: debe centrarse en empoderar a las personas Infobae",
@@ -24,6 +17,13 @@
         "source": "Hobbyconsolas"
       },
       {
+        "title": "Microsoft intentó meter un PC en tres pulgadas. Apple hizo lo contrario y tardó solo dos años en destruir su imperio",
+        "description": "Microsoft intentó meter un PC en tres pulgadas. Apple hizo lo contrario y tardó solo dos años en destruir su imperio Applesfera",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbDdheExtY1l2SURtanlHdFRXaXd5a0hoQUFDQURCcWpwZEhqb09tWnJIVk1aQTd6XzVWd2s0WjNaQ3ZNbHhvbmt2RlBpUEIxcFlTbVpnd3NzX2FhejZmeDZfN25fRkVyUUE4RUpzbms2blV1R2YzT1RoNHhxMFlxVVJzU29WbkpUREZoNFRpSHFjbWQ4RTc3cTVadlBFRndhemRRbnJWTHVHSjBGNkdWWGJIQ2xyQ3k5ek5yS2RxYzZPU1lkeENoMC1JdjBKbFR5LTBSVTJ5Z2o?oc=5",
+        "date": "2026-12-29T17:00:56+00:00",
+        "source": "Applesfera"
+      },
+      {
         "title": "Microsoft Edge suspende antes las pestañas inactivas",
         "description": "Microsoft Edge suspende antes las pestañas inactivas MuyComputer",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDU1UlNUbVdwMjc5RzJvTE1FYUttNEZzazV3T1hDTUxMajA5SE1jb3pnVVJBRE9sOURpQTlWd29oTm9SNFBMeE1rSE15LWF4UFJhYU0tS2pXSWNaSy12QmZRaDBkU3lUdndxbkhDak84M1hRcjlFUWJ6MWpid2Z3aHpnZG01eFRWdml2Q2pVUE4?oc=5",
@@ -31,25 +31,25 @@
         "source": "MuyComputer"
       },
       {
-        "title": "Rust en Windows 11: qué está cambiando Microsoft",
-        "description": "Rust en Windows 11: qué está cambiando Microsoft Gizmodo en Español",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GU2dFbWVTVUp3RjN6czJQRDYyZXc1RFA2ZUpfYmViTmhTREJoWmY2U0FDUTh3cTZHcFN6aGwyb1Uyc1NEcUtmQ1Q0NUFST1VndkhTMy1SSlMyaDZ4eFE2NmhhSmgyU2s4djliVFo0N1RVcDFXdnc?oc=5",
-        "date": "2026-12-28T13:32:31+00:00",
-        "source": "Gizmodo en Español"
-      },
-      {
-        "title": "Fondo de Windows XP rehecho, cómo bajarlo gratis en 5K",
-        "description": "Fondo de Windows XP rehecho, cómo bajarlo gratis en 5K HD Tecnología",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XZVk1cjQ2RTFoNTk2VENmVVJDUDU1OTV1amVIdDFoUXYtcWx3UVdoN2RraDMya08wMlhYcmFNNGoyNWM0aUlhSVl1U3poNE1wbUN3Q2tIUWZhMGowd1dVWDJ5S2dvU296Y3hha0t3SHVQRl9JUXNGSmJxRmjSAYIBQVVfeXFMTmxDOFQxX2lmQkFIcmgzcUphOVN4QWlSVGhEN2FqUFVOdUFCcEFDV1hkeGxHX0dpalJ3ZGZ1X0hfRG1aeEdZWEgwa29aZzNzTXBTRFc2Sm9CNC1LOVJQQ192NFQwdmZ3Q2ZWNkNxUU9la0hVTmlid2dVQ19ZMWFyU3otZw?oc=5",
-        "date": "2026-12-28T18:30:24+00:00",
-        "source": "HD Tecnología"
-      },
-      {
         "title": "Windows 11 Gaming Edition: sin Copilot, ni publicidad y más FPS",
         "description": "Windows 11 Gaming Edition: sin Copilot, ni publicidad y más FPS El Chapuzas Informático",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUllvY2dld0M1ajdLM1U1NDFNQ1ZaSHRzS3NFQ1ktNzFkUlJveG54U1VkdjZxUVBocmd2bG1udjNfRGNjZUFvSTNGclNGc3V2akU1YlhBUk1UR21zNUVPWDRJU1paUThBemhvelBPRksyR0lfNVdFeEt2NW8zejZ2QXNoOFI?oc=5",
         "date": "2026-12-28T19:15:11+00:00",
         "source": "El Chapuzas Informático"
+      },
+      {
+        "title": "Pavan Davuluri de Microsoft no da fecha para Windows 12: “Vamos a priorizar el rendimiento de Windows 11”",
+        "description": "Pavan Davuluri de Microsoft no da fecha para Windows 12: “Vamos a priorizar el rendimiento de Windows 11” SoftZone",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0YtN2FXeW1oa3FabUlfVkVlNGhESm9EREhKOUcway1yQXpGSHhqYTV5RGpoTmpGTWtKTFJYY1hzSjJtaWlxZ216VDFGX2lBMU00LWRXUVFMVEdSZUtwLUt1YmQ0bkh2aDBROVBjbmNiY3ZGZ0t2ZWN2OWR0TmZLeTRUZw?oc=5",
+        "date": "2026-12-28T13:10:44+00:00",
+        "source": "SoftZone"
+      },
+      {
+        "title": "Con la RAM por las nubes, Microsoft quiere que los juegos de Steam arranquen más rápido en tu PC actual",
+        "description": "Con la RAM por las nubes, Microsoft quiere que los juegos de Steam arranquen más rápido en tu PC actual Vandal",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN1hPZnUtTi13N25RREdSWmFnbDhvdk5DdEM0NjZoSWxwSmRkOTFnd0xyRHV2MEVRVjhFUmkzUXV4c0hZMW1nVlRHUGFOSnFLRVFQeERvQnZxenlBYk13MmdaZlBvcVNEZkdCZDJlTU5QNmgtWVRJOThKS3RmejdzUC0tTmJYQ2ZmakFna1BIeUlkZV9UTEl2NFVNajZPTDktd2w5SjkxcW1rTnRTVktaNDBqVXFNajk1Um14c051a2lEa1dwek5nUnhFZDZXTEVXZ0lDYzFXWEFfVVpkVDNjdXlNd3Brd9IB6wFBVV95cUxQWnVNYm1rWTdJdzdqVTczejduSnpGc1BEcnlUR2Mwc2dhUE14NXJGVnFzM29JTEYtRi1JLTZYVVFIdFlhdWNlaGdsUk9pMFhYcU0weTdjUC14d0oyeGRhQlpucWh1cThDX1pTcndDX05MVmJIc2paTV96QVNRUUZvZDUyTjh4Ulo2bktfZ1NwNXdZSnV4d3FOM1VSeHQ0djlEeDhZci1RMHZmMy1nSWZrZWwwWkJoMjcxcDctSTl5aWdHM3g4ZjdQSWhfWXhTaUoxX2ZWRGpOSWZzMXJmYk9jckI3bmVZWmJZdmxF?oc=5",
+        "date": "2026-12-27T17:00:00+00:00",
+        "source": "Vandal"
       }
     ],
     "Marketing": [
@@ -68,18 +68,18 @@
         "source": "Retail Actual"
       },
       {
+        "title": "Marketing digital en LATAM 2026: ¿qué te da ventaja?",
+        "description": "Marketing digital en LATAM 2026: ¿qué te da ventaja? Portada",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDBUamVqYmRfQ2E4c0VsdjVjS054YlQteElTRWNHQ2xLalluT3hQX1pGekQzNWRLTGZNUHlxWTU4bVRQRkN4SHVSRmI1bmxNNXZkMU1xSEtPeDFHd0ZETHZwWTNtdC1lc25BVGRGR1BUbm01WWs0eHlFdW1xRjdDNXIxNTdLVXlVakg3VnRyRklRZzliOTdlSHVtMk9PTVlL?oc=5",
+        "date": "2026-12-29T17:27:56+00:00",
+        "source": "Portada"
+      },
+      {
         "title": "Apertura de inscripción al Lápiz de Oro Marketing Digital e Influencer Marketing",
         "description": "Apertura de inscripción al Lápiz de Oro Marketing Digital e Influencer Marketing DossierNet",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUFFbDhlbk9YZWJ3dU5Ia205VDBtMUZVb3BETHdHWXZRbmtHZkNIaGVBZWN4NmpkaFh2YWNtTVZSb3FRZHd1cWVVNXBocXp5a2ppQmxoYk94cklIYmtsY0ZObGtURTFFNkhqdnU2WUNOcU8zcDUyWkZadVdwNzBiUTMtelJCM1Y1TjJIM1RZdnpTVkVPYWVISXdNM1UtMjNneUlrcmxobFZsemdoRGVz?oc=5",
         "date": "2026-12-17T08:00:00+00:00",
         "source": "DossierNet"
-      },
-      {
-        "title": "Inteligencia artificial en marketing digital: del SEO al GEO",
-        "description": "Inteligencia artificial en marketing digital: del SEO al GEO Marketing4eCommerce México",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTUzOE9mX2xManNRUTMwYkJGMmRPSHlqdVJkODZQZ1dPUW9ZSi01R3ZGVGswZlpuX1Q3QkY2eXZqaDROblllalFMZzhQRUlRRUp6WUNJV2lKTmxKUGh1Mzd6dC04aXFQZ1VYdTdVVWV4TjltdVdBSVNVU2xKeTFNekE2Um5RY0lh?oc=5",
-        "date": "2026-12-29T16:04:54+00:00",
-        "source": "Marketing4eCommerce México"
       },
       {
         "title": "La ULP lanza una capacitación en Marketing Digital con puntaje docente",
@@ -96,34 +96,41 @@
         "source": "Municipalidad de Chacabuco"
       },
       {
-        "title": "Los influencers enfrentan tiempos difíciles: caída en sus ingresos y oportunidades",
-        "description": "Los influencers enfrentan tiempos difíciles: caída en sus ingresos y oportunidades Cadena 3 Argentina",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR3lWQV85UURibkdfQkhIQXhkZ0J0b21qakxrcWNFSjhmZHhDT3k1eTRmWFRmZTN0Q1U0VHR0bF84SDBwMW9ocm1JeXB1UzRjbDcxdmxOTHg0S0dNNGo1Vzh2WmxOcjlQNlpTSk95cWlBRWRkM3NrQlFIZGxZa0Y0WGl0bThiSWpVRjUyMlNOblRzLS1FamFtMktMWGdnb2dDR0c0NDBhM2VrZHJWN0gwSE1GYVZ2NVpEUVlMaHdrUjlhc0NkbnhXLWNKa9IB0AFBVV95cUxOa2o1M3pBclF1V3VTcjBfY1JUdWdZcGZJeElxa2F6OVpJQTlFQmpBVXpiM0o0amVUWkY1VXN0MUtucFVJQ0VTQVRXQ3NuVVphREJ1VThVS05NeHFPYXY1aTM3ZVp4b2NYYjdOUGZTMnlyaTFmT1pWZm5BN0hxZ1k2aGxUUFJ4OEVLM3F4dXp5eXY2VnpIc0R5REZxOFZVZmQ3RHhfWDVvUWxiTU4tLWFZdkd6SHBhSGY0STl0aWtlajlQRHg2WVJ6V1FmRkdlNDY4?oc=5",
-        "date": "2026-12-27T01:23:17+00:00",
-        "source": "Cadena 3 Argentina"
+        "title": "Inteligencia artificial en marketing digital: del SEO al GEO",
+        "description": "Inteligencia artificial en marketing digital: del SEO al GEO Marketing4eCommerce México",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTUzOE9mX2xManNRUTMwYkJGMmRPSHlqdVJkODZQZ1dPUW9ZSi01R3ZGVGswZlpuX1Q3QkY2eXZqaDROblllalFMZzhQRUlRRUp6WUNJV2lKTmxKUGh1Mzd6dC04aXFQZ1VYdTdVVWV4TjltdVdBSVNVU2xKeTFNekE2Um5RY0lh?oc=5",
+        "date": "2026-12-29T16:05:24+00:00",
+        "source": "Marketing4eCommerce México"
       }
     ],
     "IA": [
       {
-        "title": "Juguetes con inteligencia artificial: ¿qué les dicen a los chicos?",
-        "description": "Juguetes con inteligencia artificial: ¿qué les dicen a los chicos? Diario El Día de La Plata",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLVU2alFQYWZPc3daTmlmaFhQSUc1X2FaZG9QTWFZZFEyM3ZRVzI0MTNoN1YxQmtpYnVrVXdaS0JvWXJnTjkwV2d1dG1CRFg0dzVjUDNNV0xaRHpOdlFyM1cxdzVuajhldW9rcnY2WDFVSmZxWVdONkZ5RlI1MVdhaFVXd0ZvQ2Vhd3k2TjZQLTI0N2ZuU3VPb3FDeExMRDJkYUh1eHVRc0trRk9rWjlMU3c1VGoteXkyNXBPMDdIWmZJT1lUTkc3d3RoaHVkb01KV2c?oc=5",
-        "date": "2026-12-29T18:01:31+00:00",
-        "source": "Diario El Día de La Plata"
+        "title": "Las bibliotecas robadas por la inteligencia artificial: “En cuanto tengamos acceso a ellas, veremos que las máquinas no son tan inteligentes”",
+        "description": "Las bibliotecas robadas por la inteligencia artificial: “En cuanto tengamos acceso a ellas, veremos que las máquinas no son tan inteligentes” Infobae",
+        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM20yYnlwSlJmc2I3Qk04aFNjbXpPVkVhbkRoOHBRT1UyOHNZd1FiR2pzQTNCbUpiaFRCSHVQcWFPTHA3MFQwV2dkWnVuc3ZRc29vTlEyeXRGUFhCUDhtbWZFY0dMYVV6T2JPeEVaMExaRnRtRTVuaFFyUVlDc2FHd1YwZUxjTk1CbXY3SEN0cUpHXzg2RkpMRU1qdERnWUpxa1k3MjhhOUgwZVN6SnFid294MUdPazRGcGhzNGhvaHV4emdOMVhqajM5RkdzN2FpT2NsYWFZY21wSml6WlBQcXBUdldBUDlCTzctcEJMOEZOUkQ5a0JyOXVhMng4MXFsYUV5NDdxRXAxWUlDSDZ5dkFuTXotcFnSAbICQVVfeXFMT1Bmd19aMXBXZFRvUGVSNXdfN0xIMllsSUEwOHhMUEg2YUZtSW5sRy1KejMwbG1MQlRUY21YbzNTRzFDNG9ua1Z4dXlUVG5tMGJKeVRuc3BOYTJ0bVp0Q2ZFMVpmTlVvODVWMTBMdnd1UlJxX19KSTliMzNlTlRxY3c0VFFfRURpLTNVM29KanF6TXN4LWwwT1lzQzdwV1dvaXJaYklFal9rQXYwQTJIUGRRb0Q5Q21hRDU0Tm1nQm5sOElDakdXa3lGcTBzVlE2dnZPZFJDbEhuTlpmcXRCeUs3SHdkckFDNnRQTkUzWTkxSENrdzl0MC1NaXFGWFpkQlJNbVBIeEx5bHJERk5fTWxNMjJuTzAxaG5fRUd5ZG9Ud1BIZkxoTEFDZnI2SjVEa1N3?oc=5",
+        "date": "2026-12-29T08:48:00+00:00",
+        "source": "Infobae"
       },
       {
-        "title": "La IA empieza a despejar las incógnitas sobre su impacto en el empleo: las cuatro claves que deja el mercado laboral de EEUU",
-        "description": "La IA empieza a despejar las incógnitas sobre su impacto en el empleo: las cuatro claves que deja el mercado laboral de EEUU El Economista",
-        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdGR6OVFpS19mSVdVMHFWTmk1M3k1TnlPaXQ2cERNV0xUUkVIWkpLTnctSVZRQWFnMkxZUEFUQnNDYzZsNXNUX2tWVm5EbmVlaGdIN0NqbDJueG9QeEh0WVVYU2t1b01BTHVKOEN4WkpJejZXZ3d1R0NRMWxQXzJyQ3lpZnJETU9NYTQxWHBvT3BOMExQU3RmOFA1dlo2N0VucWFJMVFhX1JfUEdFRHJDTGZKekhGbU1ONkdVNy1GYkQ0UmVGMkpIMGZuamlRYXhFRDlGTjlabTZvV2Zza3k5RU1EZV9TZk5SY2gzU3NEVHlXejMyc1I3a3kwYllDR1pLUUVPdm5FdUlrcnZlZVBlX2dVU0JSQdIBgAJBVV95cUxOQ2h6YUkxN1hPZk1BdVRiTms5QnMyalM3czI0WnVKbWxXdk1oZHZ5MDIwRGdxaFRxY25jTjhpRHc4QnlIc0F6Y3REUnBkT2pwX1NFdXMyTG1Vc0lEem1VRnpBNGFWZXZLbmtNWjkzOVBwLWNFeTZOV2swVkhFbE5JbkR5OEdLVEk1UWxzSkZvMWJWVHB1RVRRNWkwd0szRF9NZlpjek1CclBCQnljYnQ5QmxGbnl0MVNsWm8tdjg3OFFvOVVNRjZMU19pdTY3WF9STHloQms0WkZJWFI4Y3FQQmdKeDhtc3RXazZvNWk0S2ZMOXZHcU9LSmlpaGlaUE52?oc=5",
-        "date": "2026-12-29T18:06:50+00:00",
-        "source": "El Economista"
+        "title": "Descifraron con IA un texto de hace 3.000 años y revelaron el macabro plan de un dios",
+        "description": "Descifraron con IA un texto de hace 3.000 años y revelaron el macabro plan de un dios Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWNhSTY1aGViMzREUkRack04UnF3eXdDdFZFdTF1M2lRbTVCamtFZzNrdGd6eEcwWjBnSHV0ZUNpQk9hTUV2M0xoY3FaYWMwTml5cnVmWHVBdEdhc0J0SGVqMmFId0s1eDkwTzAzWkFMdi11Z2xxVndnVzJSUkVLTXVKNld2V1YzTl8xODZXRW9WbVhoTFNhSW9hRUE3MDVWaHh1a3NqRW5PdEdJWkh1dWpfd29pa1NBTkpYM2FNeXcxd9IBxwFBVV95cUxPdjl3X05CUU5iUmtQN3FpQnhKUnNkX3UzUEVLdm5ja1ZlcGdyQ1IzZTFnSGVfVncwNjQyR0xuRGk2a1NJb1R0Nmp6dUpkT2sxYWpyN1VuVFVjX2ozX0N6SXFhZThPck4yXzhzc1pGSW5hblk1STlSeXVnaXFrZUI1ckhaekpvazdhR2NXZjRhRGlPSTF2aGhzVnczdVNHZWl3aVU3UzlJa2gzNnl0VXphLXVKQVBMOUY4QnNoZzFBbEpBMGlHWEpZ?oc=5",
+        "date": "2026-12-29T23:30:00+00:00",
+        "source": "Lmneuquen.com"
       },
       {
-        "title": "Musk, Zuckerberg y Altman irán al Congreso por la regulación de la IA",
-        "description": "Musk, Zuckerberg y Altman irán al Congreso por la regulación de la IA Diario El Día de La Plata",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbDAxYmUxZl9zSjhQeU1wbHNVWlpUNzVsMXJlRUI2YUtGRG5tanJXSVAxZFBmXzgzOEZFU09iTjV0SVp0RTJkbmtDT2d1dFNSN05hUmhXQkkzTk80cUZJZXlmMVFQemVvZkNGRG5kQlIzeG0wSHlaS2RGc1A1XzZlMmxMUGxxekNpa1cyTXZNZ3U5eHNlNGllTUtvc0l4QzBGemxTYW13MndsVGZHeXozM2FyTzlPU1dGRml4SDQ4TGlVTlhFVlV1aE5SQ1FUM1NGdFM2dXFWMEk?oc=5",
-        "date": "2026-12-29T18:28:45+00:00",
-        "source": "Diario El Día de La Plata"
+        "title": "El Gobernador entregó certificados de la Diplomatura en IA a 791 docentes y directivos",
+        "description": "El Gobernador entregó certificados de la Diplomatura en IA a 791 docentes y directivos Agencia de Noticias San Luis",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVdCY0VYb2tPOXhvYVJ0eDVrOFR5a1V2XzRLeHFGTGl0MUdlRnNSVkFpS1BPbkdVSjNCM01TUWJDSkQ4WEhiUmtPa1B3NDBZeGxpZXRVdmtlTldiLVlBUWt6MzJyUE5hSk5JUGdHYlVwbHZuRU1TVk41NElFMTJaQzFqaDE5cFp6UVhNUEVEYUpvWEJqcjJ5NWpKY2M5cG1RcEsxN0p3Y2tHb1F5UHIxWUVEeVBHTWFYQ1drN1VrdF9mWnByREYwajRQMmROUQ?oc=5",
+        "date": "2026-12-29T23:30:00+00:00",
+        "source": "Agencia de Noticias San Luis"
+      },
+      {
+        "title": "Google afirma que un hacker accedió al código de dos modelos de IA",
+        "description": "Google afirma que un hacker accedió al código de dos modelos de IA La Nación",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTk0wSUJvMzc2OGF3SzMydXNBU2hDdzdxdENxekZOcWQxTXpaMEY1Qzd1SkItZ3V5WjZZNFVXaFVsMjNPQVdlLWhUVmpzWDFaRmxabU83YVNRdWhNWEF5UFZ0YU5nUXNWd0ZxWW5UcUc2T0IwalVDVTRvQUpGLVFqc1VEWnBELTg4c3dHNWt3Q1FLNXE2WER3emlwYlRweWRselFlQkItRFd5eE96bEcwRlk2VTVad0RfdzZCSy0yWQ?oc=5",
+        "date": "2026-12-30T00:35:00+00:00",
+        "source": "La Nación"
       },
       {
         "title": "Google dijo la verdad por descuido",
@@ -133,18 +140,11 @@
         "source": "Página|12"
       },
       {
-        "title": "Google sufrió un hackeo en Navidad: robaron el código de dos de sus modelos más recientes de IA",
-        "description": "Google sufrió un hackeo en Navidad: robaron el código de dos de sus modelos más recientes de IA La Voz del Interior",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWW84ZHR0VXFHbFRRdnFldy1GQlpWZVB6Mll6U1N6NDVDNVpnNmVkLXJtcEZ3Y25hWkNMdER5TEV5b3Y0NXh3TnE0TVVMVHJLbFlEajlJemVqdnkwT1VENVg3SmNWZ3VnR1JuWnZIUGtlRkV2SUZuT1M1MVYtNWFHLTVzcUVkcGFaUnVrZVFkOU9oNFU0WHNlSXNaVGk3Z1NzaEhTMlluVE9SVnhUQ0xYeTZ5c01ULXZPOFE?oc=5",
-        "date": "2026-12-29T19:27:17+00:00",
-        "source": "La Voz del Interior"
-      },
-      {
-        "title": "Google empieza a poner freno a su propia inteligencia artificial: Gemini ya no podrá ayudar a romper los sistemas de cifrado más utilizados de Internet",
-        "description": "Google empieza a poner freno a su propia inteligencia artificial: Gemini ya no podrá ayudar a romper los sistemas de cifrado más utilizados de Internet La Razón",
-        "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQeGpGOElmLTJaWmkybEVRbDZSU0JidVcyZnlqTHpuNk9CbGRCLUg1dDlsMUtmbXlzc2NBTV9ySXdNNWdiVEREMmRxWnZ6SDcwTmNTbFRYOWVWaWowLWpMUE9qY0JvSWlRanJQMG5UMUZwdjBuUk1PeVViejlWXzU1enZjYWhPNHFXYTVUOHRUUTdTQ3UwcDJIUDdLNzlpMFg4MzJtOFp1UEU0LUZmVUN0aHI2YzI4R1VDS2JBdVV4UDlkckFmQml4QzZRZFR3SXBYaXZvVVdNU2p5NzljczlUeC13RFVheGNzLS1zM3hWSVkyTzZJcmlWQ1VkY1lpMGRicERsQ3lCX3BRM0ZYRTJxX0ZjcE9DNGdxamU5Z09oNHZPY2xkQWN0UHd4bl9Lak1HakhBOHdLUVVXOHh2cHozN1NCeHVqbjRoUDYxdzAzMXpiZmtY?oc=5",
-        "date": "2026-12-28T08:01:00+00:00",
-        "source": "La Razón"
+        "title": "Inteligencia artificial, diálogo interreligioso y economía creativa",
+        "description": "Inteligencia artificial, diálogo interreligioso y economía creativa UNESCO",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnRUNlB1RlBhUmhVWlpjZm1ZaE9xOF9IZVRHYWhMVmkwZWhKTXQ3dnVNVHp6R0ctVGMtZkl0SjY0N2dPRW9HdGhEMHFIUzRndVY5aUN1YjNHNkhXRE5wTkNBTjJfQlZka2FybU9teEhSaGNIcWZuS1VJV3AzRFp1MXNRUGU4VEZObFpidXZ2Y2M0eGFXdkRlcjdxSzhkMDBJM0dYOTBQYTlaM1VjMUpZNHBDVXdiX2g0UzVDbG9ick93QnZn?oc=5",
+        "date": "2026-12-29T19:19:51+00:00",
+        "source": "UNESCO"
       },
       {
         "title": "Estos son los platos ideales para la cena de Año Nuevo, según la Inteligencia Artificial",
@@ -156,32 +156,11 @@
     ],
     "Vaca Muerta": [
       {
-        "title": "Vaca Muerta frenó su racha récord: seis áreas perdieron 26.600 barriles - El Economista",
-        "description": "Vaca Muerta frenó su racha récord: seis áreas perdieron 26.600 barriles El Economista - Últimas noticias económicas y financieras",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1ZTdjF3QlpYWE15OTA1WTJDVWZfcnJXOVNMeEU1bXdmZURpbUZxbHpkdGRqWVNsVEFnU3U5N3MzelM3NHVISzNUcm1vWi1QNjlha0NISXNwM1UzOW1xT2JKSklHNGY4LW5nWlMyR3lxOUNsRDlmYmpJZHVuVF8yWjIweFpLYXFYaW1ycG5fdmZQVlIzb3RQN1I4VUVQMWh5SnlLNXdJLTVGSDd5QU9JQmxmc9IBuAFBVV95cUxNWk0xRkhNYThwMVM5a09FNGtWZURLdENXb2FhX1QyUko0SWcxR3FzemtfRWZodG81dl9lZDVLOFppOUc2djItRUlvaHl3WTA0SVVYbTFZc3g2MDZtY2k4eEVDbGV4NnI0MURjWFpyX2UwZ090WjhhOWpSZkFRSl9NczBkdHpwb0xnNXYyQktXTXVBM1NWS1BPUlVjcnhuYmRFM1VZX1RhTzlOOFpHNEJ5NDA5bVVVMUdk?oc=5",
-        "date": "2026-12-28T17:29:00+00:00",
-        "source": "El Economista - Últimas noticias económicas y financieras"
-      },
-      {
         "title": "Vaca Muerta: las bombas de fractura comienzan a usar GNL",
         "description": "Vaca Muerta: las bombas de fractura comienzan a usar GNL Lmneuquen.com",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0JQUDloNnFjVXdGYU8xTU1ULU90UnQ0WUlfcWpBYVhRX0ZVbGlNclRuZDNLcFRMMDh2LWVLZWpSelVwdlUtMkhVbWZEN2YxVllHMTFXSmRkSE5hYzFPOEtqR0VKV0FPMnhMVXNaZnM4Z3lHQkJaZ0dKckR3RkluM0MzYWhBMk1YeGhYcm9OUzhLWmRzc1d5SDdaWm1sOGfSAaQBQVVfeXFMUGt4MTN5b2tKbGg5YTYtRk5paGNNOV9MUW84bnJkMGxpNG9OZXVOa3dXLTBwZE1ucE5RXzI0X0YwdlNQejNheldkM1QtSzEyXzNYVEt6Rng4d1FYVHQ1SlZERG1MMEs4d2MzZmw0V1dFY0JraDZ6SkUzUmVmY1d5RUc3Z0otOW9KZkppeFNmZk9aeDExOHBzSWs3QTl3SDhoVGFxaTU?oc=5",
         "date": "2026-12-28T20:30:42+00:00",
         "source": "Lmneuquen.com"
-      },
-      {
-        "title": "Vaca Muerta: usan GNL en bombas de fractura por primera vez en Argentina",
-        "description": "Vaca Muerta: usan GNL en bombas de fractura por primera vez en Argentina Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUgtal9Dd0xUVkZsRzlZSHVJdGt0QzBMNll6OE5LUGRlMUNiRUxSOXd4eUlHOURqS3E5MlhtR2ZQc3BqS1cwRDNvcTY2RzQ3X1hiOW9PVmJXMEp5THR1aXNyV0ZfRG9RYzl6bHdFamdCRTV3NTNKOGxCeTB6NFVwSFZjV0RLWTRINU5BdmxqZmRLV2VyU2JoVWtiSGFXdjNVSmRBNVY4TzFRU3JH0gG0AUFVX3lxTE84ZjZzSzFEcVI5RkhYaDBhZ0xiU2dSUXJXN0hXcWVybzVUX1Q4OWlLTTVUaWgzZDhNVlJUcWVyc1hQV2ZYQ0RtU3REOUlieVZvOVozaDhnUkhyaE1rd1dWd3dvRGx3bG9pOGVhbHZ1MXptaEttNTZGbmhubFZuVWtOVTdoZTBKc0RPVmVvNDJHVUwzeDNjVHRKVDd0Skt2Z045am40X1JsSjJhMVlnZ2hFS3dIUw?oc=5",
-        "date": "2026-12-29T03:40:00+00:00",
-        "source": "Diario Río Negro"
-      },
-      {
-        "title": "Avance clave para el GNL: se unieron los frentes de obra del Gasoducto San Matías y Southern Energy en Río Negro",
-        "description": "Avance clave para el GNL: se unieron los frentes de obra del Gasoducto San Matías y Southern Energy en Río Negro Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN3NjZjdIczJSek9YTlhaT0x3MG9zWUYzeXljTWEya2FudFVTX3NGaUJJVWZWeXhQQmhleENyclYzdXppWlVKa1d6QVFheHFuclRSRHU1eXdDeEI3RnI3Q0k0SUxoU29lSy1UMnZvYzJWQTZmV2xzSTg3bHJyd2Z6a010VlZkMGwyUS1aeTZVcVg3Q2R4RWJjcmhOZjVsUWhiYktVM2x6YUFoWWRhcDFGWkI1TVhtZzhicXJ5STY4bnMxRS0zaWVDbTdnTGl4UTdBdVpmc3ktemo1VVhRSWVWckltTzd2QU95Z2VpS9IB9AFBVV95cUxNNnRuT0dPZDJWd1NvTmltX29oNXhjQVlyY2ZfTmE3blJJTTJWMk8xSmFuU2x5dUlpYWREYlBJeXNMOXJVR2ZiajdjMXBPZG1VeTdPVVlEYWdVNkNPMjB5dURlUEUxLV9QdWFEd2R3S1VvWHRQZ0lRcmxzNmJYOEZna1hhWC1wR21qaFFhMVZ1X3dNOC1DQjMxN3FwMDA2S2E5Ukc0OGNHeVNoVVdwQWUwZ0VoUG9WOFM3MEI5MjJlTVNMT0QzOUNEdWRFTTZuTXJ3bGwybmh0Ykp4S2cxa25YT3gxUXJVYU1MQlFFaDk2NXowQkdn?oc=5",
-        "date": "2026-12-29T18:16:44+00:00",
-        "source": "Diario Río Negro"
       },
       {
         "title": "Vaca Muerta: TotalEnergies concretó un primer test de exportación de gas al Brasil a través del gasoducto Juana Azurduy",
@@ -191,6 +170,20 @@
         "source": "econojournal.com.ar"
       },
       {
+        "title": "Gas de Vaca Muerta a Brasil: Figueroa celebró el primer envío por el gasoducto Juana Azurduy",
+        "description": "Gas de Vaca Muerta a Brasil: Figueroa celebró el primer envío por el gasoducto Juana Azurduy Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFZBc01CdnFKeHFFdTVfZ0hQZ1oyVTVwczhfeDBzY2lDRDVWX3V0SjV2SDdfMkVhb3Vvajc2bEdIb2hSVldOa1c1UTBLbVNhTHg1bzJHaVMyTHgxclYtZHB4MXVjWUdfU2d6RVRITlRQN3lrcXg0SElCbWE3bXdkLUxKWGlSZFhyN2hkajBZblBJdWxoeEt6TWFJei0xd0kyRm1ySFF4eFVpeGpiOFpxVXBKRGU1ZUFHOTJwZGh4VWFOdHRVLUZoMlpnY29kRzhXLUHSAdoBQVVfeXFMTkEwMTdYMWZBUzA0MDhNQlgzb2hwOHlJLTBtd0dqNlhlRXlTV2dZNVpUR0x0cWlwYUEybTBJSkJlT1JQUk95M1pqMzczV2NEWXlHai1XekRRRzRldEt3NGtVX3lWbTVJa2czR1hjZjZORGNSM1I0bjlPMWxmUVJ4bkFVUkQxaExYcFRKY3JtS0V4U2VheGJub3FRZVVCaXZVY3JlU0E1ckN6Q1NsZEhTZ3Bqdnd4UmJFd0ZFWjJMZkxpQ1VfaElMalcxTWVXRzdpS18xX0tqTHlVeWc?oc=5",
+        "date": "2026-12-30T00:11:51+00:00",
+        "source": "Diario Río Negro"
+      },
+      {
+        "title": "Vaca Muerta frenó su racha récord: seis áreas perdieron 26.600 barriles - El Economista",
+        "description": "Vaca Muerta frenó su racha récord: seis áreas perdieron 26.600 barriles El Economista - Últimas noticias económicas y financieras",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1ZTdjF3QlpYWE15OTA1WTJDVWZfcnJXOVNMeEU1bXdmZURpbUZxbHpkdGRqWVNsVEFnU3U5N3MzelM3NHVISzNUcm1vWi1QNjlha0NISXNwM1UzOW1xT2JKSklHNGY4LW5nWlMyR3lxOUNsRDlmYmpJZHVuVF8yWjIweFpLYXFYaW1ycG5fdmZQVlIzb3RQN1I4VUVQMWh5SnlLNXdJLTVGSDd5QU9JQmxmc9IBuAFBVV95cUxNWk0xRkhNYThwMVM5a09FNGtWZURLdENXb2FhX1QyUko0SWcxR3FzemtfRWZodG81dl9lZDVLOFppOUc2djItRUlvaHl3WTA0SVVYbTFZc3g2MDZtY2k4eEVDbGV4NnI0MURjWFpyX2UwZ090WjhhOWpSZkFRSl9NczBkdHpwb0xnNXYyQktXTXVBM1NWS1BPUlVjcnhuYmRFM1VZX1RhTzlOOFpHNEJ5NDA5bVVVMUdk?oc=5",
+        "date": "2026-12-28T17:29:00+00:00",
+        "source": "El Economista - Últimas noticias económicas y financieras"
+      },
+      {
         "title": "El otro negocio de Vaca Muerta: cuánto cuesta comprar un departamento para alquilar a las petroleras",
         "description": "El otro negocio de Vaca Muerta: cuánto cuesta comprar un departamento para alquilar a las petroleras Clarin.com",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmJ2ZzhjY2Z6R2NFbW9oUkNyZ1ZsdXpwUWZpLUsybVVBbWpEME1VdnJ1Y0NucURtWDR1ckxScktLWWVxN01heDRTdDAwUjlzZ0NRZXQ5NHVsdUx5U3ZaYlFhWUU4NEJ3LXpDMG5MbXU2azhzWkZ6NENrVWl5ZHdUNlZUNlBwWExWRDFjelJrdC1Ja0pYRS1JNHhaV0V0S25vTWFiZ0gxaF9iY05yd29acHFYVHhWb05mQk9fRtIBwgFBVV95cUxPNE5IbkhhcXd2bFNVOVlCY3h1ODY3Z1pJRGl0WG1UbkJlb3VLYWlOblJrX0R1aUs5clhIM2FLRTBaR0ZrWjVJU1RkbjhMb0M1VUhMdmQtVEtiTDNpb3dVOXoyd3NUNkNudnFjSmYwYkJEemJXN1JkNGdzV2JVcnVzd2JMa1ZLRmJxS0oyVlJERHZlV2hwSnRIOUcwZmhjWmRNY1E3VVFac1FldUg2b21fOThTYm1FMjdEYWpGVERLT0hNdw?oc=5",
@@ -198,11 +191,18 @@
         "source": "Clarin.com"
       },
       {
-        "title": "El Gobierno aprobó un nuevo RIGI: un oleoducto permitirá exportar hasta USD 8.000 millones al año desde Vaca Muerta",
-        "description": "El Gobierno aprobó un nuevo RIGI: un oleoducto permitirá exportar hasta USD 8.000 millones al año desde Vaca Muerta Infobae Aprueban el ingreso al RIGI de una inversión de US$382 millones para un nuevo oleoducto en Vaca Muerta La Nación Pese a la vigilancia de Estados Unidos en…",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORjZ2RmZVejZkYmdlUnlhVmF4aE5fUENIRnFNOURFc0FnelM1Y3pWMktiM1ZlUXBtbzVmdWtobTdyalNvcVJzVGR3TXpmUHFFZldBLXFKNlFlOTN4SG4xNXJEM2UyQ3A5QWJCQTNrX1F2a3ZTLU1EeWVkdFhFSHRSY2lmMThJWERTNGoyZFVGTFVqcHhYd0RLa1NEdDA0OWh5SWlod3lQeUhtdXJkWDJXUTJFUGZuZGNYZlI3dzUzcmY0V3ZlbHdVa1FDbnNxQWpZYTl4MDE1dHJCRkFHcHhEQXpDZ0hGWFN3QlZNWFlpSdIBigJBVV95cUxPUlZlRFg2SWVDM19yV1A2NXZqS2NhNXh6X0RsUDRVeGV3NWFhdGF4YUhMa1AzZy1xdTRsaUkxLXdCRHNKaEx4aF9tNXJySWJ6RHdTVVZvcGdjY3FjUzhqOHZpamNCVUl1djRaQmhiSm82NUFlV05qQVItRVFtZjY4VFV3dWJyVnYyS1oxYWJub192a1hTZnpQX3RyRU9MMzN6N2FPdEhaUU81Q004T0J2OXpRakdjdFY1dmc2c1hkQ1dUVjA3RFFqM0pDQ3I3U0cyY0FUVFExUDVYYXFXSk9saDhsVXUtMW1sSHFwTE5icFUzZU4wUUlfbFVHZmdZWjE5YUhIZnI5VzJtQQ?oc=5",
-        "date": "2026-12-28T17:14:00+00:00",
-        "source": "Infobae"
+        "title": "Vaca Muerta y las vacas vivas: sacar el freno de mano para más inversiones en el campo",
+        "description": "Vaca Muerta y las vacas vivas: sacar el freno de mano para más inversiones en el campo La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTi1hd3p4Rnd5d0xQRUY3NUs3QlNNYnpnUTZIY1REVXktTlRfSkIwXzI0UFlFX2dKbktkcVhKbXJBRi1jZ0lUYjBLSzVzM0FYX2N5SUVYb1BKaTdfbHo0RjliUGF3LWNLOGVEMm1CYlJua3JJSHJ5QmVRS0pfZmpGczlqZVJRZkpZRzdrTjFsUjdIQ2VIMzFLMTRna0Q3R0ZiSzcyUWVXOC1GOVk5RlJsWGktSU5UWjZOTGlTMmMzMU5vVTM0V0VMLXQ4OUVqd1pfanpHZVVLakU?oc=5",
+        "date": "2026-12-29T15:33:00+00:00",
+        "source": "La Nación"
+      },
+      {
+        "title": "Aprueban el ingreso al RIGI de una inversión de US$382 millones para un nuevo oleoducto en Vaca Muerta",
+        "description": "Aprueban el ingreso al RIGI de una inversión de US$382 millones para un nuevo oleoducto en Vaca Muerta La Nación El Gobierno aprobó un nuevo RIGI: un oleoducto permitirá exportar hasta USD 8.000 millones al año desde Vaca Muerta Infobae Pese a la vigilancia de Estados Unidos en…",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTFwaXE5dTBrNFdZVHN6eGZZSWRJNnppbklsREc5cGY5TFlUcGtQM1V2N0lpZzR1OHhGdHd4TFhJb21NNEFmZ1NLZHppODFjcjJPTEM4T19fam5CM2lreGxuV1JpQ3h4SmZ4REgyQTdoOUNJTmNRVUYxVzZDNFdYRGdFZnFNbjJFcGRMejlMOEtPQmFtMnVUTlczcE5ucHJLd1JXTTNBbEVNUTJJM2ZieXNNbEZURzdSQ05aaWJtVFFOdFVnemYzNHpiZmhkNHhBSnRjcjJoN0xYZWw4?oc=5",
+        "date": "2026-12-28T21:22:00+00:00",
+        "source": "La Nación"
       }
     ]
   }
