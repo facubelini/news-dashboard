@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:07:05Z",
+  "updated_at": "2027-01-01T09:10:43Z",
   "categories": {
     "Microsoft": [
       {
@@ -8,13 +8,6 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcDBFejRZSlVVMGlDUWwzdGRnN2w5SEprbEcwRHNRUnZvc3g5QTdzeVpMeGZPeFZoQUJMbHdWR293QVZRTS0zelppQ1h2ckNTNzEzcV9ZM2ZlTEViLWhBdDNQWlE3RzhuWl9EOWtKLUVVNWJTMzF1SlhKNmMtWWd2ZjhvbGpwS3hjWk5RVWE2dDVWUzdWdDdRby1iYl8tUHlBMWQ1ZHVqMzl1WURoNkozQUZOcHZ6dVJybkplQ2dDT0lKaGRxSVN6ekZvTmdod0xKTm5xcXp2VFgyRGRWM2xibNIB-wFBVV95cUxQZzFWMzNJNEZ1VnJ5U2lSRXY2MG1oYXFic09RaXE5ai04MHZQWFd1dXotREtrdEZqOThfZDFoN1pGNGJmQURXdkZCemhLMjhtWU9YU0N1R1IzcUQ3MXJTSGk2bXFzTnVseHVKU1h6SHdUWmszakVCdXRidUpsaVR4bklWMDdfRmp5NU5uUV9BUmNXd1F6UUNLV1l5Z1M1WndxbUh1SDM1WjJyX2NuRUdWT2M2RC13S05sTGQzdWZmSFhfY3NiSmdpRFd4anpIYkY4bHZFVE9NZjBWSFFTeWhVQWNhNy1IX3dPSTVCNWNDRGlFTmd3VXlfYW44bw?oc=5",
         "date": "2026-12-30T21:40:00+00:00",
         "source": "Infobae"
-      },
-      {
-        "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
-        "description": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\" Xataka",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWTd2eWtnRFhCMWdBbzZwcUxQaWI2Mmh2OHZNejZhWEowWE9mTnZLZ0JVdXlRRV8zT21wakZLTUJBVGs2QzBTZTJlblRJMDFHd2ZKMV9teHFGNTctSDF3RTEwckFCUzFpbFFRcjhVOURvVlRuSzBRTmJJMVVYRU90SWRkSHJvclFpR1NsRDVxSWQtLXhrenZ6d21sLVhVZGJaNUsyR0JZYnpIOXlGc1oySlpldE1jQmNIT1VKdDhBSS15cjR3X2daVGNLNDJIbGVFaDFPZ2l2eVpRTlJ2WFM4N3hVSDBnUdIB6wFBVV95cUxOb1QzaDYtbXB3cUFVVGdka2liNkhXSUtpaEVRaUdnWWU5NjYwc25UMVlydkxpOFNGdnFXRXFfNF9tdko5MGg0VlVuYXlTcXFqVFY2NF9hOWNHZHA5UzJEbkt1amo0QUxUNWdRcU91OTAydWZTUFhZNHMxYzFsTnRCSGFHRl9RYVN4NzdSSDJBa3c3RjNOREpLWnF4aWFzbmJyc0JyNE5iOHMxTDh6d1MwX0VoNDhQeTBaZHN6bmNWanVZeWZ0cmo2NzlNT0ZGWE0tNldtMTdEeDUzOUhzUXU0LUt0RzllSlNBa3lj?oc=5",
-        "date": "2026-12-31T13:30:49+00:00",
-        "source": "Xataka"
       },
       {
         "title": "El jefe de la IA de Microsoft hizo una predicción para el 2027 que inquietó a todos: “Podrá realizar la mayoría de las tareas de oficina”",
@@ -31,6 +24,20 @@
         "source": "A24.com"
       },
       {
+        "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+        "description": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\" Xataka",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWTd2eWtnRFhCMWdBbzZwcUxQaWI2Mmh2OHZNejZhWEowWE9mTnZLZ0JVdXlRRV8zT21wakZLTUJBVGs2QzBTZTJlblRJMDFHd2ZKMV9teHFGNTctSDF3RTEwckFCUzFpbFFRcjhVOURvVlRuSzBRTmJJMVVYRU90SWRkSHJvclFpR1NsRDVxSWQtLXhrenZ6d21sLVhVZGJaNUsyR0JZYnpIOXlGc1oySlpldE1jQmNIT1VKdDhBSS15cjR3X2daVGNLNDJIbGVFaDFPZ2l2eVpRTlJ2WFM4N3hVSDBnUdIB6wFBVV95cUxOb1QzaDYtbXB3cUFVVGdka2liNkhXSUtpaEVRaUdnWWU5NjYwc25UMVlydkxpOFNGdnFXRXFfNF9tdko5MGg0VlVuYXlTcXFqVFY2NF9hOWNHZHA5UzJEbkt1amo0QUxUNWdRcU91OTAydWZTUFhZNHMxYzFsTnRCSGFHRl9RYVN4NzdSSDJBa3c3RjNOREpLWnF4aWFzbmJyc0JyNE5iOHMxTDh6d1MwX0VoNDhQeTBaZHN6bmNWanVZeWZ0cmo2NzlNT0ZGWE0tNldtMTdEeDUzOUhzUXU0LUt0RzllSlNBa3lj?oc=5",
+        "date": "2026-12-31T13:30:49+00:00",
+        "source": "Xataka"
+      },
+      {
+        "title": "Las 15 predicciones más oscuras de Mustafa Suleyman, CEO de Microsoft AI para 2027",
+        "description": "Las 15 predicciones más oscuras de Mustafa Suleyman, CEO de Microsoft AI para 2027 Aire de Santa Fe",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTlsemNCbTlqaUhzVGg4UW4xeHp3ekYzOVpSRXdlUW56VUFCT1o1b28xeDBLcHpGTVpQNDV1MHNYQjZ5cHM3MHl1VG4zdnhaeklhWGFpQ2daX05HTVdtT3pxcVh1aWJLMmRZTDdua05VMGJjSndoT0xFVm9aVFhZVHN2RnVVWHRxZFF2Y29MSjQ4WkJtNlBiNXpudHB6UjFISWxMaXE4SGNLNzhDY2JvRVFMaUhFR2c?oc=5",
+        "date": "2026-12-31T14:41:00+00:00",
+        "source": "Aire de Santa Fe"
+      },
+      {
         "title": "Las 15 inquietantes predicciones del jefe de inteligencia artificial de Microsoft para 2027",
         "description": "Las 15 inquietantes predicciones del jefe de inteligencia artificial de Microsoft para 2027 Contexto Tucumán",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHZIQW11NllfZGtTZThmT2NkLWRMSmkxZFIzSUFBalRTaXUzYmtBQ0dVYkVuNmFRc0JZQnlueUFCb0VweWxYZ0g1OV92QUx6Rk9kVGtGVmxkSng3ZnNkbG9Rakw3OVFRb09LdXlLajhmUXYyN0ZNdmR2eEM4X1dqWFJwR0I1Q0NPN1RpTDZsZkJWbnF4bFl5dm9IUFhqMTJzWmFvWEx0WmVUb1RXSU91STYtOFZnd0RKVWRINjU5TnFuMkxWUVFOS2pIdmJDbldGXzlWcWNOMA?oc=5",
@@ -43,13 +50,6 @@
         "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQi0yWXNrYzlrV2JCXzNESjA3TUZfQW83Smlrc19haTZlbUxQWDdOc2d2Y0tsY3BDQXRrbXNWU19iLW1aODE1emUtODdCaEZObUwxQU95ZE1UeXQyNGNxNzE2ZEtoWHJUNk96c2YxcU9jWkJqekRqdmR6LU55LV9YQ0FBaXdfNFZZVFltdVZYY3ozcVM4Um5HYzMxaFI3eWxhWnlsZWFhRlZHQjl3cmx4aW1tZTJETzBIUDJSeUFnZmZGTEp1WmwwamNiQnZ1T0pCeUMyRmtzSHA2TDYxVGpGeWpIZm14bXRCRll4Rjl2RzhmVWtqbGZnWndFZ2VYSDVEaHprMlI2V3pENzBtc253WERza3ZIWGxua1RGUUNZV29uc0VSSExhellEalVQWEVPSEwzWm9vQTdubHdzS09lRFdmRnh5N2xVME5obVNkeTBod9IB7AJBVV95cUxOSTY4ZEJOdFlibkRtNGlocUhQNGZHVm9qcFZJMF95SG5xZXhFekZrTjVaVzZpenFyNVlrTFZEYy1IX2dPSHNRV0JUQms5clhEQnRNZzdwd3hURi1RRHd4NnJIY0xzc2lsUUt4S1Z1YVhweEZPbnZqSW42djA0ak94Y25WOXhSNzNYdW9CdTdldkJ0YmkwVXF0OWtxUzNGX0NoWkVaSlBLM29Xb1d5NE9yV095RDBuRHRETzNYZGpOZ1Y0dDZlSTlTM0I2MHdsZjItRjc4bzZfSWtNZUhCNWNZd3BrTU9lUXlKb2paa2ZuRjI2Q255NldybEMtYnZPU21IU052TjJGb21BRjBHTGVsaFQ2VEVFSzJfT2hMRHZpUnlVUktiWjVSX0xyYnp3RjI1OWlkSHN1QkFySW5SZnc2MWpxRGxUNWZMYnRQV05mcXk1TktweTJLQjMyNEdfekIzci11RW5sU3pqeW53?oc=5",
         "date": "2026-12-30T14:55:00+00:00",
         "source": "Infobae"
-      },
-      {
-        "title": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
-        "description": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM Xataka",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUsxN1dJTFJHT1p6NWpRSXBMOVlWOVN5TWE2RzFSSTZHbGpSdnBEdFp6Z3FtX2dNWGpESnRQX3NBRy04TmtJaTJLZEJVYktyaU9kM28tZUFrU2syMjQxWTVkeVdobGpiRE5vcU5TZHZvVlR5WWZJNThhMGllYm5IUDBPdVR5dENpSDdzblF1djhEeFZzOGRhMG00VnBZVWtaeGxtTU5DalZsUFdqUVhnWTk0YmHSAboBQVVfeXFMUHR0dG1JMWVETElwT0pHS1VjbU1HMmc3UmFQcldDcHRrcnpQaGl6N1h6NDlocjVnZTJfWnJwd1ZhWEFLOUU2MjZ3ZHRYYl9SaUVTa0RyUWdnak1ZanNTSE5GYU1SYktZQ0xrOFE5elhTSzJnY3RTWkZ4d2Fzd2hLc2phSDFYeGRnbXQwSTRZRnFpRllXY3lJNGNKNVBSMkRLblhoXzlaTnhaV29MS21YRjBfZFRzRXcwMFFB?oc=5",
-        "date": "2026-12-31T10:00:52+00:00",
-        "source": "Xataka"
       }
     ],
     "Marketing": [
@@ -68,11 +68,11 @@
         "source": "Infobae"
       },
       {
-        "title": "Puerto Piray realizó un taller gratuito de Inteligencia Artificial y Marketing Digital",
-        "description": "Puerto Piray realizó un taller gratuito de Inteligencia Artificial y Marketing Digital Multimedio Genesis",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXY2d1F5Y2ZyOGxMZUxWeXpKLWVnTFRoX0t3ZE1RQ0RpZ0ZNVWsyWmUtbTh1RURQVjRUZlUtakY1RmM4MlJlYWZYTU1FSFctTW9hUW1VZEFVcUxrZVU3X2tkeHBRUEc0eHFtVG12ZlJ2YmNzZHpVSTJZaGJlbW1aY0xYNlVUd3FnWkFkMzFTcEhsdjBKLUtmVkIxc0poczhKTU1yZXItZ1l3SFZLTnlFSU1JV0pCM3ZWT09VOGkzeDdZNlNKdHFndlJmeXVoMFhWNEhKSXBVdGM?oc=5",
-        "date": "2026-12-31T12:26:00+00:00",
-        "source": "Multimedio Genesis"
+        "title": "Publicidad digital 2026: AdCP, agentes de IA y editores",
+        "description": "Publicidad digital 2026: AdCP, agentes de IA y editores El Ecosistema Startup",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjVhOW5aSm1temJNM1ZtUUthMHpJdGNVejBRNmlvcUl1eVl6RzJaQzVxTWZxTlJkYkFIS19LY1BkRDQ3LTdWV3V0eHhHVEk0c2pwYWtSRkJZdXQzaVJJRmhDMlo1Nlp0dXZpMFJvWk5KdW9HV3dLNTJmeFRnVjZxbXBVTDU0andYdzRfSA?oc=5",
+        "date": "2027-01-01T04:21:25+00:00",
+        "source": "El Ecosistema Startup"
       },
       {
         "title": "Se realizó en Puerto Piray un Taller Presencial de IA y Marketing Digital",
@@ -82,6 +82,13 @@
         "source": "Stop en línea"
       },
       {
+        "title": "Puerto Piray realizó un taller gratuito de Inteligencia Artificial y Marketing Digital",
+        "description": "Puerto Piray realizó un taller gratuito de Inteligencia Artificial y Marketing Digital Multimedio Genesis",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVGw2aHJUcWVwbm9xTDA3QXA5SmtjVFpXbEhmdDM2SndqNFRWRktMYmRqWGdDSXYzejBEMUwxT1N6UE5tOXVDcTRuaEdRNmlIMUQtWHhrWlotb1cxc2hGdDNhR3RKXzRTNWVjTlMwQU50cVdUdnRCNjBGQ01zQ1dKZ2UtVkJNV1ZiMmdVblo2eGlnS2RiVXI1LWZ6enNDYTZMblBxZEQ1TjI0TWgzTzZVbDFDV0pIWGRpc1JHOWZjQ3dZeEYxTE5zLTlLWmxXVlNZWEI1QklXVFRQVFVXX2c?oc=5",
+        "date": "2026-12-31T12:26:00+00:00",
+        "source": "Multimedio Genesis"
+      },
+      {
         "title": "Apertura de inscripción al Lápiz de Oro Marketing Digital e Influencer Marketing",
         "description": "Apertura de inscripción al Lápiz de Oro Marketing Digital e Influencer Marketing DossierNet",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUFFbDhlbk9YZWJ3dU5Ia205VDBtMUZVb3BETHdHWXZRbmtHZkNIaGVBZWN4NmpkaFh2YWNtTVZSb3FRZHd1cWVVNXBocXp5a2ppQmxoYk94cklIYmtsY0ZObGtURTFFNkhqdnU2WUNOcU8zcDUyWkZadVdwNzBiUTMtelJCM1Y1TjJIM1RZdnpTVkVPYWVISXdNM1UtMjNneUlrcmxobFZsemdoRGVz?oc=5",
@@ -89,92 +96,99 @@
         "source": "DossierNet"
       },
       {
-        "title": "Cómo lograr que Google y la IA recomienden tu marca en 2027",
-        "description": "Cómo lograr que Google y la IA recomienden tu marca en 2027 Mendoza Today",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUxxRE1fSTA1RnVQQ2poY2pTdmtVZTBIR1V5UkhGVXJ3MWNNX0FjQXY0UXdPLWNSM0ZlWXJQckxLMk91clRVUE1ZdlVDV200U3Y1NFo1cFFOMDZ4OExzZDhvNWRMYnJvUS1lYXRKa3RET01VdjdHRXpRS0ZtZl8tWWszMnJmQWd1aFJ4MGtEeFlPNzdkM2JZMnVlYnpiZEJZV0ZJWXVDSDY4aTRN0gGXAUFVX3lxTE94bTdOT1lSN01oZkQxVG0tOVV1SmI3a3JDcURJbkJPTVRkOGhrb0w0bjY3TW9mUU43ZmhvR2FWaTBzY0VwTms1MnF5Rkl0eVA0Ni1CbkxTYjlMVHBKbnJyenh4dHJPckRxT0lseTY2V3ZqV1ZmNDJHYmhQakNiY1JVU21venpZSzJ6X2g4em50VDJVTjY5aVU?oc=5",
-        "date": "2026-12-29T14:26:36+00:00",
-        "source": "Mendoza Today"
-      },
-      {
-        "title": "Google limita datos de IA y OpenAI refuerza su división Ads",
-        "description": "Google limita datos de IA y OpenAI refuerza su división Ads El Ecosistema Startup",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXdQVDg1WWd6TTlpek5EeG56QmpyTzBQb2w2VzhEdmdKWnVFSmxGUzZYWmpDV3R2Q2dRQ0NNejdvTXN1Rk5ZYlpoczJtTkVtVU1LOUZIbm83T0xOSnJmNjA2ajB2RGExRzQyS0F3M2Y4eHlIejdPRHZwSjlOZDhaT1RNQ1h4ZDZwWk56Q1R3SWcyVlYy?oc=5",
-        "date": "2026-12-31T16:21:23+00:00",
-        "source": "El Ecosistema Startup"
+        "title": "La ULP lanza una capacitación en Marketing Digital con puntaje docente",
+        "description": "La ULP lanza una capacitación en Marketing Digital con puntaje docente Agencia de Noticias San Luis",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlNaYm8tU0JKb0NwNGZ3bFRWNThOTkZsWGlZcVpPd0trS2Uxbl80RFd1Z3lnZTE5ZDZoZnJuTlBVR2RUSjBWM1Z2c2tYTnVSWks3MERkZmdGdF9ZNzRtWDZiS1ZPREtheUxnUVpIN0plWTM3VVdCcWxHYlhGQ1hxWlVYb1lVaGRlX1hXeHJYNzlkM1k5LWRxN2FuUk83Y2pfTUNsZkllNThyQ1BLUUpfUGoxbFZ3b252?oc=5",
+        "date": "2026-09-28T07:00:00+00:00",
+        "source": "Agencia de Noticias San Luis"
       }
     ],
     "IA": [
       {
-        "title": "Wall Street cierra un agitado 2026 airosa, pero no ilesa",
-        "description": "Wall Street cierra un agitado 2026 airosa, pero no ilesa La Nación",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlZRSlR2RWx0MWNjTWh3NTBIWXhWRFdPX0RGbE1ISktMMThpckNpa0RmSnBXVFVQNjQwS2VNLXpGWmxneFVOZTBCX29JVEVyRWl2bGlyV2dibGlfRW1Pb0Jtcm0zenJtYVpETF9NbWRvMk0xdXRuVWlScGNqSnhEQTB1WWxaOGJBRGhnMmRvUUw0bE9mVzJzWFZwS041Mk5ibElXUkVDWUJ0UkZ0NXRRcg?oc=5",
-        "date": "2026-12-31T22:35:00+00:00",
-        "source": "La Nación"
-      },
-      {
-        "title": "Lo que un silver tiene que saber sobre la IA antes del brindis de fin de año: siete conversaciones para arrancar el 2027",
-        "description": "Lo que un silver tiene que saber sobre la IA antes del brindis de fin de año: siete conversaciones para arrancar el 2027 Infobae",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUG5OU1E3WHNURHRJbjZxdnY4X0pwWF9ENnlUYmtFQmFjd0s5RDNDMVZIR0dVZmNwVUJoNUhjTG1aS2s0N0J2UG0tYzJEdllmM3RLOTQ3THJjam1tQUxTOUdfZ2NxZE1sZmhtN2FUTEFLX3pRaG1hby1Rc254LVNyZVZIRGUxNWpWb3R1OW1yaFgwWUI3Z1FyelVSMHBlNmh6LWF6YXI2OVRKOFhUNlNyZUowU3piX3kyeXU1RGduOTdLRzJBeF9XRmpMOWFXVVYycWFNc0J5NldBQldUdDRUeHNmTFBtVGpTSG5UUHRFTUpzcVpUR1RoaTVBSTVWV2dqY0M00gGeAkFVX3lxTFBXQ1RmVzY5LUxjRTRGUy1NNVVzYVBzZEhGQnZEUkkzbGtDLXNNcUs1bmc2NHE1c0xINTRRSnVQbFdVMlpqQTVPQ3F0Rno1UzgwRVEzMFZYU3djc2llZmVFNFRnNUM0dW96OXpMT3ZDbi01V1RaVkhhbXpLYTk1OG5rMzNHVF9Fano2YkRMWUt1V2dYUi1vQU1UaWplbi1CQTBIX3Z0WEYwUmdvWklxRU1QRjJmVHFGbEZxLXBrSFRSUmFQX1o2YW16X2tBZFNxbUw2dkJNTU9YQ1otT1FtZktyRDltRDEyOWNIOTV5bWJNT0d1Mmc4VlZTbmdOZDJGZF9TMGNhalp1d29ISDh1U2pmZlo4YThlZERFUlM4bUE?oc=5",
-        "date": "2026-12-31T05:24:00+00:00",
+        "title": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control",
+        "description": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQi0yWXNrYzlrV2JCXzNESjA3TUZfQW83Smlrc19haTZlbUxQWDdOc2d2Y0tsY3BDQXRrbXNWU19iLW1aODE1emUtODdCaEZObUwxQU95ZE1UeXQyNGNxNzE2ZEtoWHJUNk96c2YxcU9jWkJqekRqdmR6LU55LV9YQ0FBaXdfNFZZVFltdVZYY3ozcVM4Um5HYzMxaFI3eWxhWnlsZWFhRlZHQjl3cmx4aW1tZTJETzBIUDJSeUFnZmZGTEp1WmwwamNiQnZ1T0pCeUMyRmtzSHA2TDYxVGpGeWpIZm14bXRCRll4Rjl2RzhmVWtqbGZnWndFZ2VYSDVEaHprMlI2V3pENzBtc253WERza3ZIWGxua1RGUUNZV29uc0VSSExhellEalVQWEVPSEwzWm9vQTdubHdzS09lRFdmRnh5N2xVME5obVNkeTBod9IB7AJBVV95cUxOSTY4ZEJOdFlibkRtNGlocUhQNGZHVm9qcFZJMF95SG5xZXhFekZrTjVaVzZpenFyNVlrTFZEYy1IX2dPSHNRV0JUQms5clhEQnRNZzdwd3hURi1RRHd4NnJIY0xzc2lsUUt4S1Z1YVhweEZPbnZqSW42djA0ak94Y25WOXhSNzNYdW9CdTdldkJ0YmkwVXF0OWtxUzNGX0NoWkVaSlBLM29Xb1d5NE9yV095RDBuRHRETzNYZGpOZ1Y0dDZlSTlTM0I2MHdsZjItRjc4bzZfSWtNZUhCNWNZd3BrTU9lUXlKb2paa2ZuRjI2Q255NldybEMtYnZPU21IU052TjJGb21BRjBHTGVsaFQ2VEVFSzJfT2hMRHZpUnlVUktiWjVSX0xyYnp3RjI1OWlkSHN1QkFySW5SZnc2MWpxRGxUNWZMYnRQV05mcXk1TktweTJLQjMyNEdfekIzci11RW5sU3pqeW53?oc=5",
+        "date": "2026-12-30T14:55:00+00:00",
         "source": "Infobae"
       },
       {
-        "title": "El director de IA de Meta pidió disculpas por llamar a los humanos “estúpidos” y “retrasados”",
-        "description": "El director de IA de Meta pidió disculpas por llamar a los humanos “estúpidos” y “retrasados” Página|12",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFpmWWNscTRjMlNkMmYycWljbWFXRnpGTy10VW1vVHg2NHNaUURGcUNZQ1JwajdMdl8zci1pMmxNekMzRnhja3pEckU3OUdwMEtvbkExbi1hU2xQbGowa0c5ZGdFUmRQNWdUWnZQQ0hxT25HdzRuTnh4NmdQYmxZWjc5eWFqWjNpemwwZ2k3RXhCMkt6UlM1VTFQV2s5Z2x5cnhGaHBEOEM0LWxtYUVMR0dSNVF4MlRwVGJxeXZKSWRmZno0OTMxRA?oc=5",
-        "date": "2026-12-30T22:01:00+00:00",
-        "source": "Página|12"
+        "title": "Inteligencia artificial: las 15 predicciones inquietantes del jefe de Microsoft para 2027",
+        "description": "Inteligencia artificial: las 15 predicciones inquietantes del jefe de Microsoft para 2027 A24.com",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcDdzWTJMdjItdm9hQWJ6S19tTUhXUWxmMV93aUU4Nkd6X2tKdFBjajhTcmdTNkFRZlpXbHdmVE9rRUpPRjVYLUw1SDAwVkZtUTdlZEVYUklqWXl3dXZhdFhsRnFxcnJlb0xnZGJDYTlWUlZzVWRkUnM0YU0zVzB3am1DWUZHWDhNQUtrald1WnNhWHNsOERhOURJZjhwSDVNUXVSLUFVejE0M01kQTZqdkdOTUx3WE3SAbwBQVVfeXFMTXg1aVo1RmY1WWZaOUpEcG1mck5zQlZJWk5wLWZXS01OSmQxNS1Eb01BaV82Njk2aXZMeFhjbzdpQmVyYkd0QVR6Q2xNMUdHVXpsM0VvUkt6U0g5NzBrNTBha083N2ZIa2RieXhVV3RSQU1BczE5VEg4YTh2c0VVV3lCbEVpR2V3ZnlIM1ZTeFZLV2JnUEdKeE0xVno4V3h3ajd3S241bGlKd29qQjNVRUNFU1pEYXlMd3lRU2w?oc=5",
+        "date": "2026-12-31T13:27:00+00:00",
+        "source": "A24.com"
       },
       {
-        "title": "Hackearon a Ripio: cómo detectó el ataque con inteligencia artificial y qué pasó con el dinero de sus usuarios",
-        "description": "Hackearon a Ripio: cómo detectó el ataque con inteligencia artificial y qué pasó con el dinero de sus usuarios Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbjBvWGtURXNJZ3BacGowX1dfRkxCa0Iwb1dLNnE0OHVxbFpHVXlZVHdNdVVIMEMta2VpNlk4a3ZJZkRIVmNjdlUzOUZpU012RVBQSGZSVVJXQzc2OE5DVzhsMng4NVMxRGMtN1A3bmNYT0Q5Mkk2Si1XbGJEbnJSUWVXMVNCeG1UVHhyMkViMmhsWUY1VV9sem9OVFdzUFptcEhNTXJhTy1NdkdPckFWMEs3d0JtcXl4ZE1FTkM5SmJON1dfeEh3cTRlRmZTV1piR3JyOXVyQkVEemhOREVwanc5aGJkUQ?oc=5",
-        "date": "2026-12-29T16:52:00+00:00",
-        "source": "Clarin.com"
+        "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+        "description": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\" Xataka",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWTd2eWtnRFhCMWdBbzZwcUxQaWI2Mmh2OHZNejZhWEowWE9mTnZLZ0JVdXlRRV8zT21wakZLTUJBVGs2QzBTZTJlblRJMDFHd2ZKMV9teHFGNTctSDF3RTEwckFCUzFpbFFRcjhVOURvVlRuSzBRTmJJMVVYRU90SWRkSHJvclFpR1NsRDVxSWQtLXhrenZ6d21sLVhVZGJaNUsyR0JZYnpIOXlGc1oySlpldE1jQmNIT1VKdDhBSS15cjR3X2daVGNLNDJIbGVFaDFPZ2l2eVpRTlJ2WFM4N3hVSDBnUdIB6wFBVV95cUxOb1QzaDYtbXB3cUFVVGdka2liNkhXSUtpaEVRaUdnWWU5NjYwc25UMVlydkxpOFNGdnFXRXFfNF9tdko5MGg0VlVuYXlTcXFqVFY2NF9hOWNHZHA5UzJEbkt1amo0QUxUNWdRcU91OTAydWZTUFhZNHMxYzFsTnRCSGFHRl9RYVN4NzdSSDJBa3c3RjNOREpLWnF4aWFzbmJyc0JyNE5iOHMxTDh6d1MwX0VoNDhQeTBaZHN6bmNWanVZeWZ0cmo2NzlNT0ZGWE0tNldtMTdEeDUzOUhzUXU0LUt0RzllSlNBa3lj?oc=5",
+        "date": "2026-12-31T13:30:49+00:00",
+        "source": "Xataka"
       },
       {
-        "title": "Con ayuda de la IA, un estudiante encontró un posible planeta desconocido en el sistema solar - TN",
-        "description": "Con ayuda de la IA, un estudiante encontró un posible planeta desconocido en el sistema solar TN",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmt3MmIzbmJVZmQ5SXZkZkxPVVhEM3YyZGIzRDdJOEE3eWtjMzMyZkh2SFh1cjBvRUN4RFkxYnQtaEdRakk4Mk5WbXFmNU1hQnlraW5LQ0JjaE1oTlFTcng2NXEtdVlidGVPT1ljZkFBTkRNUF9aajI3T0FnaWpMRXd3TUpBVmxaLVNmb2h4aU5QT1F2WUs0NzBJMDV0Q2dIOUoySUJ5ODJPa2w4YlMwTndjc0lSRk9qZmNKQi1faEJxMzQ2TmZtbUVhaDZieTJrWEZyQtIB6AFBVV95cUxNakRJZ0lub28xQ0tuRlNxa3l3SzJieGpNR1BFVWlMeHYwc2JZbGhmR1oyaUpOd2REbXk2UzFPanpncWQ2ekx3aVJDY0NRenhIVnhlNEtTUzliNC1fZVVQVkRtVjIySWd0bTRNdXFaNlpydzJZalU3enFhdUFxTExhTDFPUXVuNzZmeDBlbDZ2TGZJV2gwV3lsLTBlX3dCcUdXcURhQWN1NFE2RlNRblAweTFPTlRmcWdfbDJJbVpNU3FwRGlhNGV1c3NGOTNJRzhVS3pLV1Z5RzdVVXZhY09SVjVjUmg5dERu?oc=5",
-        "date": "2026-12-31T19:34:35+00:00",
+        "title": "Martín Caparrós, escritor: “El problema no es la inteligencia artificial, es el capitalismo”",
+        "description": "Martín Caparrós, escritor: “El problema no es la inteligencia artificial, es el capitalismo” Clarín",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzItd0t1U3NjUXBiU0tJN0xrUWttOWwzb3J0blJMd3cxcURUZHJiTUJwZnh1RFROWmFVeW9XbFp4X1V1Z2FzUHNJRWdqb0ZYUlQweHVENkNLcW41ZnQ4d2NuWURCU2NhUEYzZENoREJJQU5oUERTbUFqUjdOZzRVejV2cG44OF9SYVlWVkhYSDMtUGJ5dFEzcUlGaUwxN2hWc3VHLW5aSEdYNDlQZlBjRGpTNHpla1lENHc?oc=5",
+        "date": "2027-01-01T09:06:03+00:00",
+        "source": "Clarín"
+      },
+      {
+        "title": "Empezaron con una página web básica, consiguieron 50.000 usuarios sin publicidad y recibieron US$175.000 de inversión - TN",
+        "description": "Empezaron con una página web básica, consiguieron 50.000 usuarios sin publicidad y recibieron US$175.000 de inversión TN",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUlVCX3RCRUpKQ1h4VENPSlVZQlU0eGRYQ0IyZ2dhdW9Gc0gwd2M5U3JsQTVrN0hRQUpEV0Uwam1ZcmZVbkI1LWZ3QUIxS2lGWnc4bGhqZUdLbGp5cHNmM3FLaXUxTjNiRnFJUHk0Ynk4RDFhYy1NcUNZNVdIYzdlVGVtWGd0U3U2MW1JZDVmZFJBazh5X2FUU0VwaVJOa3kyeWMwS3BBN042N3RDNXRnVTN0djBWUmNOREg0YzhJdW96YTkzWFJmbjRIM0p5UGZrRW5IRDdRaWFFandsQ0lHOTNWbHFJbzDSAfsBQVVfeXFMTXNOQ2hvOW1BTkxvYUFOaGkxeDNSdlk0QThaa3ZsMmpBYlByNUlqS2E5UlR4X284NkVsT1ZaNGRZOUswYkVYUHA4aUZja250NEp4dHBTOEhZZXFxY09Wck5hLVZsQk1kMUQ2MWRMS0RyTVZSSXR1X0wycGpkQmhkc3U0U09JMU41SkNZMllYV0RlekpINmV3dzBVd2pHNzBWZ2dMRmFTRFdWX3FTMkhtdC1EcGFYTEVWZFRDMm4wRnh1eDV2bDJxdjhHUzNBY3VwdTFpUjBqZkU5ZFdNUU9VS0IxNnh1Ymx5X2VBcjlTSGdGaGFOWUNQNnNTWVk?oc=5",
+        "date": "2027-01-01T08:38:00+00:00",
         "source": "TN"
       },
       {
-        "title": "2026, el año de la inteligencia artificial: cómo la usamos los argentinos y qué salió mal",
-        "description": "2026, el año de la inteligencia artificial: cómo la usamos los argentinos y qué salió mal Lmneuquen.com",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEFFS2l6d3BHcVUwN1dDY1pxNzV6cnA1MmVKY1I0bVNVRGtFUEh1VDJFdlF5RzlFeENaYmpjSGxWeUFMNDNiVWZ0WkFBRjFSY0EyemhDUlpfVEdVeGQzTzJmb0VCNnIxUFJma1pmZHBBcERXZkRNbWsyQk10bm1HTUVaS01iUzVSdGNnS0o2VGdTVExqSzBzdGd6Yl83QnVkM3RWcGk4NV9ZVTNqYXF5U25Zc2Zqb1RidTN1LWFiRVJUako1Y19mNU9IVXZ5a3PSAdQBQVVfeXFMUHh0UlRKM2ZoWTN1d2l5dW5veUhld3VvUGtJSHB3NF9nNGtLMXQ1YmI5ZmpsSjNZZlJOQUJQODlPZi1XQU1uV3Y1Rk1ZQVhvNHBxNVA2MDVlVm1jMHFRNXBwQ0JaM2NBVS1hanlaOFJ2eUxVMXpLR2VNcGRkejhfU2NOZFVUbWtFUGtBbFM1R01HMHVPeG00WThidmk5UlR3S2hqcWxQNXVjdndiNjJ4M3FYUkdoVFgtUUh6a3JQNlZMUTJmTldROVVOVnZEbHF4RjYzbmE?oc=5",
-        "date": "2026-12-31T15:30:00+00:00",
-        "source": "Lmneuquen.com"
+        "title": "5,4 billones de partículas: simularon la Vía Láctea estrella por estrella con IA y tres supercomputadoras",
+        "description": "5,4 billones de partículas: simularon la Vía Láctea estrella por estrella con IA y tres supercomputadoras Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZkh2bWNxYUpBaVBDUkZQUGZxSE1iN3ptaVBNTGJnR0hXN2daVmg0M0YtUkEyX0htNno1YlJ3VHF3ckJOakk5VnVNVVJidUo1bHhfMlVFNDVEZmMtSjF6bjB1bjliUEVmV2ZOQjBha2VRaEVJX0pRU0habElTVWJXNlVBLTVWQVJUdFR1c3p5bk9OaU9PcDNYWDlCckhWbUJoV3llTERGRGR5a0dTZFZCN1pLeGtBTWpxU2RYajM5LW9vajhsdlBzMDFucVJSeGtCQzlGMXAza1l1VXBxLTlLcERqV3VLZC1NcnN1UWcyelAwc29zWGfSAZACQVVfeXFMTzN6R3ZFNWZFZTlrMFJnQXFFSV9KbDBuVUtSLVhaeUFzcDlCMkxkNGw0WGtjTXpGVm5FOXh1QTdPQVhjWkpkSWh4UEdSUVRVTUt5eENDTEFLVVFPU2pxTzllVjdMYndlUjFyTVFvaVNtOW9wcUtIMFNwZlFoUFJORENVZFNQMm1kemZIX2pBU0JKNmkwTEF0eWlFeC1KalN1bWZKZWRXV2ZtOXlfUGZXbHBzVzd5endBN0xtNWpicDVoQW9GaFZQZWNPcVdNbEd6U2gwZ3R2WF9uUVdjVkRkczkxNU9UanJ5d0lxZDlfcDVkbTRVckJmY1FOSUpibXk5VmR0V0R0R3c2R0Fvb1JOYXE?oc=5",
+        "date": "2027-01-01T09:00:00+00:00",
+        "source": "Infobae"
       },
       {
-        "title": "El Grito Sagrado: la versión argentina del Age of Empires creado con inteligencia artificial",
-        "description": "El Grito Sagrado: la versión argentina del Age of Empires creado con inteligencia artificial El Litoral",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU3MzWlRVRUtXY25QbVZJZmZQY294MGJrMjZhdzR5UlcyWFRoaV90bUdYZTdELURVUHZjZTNJWEZHVmVCVzdqRlJFNUhBcGxfZjM5RG1XT2FWUVAwMGlwT2JsbGl1LVZZcU1WdWlSZ3IwelRIcVRwR0RiVXFSNEd6cXk0bnV2Yi1YLWZtVzNMd3Zyck1JT0hpRTI3Tkw0eUFWejZnNVhMNG1TMVJmdW1kT3VxN0FzUFdtNDBHRTFXWnIxX2FiSXFMYm1WcG5JVWdqdkNpM0czMy14YWlfYmlnU0I5Z0k4X3ZxcXB4b29oTU1Wdw?oc=5",
-        "date": "2026-12-31T15:06:41+00:00",
-        "source": "El Litoral"
+        "title": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
+        "description": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027 EL PAÍS",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdHcxcWxOZzBHdHVpNjYwek1mY0NfSWo4NkRhUnVRSXVkMlVrN2lNR1UxSFFZSnM2dVJkb0ppQW8zSVVISTd1b0lxNWswZUlDc3NRZG9WcmtrRDgtZm9SMjBoTlB2eHcxb2k2R1ZBQ0lBeDY2OXF5WEZOMjFMRDdUTDJnajFZblZnZU9LUFRPZ29ablpYZlUtNWtvQWw5eWZldVVlUFRNb0FRd2IxTm5zZlI5cjZZNGpHdHZqY3hJU0ZJLUp6eVVfNTY1cXJYdjBlVGVLZ1Jnd9IB6wFBVV95cUxQWGJmbHlqWC1TNy03SkxBMk1NNmNqb1RUdVZvaG93RWlZTmpBSmRaY3lQdmx4RThMMGFlbjQ0VHBXeE8zV19jWWNfbDFnMFpqa1JNOHJLWEFBOThLSmxjQ211aGN4UnRpVk94cmNHUDhhMGVYWDdtTDNEVlRhTHB6UnVwSFp0VzQtakpYdFg1V3ZMM25tS2ptelQ3cXVROGI3UlNhOWVEbGVWLTFaTldfQ1p1bm5XRWYwS1MwamVkNm4zQ2hIdlZPekdRLUVTUFlZNnY4R05fdWQtTy0tVzBwZzAzTnRLM0s2UFhN?oc=5",
+        "date": "2027-01-01T04:15:00+00:00",
+        "source": "EL PAÍS"
       }
     ],
     "Vaca Muerta": [
       {
-        "title": "Por primera vez, reemplazan diésel por GNL en un equipo de fractura en Vaca Muerta",
-        "description": "Por primera vez, reemplazan diésel por GNL en un equipo de fractura en Vaca Muerta econojournal.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0V0dG1BS3B3YWctQzBkUWh1dmZQM1VNTnAzTC1IRTlpTmhTVURuY3d2eGdFeHBZcWpzOEtLUzJFQ3piQkpiMlpCQ2o2djk0dmdVWXVsS1ppbWhaUmVYUlRISko3UGxEdFJJV3dTZ3ppYUV3M3VTRnMzME9vR2RvX2RVT0d5WFNFRGJOVXdsUkMxb0NNc01PZ0FZaXZOSmxUZzdkek1nMnV6aFpabW5pZFVXSHhUSXVO?oc=5",
-        "date": "2026-12-30T13:45:20+00:00",
-        "source": "econojournal.com.ar"
-      },
-      {
-        "title": "Vaca Muerta frenó su racha récord: seis áreas perdieron 26.600 barriles - El Economista",
-        "description": "Vaca Muerta frenó su racha récord: seis áreas perdieron 26.600 barriles El Economista - Últimas noticias económicas y financieras",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1ZTdjF3QlpYWE15OTA1WTJDVWZfcnJXOVNMeEU1bXdmZURpbUZxbHpkdGRqWVNsVEFnU3U5N3MzelM3NHVISzNUcm1vWi1QNjlha0NISXNwM1UzOW1xT2JKSklHNGY4LW5nWlMyR3lxOUNsRDlmYmpJZHVuVF8yWjIweFpLYXFYaW1ycG5fdmZQVlIzb3RQN1I4VUVQMWh5SnlLNXdJLTVGSDd5QU9JQmxmc9IBuAFBVV95cUxNWk0xRkhNYThwMVM5a09FNGtWZURLdENXb2FhX1QyUko0SWcxR3FzemtfRWZodG81dl9lZDVLOFppOUc2djItRUlvaHl3WTA0SVVYbTFZc3g2MDZtY2k4eEVDbGV4NnI0MURjWFpyX2UwZ090WjhhOWpSZkFRSl9NczBkdHpwb0xnNXYyQktXTXVBM1NWS1BPUlVjcnhuYmRFM1VZX1RhTzlOOFpHNEJ5NDA5bVVVMUdk?oc=5",
-        "date": "2026-12-28T17:29:00+00:00",
-        "source": "El Economista - Últimas noticias económicas y financieras"
-      },
-      {
         "title": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer",
-        "description": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer Clarin.com",
+        "description": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer Clarín",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUxBZ3RlNjQtMUFTckdjb2sxMHF5OWVGdU1ya3NQdU5leUlNZ1FJT2hxTXBuSVNsdUVnUkk5NEFaN1J4Tm1FNUVEVG1QbFRiUF8zOTQtQnJYVXc1a3l1eTVzTGwwRExoNWdYa1dSV0dWNmFmV0FTWFgwbW5GaTItTTh5akRZUXhrX2VCN041NmRLYUxwNjBzREZTLVVTcFZjbXc0UVFERlhNc3MyMENaa1cxbFN4cXJFWVEwTmh5NWlaX0sy0gHKAUFVX3lxTE1Fclo1RUUtd0wzYU9kVnh0cGlqQnFDZnl0OV9DMzFwRnpJdHU1N2Z4aEtpbnlnRmktOFdrU2p1SWdEb1FlNFZyaTRzWWZZNWExT1FxQ1hhNnVwQlZpV0JDTUtEajZSSm9tLWxMdUk0ZnZ2MUl0Z3pzVnNveG0xNXM1MVV1djhSdjJjUl9xUXZOOUI5TDQ4NlVZaWtoaE5qa3VEUjI4VU1xcUZnckRlVkNHSFdGYkt5S0hMZ2Q4dTlmSnBpcXFnREdnMmc?oc=5",
         "date": "2026-12-31T19:01:53+00:00",
-        "source": "Clarin.com"
+        "source": "Clarín"
+      },
+      {
+        "title": "Control ambiental en Vaca Muerta: 21 compañías informaron emisiones y se atendieron todas las alertas de metano",
+        "description": "Control ambiental en Vaca Muerta: 21 compañías informaron emisiones y se atendieron todas las alertas de metano Diario Río Negro",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUlkZHRtekNIbjFXOGdLeXpGVzJnYkVZeTZ6bEFiQ1Nmd3lsRVZMbTA1SXE2R1JBa0x5bEJKY05BYjEzMEJkNUQzYUNQcGZaSVFDemFPSkhTamNQdnRiNVZZYkgwdGJENHhlaTBza0k2dDJwTUoxdTY4ekVnUnVsODBDcHkyVk4zS1FpeV9wbFZIVnJBZzYxZjQ4YmdrM2dpdE1pSllBS05wRDdOWWU2ZndzRHdhbFQ3cjVvQTFwUXZubHE5aWJKTlozRk9TWWtJNUp4eFdpU1fSAeABQVVfeXFMTk9pdkNrLUtvb1M2VE05eGJyU2hPS09MNzl6MmtGTlREYUlvX1FROThsX3E3b3N6Sk5NTElXNzJoak1jVmlyVEhMdGpVT2d1YlRRZWUzVWJzb1YtUUo2akxhaXQzaEJEYmlQUjlRRlk3blExd2Q4UWFIbDY5ZE9ZR2lMRjcwaG96dTQzbk5wamVzcjRjb3pIUU1jQVVucnhZSmpaY05aQ2NEZUFiTW9CMWg2Uzg1U0pUUU05WV95bUFJMXk4bVNYX0hnZkJHVTVmaTctSFFKY1N6VTJCYXMtSkU?oc=5",
+        "date": "2026-12-31T16:31:35+00:00",
+        "source": "Diario Río Negro"
+      },
+      {
+        "title": "TGS consiguió financiamiento por US$ 1.100 millones para industrializar el gas de Vaca Muerta",
+        "description": "TGS consiguió financiamiento por US$ 1.100 millones para industrializar el gas de Vaca Muerta Clarín",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVo5TDI5Tlk5bU14SFp0ZXBLU1pQZm1qWjlGdGZoMlBFQmxlUjlrTVVzWUltYkdtVHJrQXZNODktTWVxWUJIWUNzRFZGNVRKSFV1YkJkOWFRcG0zWlpHb2wzdVFlUktCNm9oZjZsdXFRQ1hVSHZsVlYwMklHcXlRSWNVM3RtODM3Y1VtbV80NmtXVTBpNDBETTNJWmlkYm0yR25QQ2FFeWFZZUFzTDJud3ZGbWtNdjRNTGZOT1RoYXk1TkZXdlJWN3pLSkJzdjE2?oc=5",
+        "date": "2026-12-30T22:06:03+00:00",
+        "source": "Clarín"
+      },
+      {
+        "title": "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para financiar su proyecto de procesamiento de gas",
+        "description": "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para financiar su proyecto de procesamiento de gas Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPX3pTUXpqUkRXeHIwdkNOWExWZEFqZWVFbm5XQ3BlREcwbGxXMnFQV0NpcmxFdTNERno3ZWpnX3lxWE9OSTM1RFk4ZjQ3TEhvNGQtVWtYWnhvNFE5SmxoN1dreS1DV3lhNjR6b3FMVnVHaFRxSXdVZnRZTEVlY0JYajFRSmNfeXRVUTBSSEJhZTUwcHp0QUNmekxOUFlxaVFwQktKMFRBQURjOFdyYTdtX21FZ015LVZkYVVGUmdwcVhRaTZlSEpaZ1VQS1Btd1pvWU5IMUxFb1d6NkZzSGRiTzhDRHpsNnZjOHlad01ERmN4QzQ1RzhJ0gGSAkFVX3lxTE4xSWNxSVA1eTBUVThnSEhPV2haTDg1OXhsa3hvVkNvTmp2cllUY0t3NC1seUkyTWx6NnJXUDVrTGdXdGF6cm0xeDFOQ0NsMmhicFNlV0hYcjNUaGliVXd6YkNZOGZEYnNjb2RwdGxzeEF5RTVIa2hxS1BLeTRlN3N5WURNbmFWMWFjbVFZYVVJUlhCNUxZNUlINi1Oc3JQNjdBTTZMZVNzNHpMU0JoYTVKdWdIOTdRSVVXN19UNXIwY2hIeWxuVW5jdURYVGVNb2I2V211M0I5UGVqaVMxbU5hbmVYTWJmWmJGam92b0J3RTZ3M3QtS2NlWE9sTlFNVGkwa2hKbmZFakN2Z01QWVpjUWc?oc=5",
+        "date": "2026-12-30T22:02:00+00:00",
+        "source": "Infobae"
+      },
+      {
+        "title": "TGS consiguió un préstamo de US$1100 millones para su megaproyecto en Vaca Muerta",
+        "description": "TGS consiguió un préstamo de US$1100 millones para su megaproyecto en Vaca Muerta La Nación",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVEYtal9CTjJ0VXFLMTFfUVhrMURWVDVHc1ZCR3hNOHZOalZTczB3M2NGVUNuOElzaTJxcDgyMkJfcEJncXN6MnhJMUJUTGlQMUtxWjRfYXZuVVpKMXZ4SF9QLVJUMWpjX1k4VDN3aFhEd2ZRbFNVRmIyeFhnN0NKQ1k3LVN4c0tfZldIZlBUVWtlektOZ3J0dE9kdjZlemF6Ri1rc1hUbkRkY3dleWNYcE5zSGNpSm5YWkpCX0g5bFdfbndBU1FCdWFR?oc=5",
+        "date": "2026-12-30T22:07:00+00:00",
+        "source": "La Nación"
       },
       {
         "title": "La compra de dólar ahorro superó tres Vaca Muerta y preocupa a los acreedores",
@@ -184,25 +198,11 @@
         "source": "La Política Online"
       },
       {
-        "title": "Añelo, en el corazón de Vaca Muerta: una candidata busca llegar a la intendencia",
-        "description": "Añelo, en el corazón de Vaca Muerta: una candidata busca llegar a la intendencia Diario Río Negro",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXg1TDkyRXVGZnRCRmxsY0tTQmxVUkc3U09ua1lRR3VnaDNZbmp1MWxfSFB2VlVzdnlnRC1HUGI2NFFjMW9LVkl6Z095ZHFfT2pjdDFlN2xDanZzS19pZVpFQU5hNEE3c3pNSnhEUHZoMUxQSWJ4TWFzdU9PbkpyMVdRT0RPbmtoZTZSMjVFUTdXRENPeVpYQ2hnZ29fNW83aEpwTVVKRlQtdW90MlhweU1jSHViQWvSAb8BQVVfeXFMTk0wOGRqdGZzM2FnR3JUYi1yc205MS1yV3ZaS0N1cFRQZWhvT2R3VHhXRDMtTXI4Vmw5R2VJWWpzQ1dFV1FkeWlYM1hxSFU0b1JtQnJJN09vanRBMmpkbUI4R0JVZ24wWWZqR0psOXFwU1YtZU1YN2haMmg2d0VLRlZ5YmpkdWtEUVphdDdvZnJydUk3cEx3LWo3Sjl2Tnh3MEtZS3cxQlhCUVZBb2FQU3J5SDB5cE1tUXowVlJET0k?oc=5",
-        "date": "2026-12-31T03:30:00+00:00",
-        "source": "Diario Río Negro"
-      },
-      {
-        "title": "TGS consiguió financiamiento por US$ 1.100 millones para industrializar el gas de Vaca Muerta",
-        "description": "TGS consiguió financiamiento por US$ 1.100 millones para industrializar el gas de Vaca Muerta Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVo5TDI5Tlk5bU14SFp0ZXBLU1pQZm1qWjlGdGZoMlBFQmxlUjlrTVVzWUltYkdtVHJrQXZNODktTWVxWUJIWUNzRFZGNVRKSFV1YkJkOWFRcG0zWlpHb2wzdVFlUktCNm9oZjZsdXFRQ1hVSHZsVlYwMklHcXlRSWNVM3RtODM3Y1VtbV80NmtXVTBpNDBETTNJWmlkYm0yR25QQ2FFeWFZZUFzTDJud3ZGbWtNdjRNTGZOT1RoYXk1TkZXdlJWN3pLSkJzdjE2?oc=5",
-        "date": "2026-12-30T22:06:03+00:00",
-        "source": "Clarin.com"
-      },
-      {
-        "title": "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para financiar su proyecto de procesamiento de gas",
-        "description": "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para financiar su proyecto de procesamiento de gas Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPX3pTUXpqUkRXeHIwdkNOWExWZEFqZWVFbm5XQ3BlREcwbGxXMnFQV0NpcmxFdTNERno3ZWpnX3lxWE9OSTM1RFk4ZjQ3TEhvNGQtVWtYWnhvNFE5SmxoN1dreS1DV3lhNjR6b3FMVnVHaFRxSXdVZnRZTEVlY0JYajFRSmNfeXRVUTBSSEJhZTUwcHp0QUNmekxOUFlxaVFwQktKMFRBQURjOFdyYTdtX21FZ015LVZkYVVGUmdwcVhRaTZlSEpaZ1VQS1Btd1pvWU5IMUxFb1d6NkZzSGRiTzhDRHpsNnZjOHlad01ERmN4QzQ1RzhJ0gGSAkFVX3lxTE4xSWNxSVA1eTBUVThnSEhPV2haTDg1OXhsa3hvVkNvTmp2cllUY0t3NC1seUkyTWx6NnJXUDVrTGdXdGF6cm0xeDFOQ0NsMmhicFNlV0hYcjNUaGliVXd6YkNZOGZEYnNjb2RwdGxzeEF5RTVIa2hxS1BLeTRlN3N5WURNbmFWMWFjbVFZYVVJUlhCNUxZNUlINi1Oc3JQNjdBTTZMZVNzNHpMU0JoYTVKdWdIOTdRSVVXN19UNXIwY2hIeWxuVW5jdURYVGVNb2I2V211M0I5UGVqaVMxbU5hbmVYTWJmWmJGam92b0J3RTZ3M3QtS2NlWE9sTlFNVGkwa2hKbmZFakN2Z01QWVpjUWc?oc=5",
-        "date": "2026-12-30T22:02:00+00:00",
-        "source": "Infobae"
+        "title": "¿Cuál es el punto cero de Vaca Muerta? La respuesta está en Ibicuy",
+        "description": "¿Cuál es el punto cero de Vaca Muerta? La respuesta está en Ibicuy Lmneuquen.com",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTm8tUVh3ZUR4X0paQ19RYURWZkRuWmhiQUROWEJFek9lYmIwSU9VUDlIb3JmaXZFNXlzU2FtNEY1VWRhT1BuRWdpVzZKaGQ3d1BMYUFpRFRRV28wc0ttSkxtUXFkalp1elJybU53UU9MNE1PNXVoc3BRUXFXQUx6V205NThJeGxjVnhFdHc5SFdmTU9nM1AteFVB0gGfAUFVX3lxTE1pSmVHNG1GdTN3YkxfV1FnZzNSY3hNTzdtZVBiSjlxT2FXOTZES2wwTmR6dS1aYTlhMkxJbWdPR1pkRlhZMjZiMHpIZVpLT2xzVEl1NUtoVS1telliQnV4SmQ2dnJkNUw4YS1DMEJSMGJTaEZ5UXRaVHFEQURpUnVDZWhaS3JpNVpXblBqNlhZeWhQZHlsYnJCUGJ2VEJ4MA?oc=5",
+        "date": "2026-12-30T16:06:16+00:00",
+        "source": "Lmneuquen.com"
       }
     ]
   }
