@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:54:28Z",
+  "updated_at": "2027-01-02T17:48:42Z",
   "categories": {
     "Microsoft": [
       {
@@ -17,13 +17,6 @@
         "source": "Infobae"
       },
       {
-        "title": "Brad Smith, presidente de Microsoft, sobre la evolución de la IA: \"Estamos viviendo con el tiempo prestado\"",
-        "description": "Brad Smith, presidente de Microsoft, sobre la evolución de la IA: \"Estamos viviendo con el tiempo prestado\" El Confidencial",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2JYOElJcHZfU0htZmhadk4tUjBLTVo1Q1FEX2VsYk5KcFRDWEpTejJydEw2UThscVg1cEM4QmQzMG5TSUVFYlFkb3ZVSjhoRmpHSUlXaDVIRkNHbHlnaUstU1VUUXhNa1BPbTQ0RnBGZjY0OTczU2VQQW85ZFlOcW05ZWpDWDlGZGwxOUZ2YkJmVkJDSFBNVW9USml6a3Bxd0o4eUNoWG1MUUNwdXU0X01RVHYwUDA?oc=5",
-        "date": "2027-01-01T03:00:00+00:00",
-        "source": "El Confidencial"
-      },
-      {
         "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
         "description": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\" Xataka",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWTd2eWtnRFhCMWdBbzZwcUxQaWI2Mmh2OHZNejZhWEowWE9mTnZLZ0JVdXlRRV8zT21wakZLTUJBVGs2QzBTZTJlblRJMDFHd2ZKMV9teHFGNTctSDF3RTEwckFCUzFpbFFRcjhVOURvVlRuSzBRTmJJMVVYRU90SWRkSHJvclFpR1NsRDVxSWQtLXhrenZ6d21sLVhVZGJaNUsyR0JZYnpIOXlGc1oySlpldE1jQmNIT1VKdDhBSS15cjR3X2daVGNLNDJIbGVFaDFPZ2l2eVpRTlJ2WFM4N3hVSDBnUdIB6wFBVV95cUxOb1QzaDYtbXB3cUFVVGdka2liNkhXSUtpaEVRaUdnWWU5NjYwc25UMVlydkxpOFNGdnFXRXFfNF9tdko5MGg0VlVuYXlTcXFqVFY2NF9hOWNHZHA5UzJEbkt1amo0QUxUNWdRcU91OTAydWZTUFhZNHMxYzFsTnRCSGFHRl9RYVN4NzdSSDJBa3c3RjNOREpLWnF4aWFzbmJyc0JyNE5iOHMxTDh6d1MwX0VoNDhQeTBaZHN6bmNWanVZeWZ0cmo2NzlNT0ZGWE0tNldtMTdEeDUzOUhzUXU0LUt0RzllSlNBa3lj?oc=5",
@@ -31,41 +24,48 @@
         "source": "Xataka"
       },
       {
-        "title": "Las 15 inquietantes predicciones del jefe de inteligencia artificial de Microsoft para 2027",
-        "description": "Las 15 inquietantes predicciones del jefe de inteligencia artificial de Microsoft para 2027 Contexto Tucumán",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHZIQW11NllfZGtTZThmT2NkLWRMSmkxZFIzSUFBalRTaXUzYmtBQ0dVYkVuNmFRc0JZQnlueUFCb0VweWxYZ0g1OV92QUx6Rk9kVGtGVmxkSng3ZnNkbG9Rakw3OVFRb09LdXlLajhmUXYyN0ZNdmR2eEM4X1dqWFJwR0I1Q0NPN1RpTDZsZkJWbnF4bFl5dm9IUFhqMTJzWmFvWEx0WmVUb1RXSU91STYtOFZnd0RKVWRINjU5TnFuMkxWUVFOS2pIdmJDbldGXzlWcWNOMA?oc=5",
-        "date": "2026-12-31T13:37:00+00:00",
-        "source": "Contexto Tucumán"
-      },
-      {
-        "title": "Mustafa Suleyman, jefe de la IA de Microsoft: \"Este es el mayor desafío al que se ha enfrentado nuestra especie. Mis 15 predicciones sobre lo que sucederá en los próximos 12 meses\"",
-        "description": "Mustafa Suleyman, jefe de la IA de Microsoft: \"Este es el mayor desafío al que se ha enfrentado nuestra especie. Mis 15 predicciones sobre lo que sucederá en los próximos 12 meses\" Computer Hoy",
-        "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaGJ1TXU0UVU0MU4wUEVTZV9SX2QyemlEOXNwWXkwano2cjE0NHdTNkVGcHBncDVkR3Blb21kc2xVVzI5WThuQkdFeDd2NlRyZXhVWHN1eGJpb3Z6cDBvZ2RUNm44YlZSazlKeTdQVHRyOWZkZVBjeXRRTldTN3UzemRDZ3lvSGw5aUgzRm9vNFliZFRCMG50UHR4Xzd4U0VkN2tWZWI2Wjl6YzVFa08xMjlkZ2VWZkdHcjZnYTlvTWstaWxoUzdPRWFaaGtRUTFBbUMzc1FyMXRSYzhHV3R6UWx6WmRPemc1STVGT2FidWJDbDh0UHJBbGcxejh6UXBYalhSVXk0cEVQdFgzaFFlV1FrUHFsRVJpdWU5U3c1MjRNb0VRYkFfcE9hMWVVak9weHJBOEcwZ1Q?oc=5",
-        "date": "2026-12-31T05:15:00+00:00",
-        "source": "Computer Hoy"
-      },
-      {
-        "title": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control",
-        "description": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQi0yWXNrYzlrV2JCXzNESjA3TUZfQW83Smlrc19haTZlbUxQWDdOc2d2Y0tsY3BDQXRrbXNWU19iLW1aODE1emUtODdCaEZObUwxQU95ZE1UeXQyNGNxNzE2ZEtoWHJUNk96c2YxcU9jWkJqekRqdmR6LU55LV9YQ0FBaXdfNFZZVFltdVZYY3ozcVM4Um5HYzMxaFI3eWxhWnlsZWFhRlZHQjl3cmx4aW1tZTJETzBIUDJSeUFnZmZGTEp1WmwwamNiQnZ1T0pCeUMyRmtzSHA2TDYxVGpGeWpIZm14bXRCRll4Rjl2RzhmVWtqbGZnWndFZ2VYSDVEaHprMlI2V3pENzBtc253WERza3ZIWGxua1RGUUNZV29uc0VSSExhellEalVQWEVPSEwzWm9vQTdubHdzS09lRFdmRnh5N2xVME5obVNkeTBod9IB7AJBVV95cUxOSTY4ZEJOdFlibkRtNGlocUhQNGZHVm9qcFZJMF95SG5xZXhFekZrTjVaVzZpenFyNVlrTFZEYy1IX2dPSHNRV0JUQms5clhEQnRNZzdwd3hURi1RRHd4NnJIY0xzc2lsUUt4S1Z1YVhweEZPbnZqSW42djA0ak94Y25WOXhSNzNYdW9CdTdldkJ0YmkwVXF0OWtxUzNGX0NoWkVaSlBLM29Xb1d5NE9yV095RDBuRHRETzNYZGpOZ1Y0dDZlSTlTM0I2MHdsZjItRjc4bzZfSWtNZUhCNWNZd3BrTU9lUXlKb2paa2ZuRjI2Q255NldybEMtYnZPU21IU052TjJGb21BRjBHTGVsaFQ2VEVFSzJfT2hMRHZpUnlVUktiWjVSX0xyYnp3RjI1OWlkSHN1QkFySW5SZnc2MWpxRGxUNWZMYnRQV05mcXk1TktweTJLQjMyNEdfekIzci11RW5sU3pqeW53?oc=5",
-        "date": "2026-12-30T14:55:00+00:00",
+        "title": "Empieza 2027 con una computadora más rápida: qué aplicaciones eliminar de Windows 11",
+        "description": "Empieza 2027 con una computadora más rápida: qué aplicaciones eliminar de Windows 11 Infobae",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0lTQzJ3amp6QTM0ZVlpQnExUWVEbDRQNHJCdk5zWnl2bUVyNmRBY1R3VjRlWERjb2NMaHd6eE9nc2k2ZTBUZXR2RG9uc3NZc2h5VVFHM0F0SzVqX3Q3WkFoOTluLTMzeFdrT29La0x2M2k5LTU4MDIwRDRLYXNOSmVsek1iNDVmYkZ6OU9mVG05U0x5d1ptb0tNdGgtc0NHQ3BjbUJScnE1Uzh4RGh4YjQtb0Z2dS0zaTB0QTZKR1dJVkHSAd4BQVVfeXFMTWtkTG5IdUJpYTJFc0FVOTJlM3A4MHNuMU5YT1VJaWpBMVprWG45WXgtN1Exd1hRb01SejdDenUyYnVQb3FSaHdtMTAwMExyTHY0cEhWQnp2TjhtQ3h6X0dBWGt1MjBfNUpvVnc4bDYwQkpvMDlnQzNPU1g0dDhndUduT1lUN2otR0wzY0RTTFAxQzlkeDA2Q3ZhaFF5dFBHWHZnMGhQejNxeFljTlAyWTF1bU5vQjBrdlBHXzdDankzSTFnSkRvWktHQ2NrakVDTDFmZ0liZjh4VFB4ZVFn?oc=5",
+        "date": "2027-01-01T13:48:00+00:00",
         "source": "Infobae"
+      },
+      {
+        "title": "Brad Smith, presidente de Microsoft, sobre la evolución de la IA: \"Estamos viviendo con el tiempo prestado\"",
+        "description": "Brad Smith, presidente de Microsoft, sobre la evolución de la IA: \"Estamos viviendo con el tiempo prestado\" El Confidencial",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2JYOElJcHZfU0htZmhadk4tUjBLTVo1Q1FEX2VsYk5KcFRDWEpTejJydEw2UThscVg1cEM4QmQzMG5TSUVFYlFkb3ZVSjhoRmpHSUlXaDVIRkNHbHlnaUstU1VUUXhNa1BPbTQ0RnBGZjY0OTczU2VQQW85ZFlOcW05ZWpDWDlGZGwxOUZ2YkJmVkJDSFBNVW9USml6a3Bxd0o4eUNoWG1MUUNwdXU0X01RVHYwUDA?oc=5",
+        "date": "2027-01-01T03:00:00+00:00",
+        "source": "El Confidencial"
+      },
+      {
+        "title": "Microsoft explica cómo Windows XP casi todos los programas antiguos ejecutaba y contra las aplicaciones ‘mentía’",
+        "description": "Microsoft explica cómo Windows XP casi todos los programas antiguos ejecutaba y contra las aplicaciones ‘mentía’ Genbeta",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWkNCNGYxZFRoWVVxY3czeTU5ZjBqYV9RaEVLTzhOVmxucmdKQzFqUkRFNS04TXdSU3VZZWFJeTdQQXZkMFdHNUg4UEpUQjhITjBsRHFoYkVlbW9fdllBdE1MTFVENk9haVpfZHdPNG91dVkyRl9mWFJUUlpvVHNLaXpYSjEyUFg3d0t5STZkdG1uWGgya1NGOXdjbmNSbVNvaG5wU0pFa21nWXYzYTJlRUx1SFd4Um50Z0MyNW9NN3VqTVFMZUR4MlZRRFpJQ04xWThz0gHYAUFVX3lxTE43a2U4c0RoLUo3MkRFZXFnV2wyRHZOSzFhSzNldnQ4NEpxQzAwMG13dzZ0ZC1rMGF0MlZzam9aTFJSQzZ3Znd1cEk1V0E1N2E3ZHEya3pPV2JRZDhLUXlmb3AtM1ptNFZ4Vld6WU4zTEcybzc1UTNZRFdmN3ZMRS1Qek41X052cVhyWGdMOVVkRGxfUjVWYV93WHAwYXJwNlZOQ2RDVVNmbjhza1Y3Qmt4cVYxUENFRXAwdXYwNFhWaXhocVBldUE5cDJ5a3NSeDBNdDFmbEVzaQ?oc=5",
+        "date": "2027-01-02T11:00:54+00:00",
+        "source": "Genbeta"
+      },
+      {
+        "title": "Windows 11 falla con una actualización de diciembre: cómo solucionarlo",
+        "description": "Windows 11 falla con una actualización de diciembre: cómo solucionarlo MDZ Online",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjFBSW1zYi1meEFMSkkzUWtDVjVNSFBXMnl1cHBWbk1KVEpKblBwZVdXQ0hLSDVkUXBuZDBKb3pENDB5VXA5MWppWHlPWE5ONTJfTEdRWHBzc1FGcmtPWV8tY2hpREZ3dnVkQzcxajUxRGFrQXVsMHkxZ3ZzeU9GN0tPRnVveGlrN2owbFo4NHczaVJwQkV6NDdoMjk2Z0N2RDBlc0xHNlBIOWtGWGFIeVhwSXVHQ2RFdHUxczFwOEVtUQ?oc=5",
+        "date": "2027-01-01T18:00:00+00:00",
+        "source": "MDZ Online"
       }
     ],
     "Marketing": [
+      {
+        "title": "Marketing digital",
+        "description": "Marketing digital DossierNet",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56VzFGdC1iMk9VNWhTajNOUURFMnBGMUt2SWUteFRMbThqY0F0Y3BET2tKRU56azFUckdJOXJkbElURFFRYjBmTTFFSWR6WFZQZjZ5OEx6OUw0SDRIbFk1YUh2VQ?oc=5",
+        "date": "2027-01-02T03:06:52+00:00",
+        "source": "DossierNet"
+      },
       {
         "title": "Marketing Digital",
         "description": "Marketing Digital Municipalidad de El Trébol",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtMlYyWnBPNFpRbms3dmhHX1NvWWlST1B6bTY2blhXZXdVcHFFVS1TLUtGZU1BY3l0VElYV0tPSl9Vc19JbjBCV0xjU25OWUNkVkxIeQ?oc=5",
         "date": "2026-12-30T18:07:36+00:00",
         "source": "Municipalidad de El Trébol"
-      },
-      {
-        "title": "Marketing Digital: de Consumidores a Usuarios",
-        "description": "Marketing Digital: de Consumidores a Usuarios DossierNet",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmlaNF92T2JWVUxpcXRiWHB2WTFlVzdLWC1mYkRhdDRvU3dSQ3FJZDMzRlM3Ulc2X3VPUDMtdmVzOExyLWR1c0ZLSGdKbHhGOG5OdW1KNUtvWGt0NjhiMnpwRUpucm1XMHN3X195SkczODBfVXkwcTdtd3dmSUZVZFdB?oc=5",
-        "date": "2026-12-29T00:29:46+00:00",
-        "source": "DossierNet"
       },
       {
         "title": "Inteligencia artificial e influencers: así cambiará la publicidad en internet durante 2027",
@@ -119,13 +119,6 @@
         "source": "Xataka"
       },
       {
-        "title": "La inteligencia artificial, el elefante del mundo audiovisual",
-        "description": "La inteligencia artificial, el elefante del mundo audiovisual Página|12",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFM1OUh5UmxYenYtanpleU5RUWJQU2lMN3F3eHk2Y1dOeW4zOWFPTW1HVXV5ZTlKNkNPczFxeW1ZY2pUei1DZlFuSUhuM2NpcDU0QlZIalQ1dXlWNjlIV0JUd2FibFhDcE1yMXp4Q2dSS2VWOU5PZW9PMkxWZFZFekNzTUpXc19HYVhKblZ1dlBvZ3FJQjFhWWdFbkloS0FSdlE?oc=5",
-        "date": "2027-01-02T03:16:59+00:00",
-        "source": "Página|12"
-      },
-      {
         "title": "¿A quién voto? Cómo la inteligencia artificial puede influir en la elección del próximo presidente argentino",
         "description": "¿A quién voto? Cómo la inteligencia artificial puede influir en la elección del próximo presidente argentino Infobae",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT3NWbllzNUhpYzBYbTlvcjA3cjZGd2dLc3dxWkhoWkUwYk1mT1Q3UDljWVNZODV2T19WXzJicE9FYzRrYnJEbWxKOUlqMk5Gdk5MMlFiNkhGMkxvaFl5RkZ1T1hLV3ZZcUU5UjR6UnV3ZDVVZTUxWldPdXNWYlJtTktoRXhnRDJSWmZkeExxRFZ4Q0o2X00yUlBsLVdNRVlDc3pzUGdOcG5YWXdtMlJJNVBPdFpVdmZETGx0Y1QzRDJKdkdrTm1NNjNabFczZmFPeDdGLVJCODR2QkFmWlRveHRtRDFoQdIBgAJBVV95cUxPdno0WnRTWVZQM08xNUFuSlo5d2ZPOGctLThJSURtS0EtYzNJeFRYT2dzTzhfYkllLThNV0d3ZjlwNGZqOTJwZTU0UTZ0UzNYTTh0em9WSTFTUGNuWmg2X2ZuaFB1NzZZcnlyT0w1S2JwWjhqSkk2RzA0VXJ6QlRlbWJ0bFh2aE9iVXM5X2RSRW84Sm51YzZyUXNGbVlXcWlLLVJuVWZvTUFpQ0lBZ3VpaGhna2FVTHRjdkRMS2RFWDBPZi1BLUxOOGw0eXkyMlBMbzVrUzY4dHh3aGl1R1hWZlFLR0RlUjhfNjljdVJMUU83WF9wR2M3eDZZd0wxWVZu?oc=5",
@@ -133,11 +126,25 @@
         "source": "Infobae"
       },
       {
-        "title": "Empezaron con una página web básica, consiguieron 50.000 usuarios sin publicidad y recibieron US$175.000 de inversión - TN",
-        "description": "Empezaron con una página web básica, consiguieron 50.000 usuarios sin publicidad y recibieron US$175.000 de inversión TN",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUlVCX3RCRUpKQ1h4VENPSlVZQlU0eGRYQ0IyZ2dhdW9Gc0gwd2M5U3JsQTVrN0hRQUpEV0Uwam1ZcmZVbkI1LWZ3QUIxS2lGWnc4bGhqZUdLbGp5cHNmM3FLaXUxTjNiRnFJUHk0Ynk4RDFhYy1NcUNZNVdIYzdlVGVtWGd0U3U2MW1JZDVmZFJBazh5X2FUU0VwaVJOa3kyeWMwS3BBN042N3RDNXRnVTN0djBWUmNOREg0YzhJdW96YTkzWFJmbjRIM0p5UGZrRW5IRDdRaWFFandsQ0lHOTNWbHFJbzDSAfsBQVVfeXFMTXNOQ2hvOW1BTkxvYUFOaGkxeDNSdlk0QThaa3ZsMmpBYlByNUlqS2E5UlR4X284NkVsT1ZaNGRZOUswYkVYUHA4aUZja250NEp4dHBTOEhZZXFxY09Wck5hLVZsQk1kMUQ2MWRMS0RyTVZSSXR1X0wycGpkQmhkc3U0U09JMU41SkNZMllYV0RlekpINmV3dzBVd2pHNzBWZ2dMRmFTRFdWX3FTMkhtdC1EcGFYTEVWZFRDMm4wRnh1eDV2bDJxdjhHUzNBY3VwdTFpUjBqZkU5ZFdNUU9VS0IxNnh1Ymx5X2VBcjlTSGdGaGFOWUNQNnNTWVk?oc=5",
-        "date": "2027-01-01T08:38:00+00:00",
+        "title": "La inteligencia artificial, el elefante del mundo audiovisual",
+        "description": "La inteligencia artificial, el elefante del mundo audiovisual Página|12",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFM1OUh5UmxYenYtanpleU5RUWJQU2lMN3F3eHk2Y1dOeW4zOWFPTW1HVXV5ZTlKNkNPczFxeW1ZY2pUei1DZlFuSUhuM2NpcDU0QlZIalQ1dXlWNjlIV0JUd2FibFhDcE1yMXp4Q2dSS2VWOU5PZW9PMkxWZFZFekNzTUpXc19HYVhKblZ1dlBvZ3FJQjFhWWdFbkloS0FSdlE?oc=5",
+        "date": "2027-01-02T03:16:59+00:00",
+        "source": "Página|12"
+      },
+      {
+        "title": "Las predicciones para el 2027 de Mustafa Suleyman, ejecutivo de Microsoft: “Llegará una inteligencia artificial alienígena” - TN",
+        "description": "Las predicciones para el 2027 de Mustafa Suleyman, ejecutivo de Microsoft: “Llegará una inteligencia artificial alienígena” TN",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHVydUFHQmdtejd4RkdadXdLcElhbjhNNlpTN3BsLTdxa1FjdVkzWHpjWGVfWEZEcVVEakVBNks1YmxlQk05aEdfSko0TFRPeFoweVBsUEpYenhSNVMtejBSMGJpZmxGQlZrYUVTX2FjbjdxeTZiRDJuT3BfRnpQTkRDNk05OE1yU2NjOWhXejJvVms4VU9CUU1GZjVGZkpmWmZFcmZWa2V0VzhqSExEeHdGc3J6cm9xQ0xyd1RMZGJHTGoyQ0dDSFRBa2RJVHJnUTUzWWpKNlRoM0xVeHZhd1hzMlRnd9IB-gFBVV95cUxPQXpDWUZCdjlKbUNfS1d6VzBmVzhTR0JjdndwTWZ0YnhaLXNXZlV0azNuZ050ZnFfeXJkZDlKUXpqdmYxbEZaVGs1MWN1X2duMHVRX1BjV25yM0ZwdlN2MEx1cU1zYjZTekZHSW5IN1l2dk4wLXVGWmJ5MlFjUG1ZbHBqLXg1ek1FT3dKOUx6QjN2M1hMNUhpWDhUX19fMjEyS3FnYnRQN293d2NkZHMwNGNaRG5GWFR4UG1BV2tZMjVTS3h2dll4aFVSWEhwaWR2V21xTTY4ZDFZaEhWV0lMWWRqOG0yNGR3VkFoOUdWVno5S21HZzNPNkVR?oc=5",
+        "date": "2027-01-01T12:28:13+00:00",
         "source": "TN"
+      },
+      {
+        "title": "Una inteligencia extraterrestre está a punto de llegar. No estamos preparados",
+        "description": "Una inteligencia extraterrestre está a punto de llegar. No estamos preparados Le Grand Continent",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemNmanItakhZa3pkTWN1NWtfVVQ5clF3SldJNEhHaGowRVdXdmdPajdna0hCV2VCdEdNYnJ1Vy1uMmdTa1h4YktyZ2F5eTc0S05NTTBfU3c5T1Z1Vm9iZTkta19jT3otWFQxb3RsVFU4eHkydnh6MWNDRjNhdjVPbkQ5em9BSDRkMGV5SUxpRWhEdw?oc=5",
+        "date": "2027-01-01T05:30:00+00:00",
+        "source": "Le Grand Continent"
       },
       {
         "title": "La Unicen tendrá una de las nueve sedes del Doctorado en Inteligencia Artificial Aplicada",
@@ -145,13 +152,6 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDR4ZjNianVYa0YxSk5KakZCZHp2bWZHZkNiRmJfWkhKbVJGcTBSY2FxYTNsTlJsRlpGZUJJYW1QOV9IUU9VQktDY0N1X1E5Mmpnc05VaU1lX24wTV9BWFdLc3BiNGdTdUZLZHpuUktDU0t6VkZBcDZIVW52QnlwSXRjR1pGU2xYUTZfR2k0TG9vOXlDN0hza2pWRWNaZ3JLck9jU0hkX0swREJmWFRZdldFZXNtdk1y?oc=5",
         "date": "2027-01-02T00:30:00+00:00",
         "source": "El Eco"
-      },
-      {
-        "title": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
-        "description": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto EL PAÍS",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2ZnRUpUZ1JjMXBSRTVENHlMU1NkeEg5QVRCczh2cWItLUlBZnRraXprTjI4Q01jd09qQmw0NzlDWGtVT0JYdl9VWnJYd25tU1diRTFEMURTb0hnc0xPUGNZbkZMUkJ3Qjl4WlBIeDZFYlYyUktkT3RtWlVPeUtKWnZuNTNzSlluS1UwN2VRZ01JYnNwOWRSM1BkeUxCdjcwREJZRVlPMklPZWJUVkFhMDFTTFgyTFFJZjJOQXdZbXBHSUJabV9j0gHbAUFVX3lxTE1IZDJvNjJvM2t1VDFQRUhESURLS3FtUzQ2OWh4ZzU2bDJYekdsTFZHb0daYVRXWFphWHRuUHdoT0h0RzFSR0hVUGh1WGVmaUR3UUZJQXBEQl9kZ2d1eERnRUNIQmJqY2JFRXJrUjNEeG9Mb2U4VnJFdnRDNVJENFRLMS1mUjF6bVV4RDY3NDhoenJ3dUU1X1dCc1kzZkRiSHlIbHZaZ0QxT2FydnV4SFlaU1ZyMmJfNjJtSmgxMEZCUmVYbVIxekVlQ3hJTnUxaG9YbzNIN09nVzZBWQ?oc=5",
-        "date": "2027-01-02T04:45:00+00:00",
-        "source": "EL PAÍS"
       }
     ],
     "Vaca Muerta": [
@@ -163,13 +163,6 @@
         "source": "Diario Río Negro"
       },
       {
-        "title": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer",
-        "description": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer Clarin.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUxBZ3RlNjQtMUFTckdjb2sxMHF5OWVGdU1ya3NQdU5leUlNZ1FJT2hxTXBuSVNsdUVnUkk5NEFaN1J4Tm1FNUVEVG1QbFRiUF8zOTQtQnJYVXc1a3l1eTVzTGwwRExoNWdYa1dSV0dWNmFmV0FTWFgwbW5GaTItTTh5akRZUXhrX2VCN041NmRLYUxwNjBzREZTLVVTcFZjbXc0UVFERlhNc3MyMENaa1cxbFN4cXJFWVEwTmh5NWlaX0sy0gHKAUFVX3lxTE1Fclo1RUUtd0wzYU9kVnh0cGlqQnFDZnl0OV9DMzFwRnpJdHU1N2Z4aEtpbnlnRmktOFdrU2p1SWdEb1FlNFZyaTRzWWZZNWExT1FxQ1hhNnVwQlZpV0JDTUtEajZSSm9tLWxMdUk0ZnZ2MUl0Z3pzVnNveG0xNXM1MVV1djhSdjJjUl9xUXZOOUI5TDQ4NlVZaWtoaE5qa3VEUjI4VU1xcUZnckRlVkNHSFdGYkt5S0hMZ2Q4dTlmSnBpcXFnREdnMmc?oc=5",
-        "date": "2026-12-31T19:01:53+00:00",
-        "source": "Clarin.com"
-      },
-      {
         "title": "El \"Año D\" de Vaca Muerta: el momento del boom exportador",
         "description": "El \"Año D\" de Vaca Muerta: el momento del boom exportador Lmneuquen.com",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdFkwREVhdzRsZ0xfUEloczRfZG4tU3QzaFhSUzZ4TF9IYm9BaUR5djNDOHZZaWIwNFdrMzJmbVdPRDJGczBYNGZZT1E1Y214cExRUHJsLWxLUVY1LTFFY1NNWW5xQ2xYb3lOWlVIeDZaU1N2NXRFSS05VEdaZkJXREV3dTdYNjRueTlfSWNxU0FDRGtZWWtvT0VNN1FWM1JH0gGmAUFVX3lxTE9NbTFjQWIzc0VPeXYyb2FVckhURUVjY0F0T0tPd0w0VGNrMzlkMnJoRzhsQW1SU3FQWFZZNG1jb1dpM0I5NGQ2R3VUWHJ1d1RMbUZMdF9LbktnMlBhdVEyMkhPR2ZnZmEyQzRiS1JPX2gtNC1nUGRFSGhiQ2xkZE5BaHFWRkpqVnR1c1VPNm5WZFRlRU9VcC1hU2pxSkdobVdVM010emc?oc=5",
@@ -177,11 +170,11 @@
         "source": "Lmneuquen.com"
       },
       {
-        "title": "Las obras clave que Vaca Muerta necesita para sostener el salto exportador de u$s 3500 millones",
-        "description": "Las obras clave que Vaca Muerta necesita para sostener el salto exportador de u$s 3500 millones El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWFCSk1iMDMtYWRONWp5aVVnSDNMLUhFQUVQZkJ2YmEzdHZlTUd6NV9VQnd5N1UwaHZodXA1d1JhRWZCaHlUMlVHUlNPaEVjNGpZT3g4bUYxTVJTclRRbnNsX2U5OXkzUUlRUEtrZDN1cU5wNEctTjNKOWlva2hoUWI4Y3ZNN0tGUEtoZlRHVTZRNlBPU3J3VmJObHZCUkQ5YkZFYVRvUEhseXk1aDAwb0t4VlFvSEY1NnJ3cjdncE1JYnhzOGhyVNIB4wFBVV95cUxOeFhqS3dNMnJTb2p3VFBQOFExZHdWN0ZCaWVVZ2ZGblBVTTBoVlV4OXJzWFZQc3B1YU1IM1J2TFBxbk5PaFl0eUhOdmc3ZjZ6Q3lfbUNISUk4WUZ5eF92TXlJZUE5MUh3MkNMVzBSUGJsandkSERqcFZBRG9XNFBYbWl2clI3UnBNTUs1YnFzTmpYSEdXOVZpOTJWSXp1c0liSFc1NjRaQ0R6a05lRDBUZ1dvbGZMNGtFNmxHVkJqbkplUVFTa2c5aTR1SHdwQUxxc1ZmTlBHRE01RmUwcWcwazYzcw?oc=5",
-        "date": "2027-01-02T09:00:00+00:00",
-        "source": "El Cronista"
+        "title": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer",
+        "description": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer Clarin.com",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUxBZ3RlNjQtMUFTckdjb2sxMHF5OWVGdU1ya3NQdU5leUlNZ1FJT2hxTXBuSVNsdUVnUkk5NEFaN1J4Tm1FNUVEVG1QbFRiUF8zOTQtQnJYVXc1a3l1eTVzTGwwRExoNWdYa1dSV0dWNmFmV0FTWFgwbW5GaTItTTh5akRZUXhrX2VCN041NmRLYUxwNjBzREZTLVVTcFZjbXc0UVFERlhNc3MyMENaa1cxbFN4cXJFWVEwTmh5NWlaX0sy0gHKAUFVX3lxTE1Fclo1RUUtd0wzYU9kVnh0cGlqQnFDZnl0OV9DMzFwRnpJdHU1N2Z4aEtpbnlnRmktOFdrU2p1SWdEb1FlNFZyaTRzWWZZNWExT1FxQ1hhNnVwQlZpV0JDTUtEajZSSm9tLWxMdUk0ZnZ2MUl0Z3pzVnNveG0xNXM1MVV1djhSdjJjUl9xUXZOOUI5TDQ4NlVZaWtoaE5qa3VEUjI4VU1xcUZnckRlVkNHSFdGYkt5S0hMZ2Q4dTlmSnBpcXFnREdnMmc?oc=5",
+        "date": "2026-12-31T19:01:53+00:00",
+        "source": "Clarin.com"
       },
       {
         "title": "La compra de dólar ahorro superó tres Vaca Muerta y preocupa a los acreedores",
@@ -191,11 +184,11 @@
         "source": "La Política Online"
       },
       {
-        "title": "Cómo se prepara la Argentina para exportar GNL en 2027",
-        "description": "Cómo se prepara la Argentina para exportar GNL en 2027 La Nación",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWltM2VZWTZmN19tN1Q3TUg1WUY2R3BhZHJqZXQ3TmRuanNwbWVFX0RqUHFkLXZ1TVFfMjhEMEZOdDY4ZjJpMUp4N1FCcVR6ZkZ4UUZJMEFuc2FKTzVsZ0RmSFNyYzlFVkdtSzNobkxUaTFmOTdMX1R3dlY1Z2E3UzM0ODlrSkZUMkJFNXZNc3RVSTZpZzZUbUMyMlVlQk9OWmk5OFlMVQ?oc=5",
-        "date": "2026-12-30T15:07:00+00:00",
-        "source": "La Nación"
+        "title": "Las obras clave que Vaca Muerta necesita para sostener el salto exportador de u$s 3500 millones",
+        "description": "Las obras clave que Vaca Muerta necesita para sostener el salto exportador de u$s 3500 millones El Cronista",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWFCSk1iMDMtYWRONWp5aVVnSDNMLUhFQUVQZkJ2YmEzdHZlTUd6NV9VQnd5N1UwaHZodXA1d1JhRWZCaHlUMlVHUlNPaEVjNGpZT3g4bUYxTVJTclRRbnNsX2U5OXkzUUlRUEtrZDN1cU5wNEctTjNKOWlva2hoUWI4Y3ZNN0tGUEtoZlRHVTZRNlBPU3J3VmJObHZCUkQ5YkZFYVRvUEhseXk1aDAwb0t4VlFvSEY1NnJ3cjdncE1JYnhzOGhyVNIB4wFBVV95cUxOeFhqS3dNMnJTb2p3VFBQOFExZHdWN0ZCaWVVZ2ZGblBVTTBoVlV4OXJzWFZQc3B1YU1IM1J2TFBxbk5PaFl0eUhOdmc3ZjZ6Q3lfbUNISUk4WUZ5eF92TXlJZUE5MUh3MkNMVzBSUGJsandkSERqcFZBRG9XNFBYbWl2clI3UnBNTUs1YnFzTmpYSEdXOVZpOTJWSXp1c0liSFc1NjRaQ0R6a05lRDBUZ1dvbGZMNGtFNmxHVkJqbkplUVFTa2c5aTR1SHdwQUxxc1ZmTlBHRE01RmUwcWcwazYzcw?oc=5",
+        "date": "2027-01-02T09:00:00+00:00",
+        "source": "El Cronista"
       },
       {
         "title": "Por primera vez, reemplazan diésel por GNL en un equipo de fractura en Vaca Muerta",
@@ -203,6 +196,13 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0V0dG1BS3B3YWctQzBkUWh1dmZQM1VNTnAzTC1IRTlpTmhTVURuY3d2eGdFeHBZcWpzOEtLUzJFQ3piQkpiMlpCQ2o2djk0dmdVWXVsS1ppbWhaUmVYUlRISko3UGxEdFJJV3dTZ3ppYUV3M3VTRnMzME9vR2RvX2RVT0d5WFNFRGJOVXdsUkMxb0NNc01PZ0FZaXZOSmxUZzdkek1nMnV6aFpabW5pZFVXSHhUSXVO?oc=5",
         "date": "2026-12-30T13:45:20+00:00",
         "source": "econojournal.com.ar"
+      },
+      {
+        "title": "Vaca Muerta y el año histórico de la energía argentina: una riqueza que hay que aprovechar y cuidar",
+        "description": "Vaca Muerta y el año histórico de la energía argentina: una riqueza que hay que aprovechar y cuidar MDZ Online",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUjNWejMtRmZyRHpLcEQzOGtDaGxOOWlHQWY4aGRSdUtBWHo2Nlp1VWgxTktGWV9lSUZKdjhVLXZrc2ZILVJFN3M2TzJ5OTJVOVJUcmpDT28yQUdlb2EwS1hSc0VNbF95dV9hY0pKTmdlS3hBeEJLcjQwMjI3RVVqMnlPdERvOXg4d2c3YkJLSG45THlYRlB4N1F2Z1o4SmpLdl8yZnUtOWluN3BJTFItZkxhNkJ4ZndxSkpPU2ROcWp5SkVFdXlWUGVTNzV0d09wSjlzSDhHTEtNcmFvUlliSlZac3NZdw?oc=5",
+        "date": "2027-01-02T10:06:53+00:00",
+        "source": "MDZ Online"
       }
     ]
   }
